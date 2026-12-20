@@ -1,0 +1,22 @@
+[
+  {
+    "conversations": 205,
+    "queries": 2514,
+    "average_turns": 12.263414634146342,
+    "maximum_turns": 16,
+    "scorable": 2514,
+    "judged_documents": 1940,
+    "history_gender_refs": 1176,
+    "missing_answer": 0,
+    "missing_rewrite": 2514,
+    "missing_topic": 174,
+    "missing_topic_change": 516,
+    "missing_requirement_change": 2514,
+    "missing_gender_change": 2514,
+    "exp01_selected_unique": 134,
+    "exp02_selected_unique": 63,
+    "exp03_selected_unique": 47,
+    "exp04_selected_unique": 150,
+    "exp05_selected_unique": 25
+  }
+]

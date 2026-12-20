@@ -1,0 +1,2 @@
+conversations,queries,average_turns,maximum_turns,scorable,judged_documents,history_gender_refs,missing_answer,missing_rewrite,missing_topic,missing_topic_change,missing_requirement_change,missing_gender_change,exp01_selected_unique,exp02_selected_unique,exp03_selected_unique,exp04_selected_unique,exp05_selected_unique
+2775,16451,5.928288288288289,12,8282,11671,8077,0,0,16451,16451,16451,16451,424,81,198,476,100

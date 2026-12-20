@@ -1,0 +1,10 @@
+version,dataset,model,exp,condition,source,metric,contrast,eligible,n,conversations,baseline_mean,modified_mean,damage,harm_pct,ci_low,ci_high,significant,dz,recovery_pct,recovery_n,jaccard10,rank_shift
+pilot,topiocqa,bm25,5,complete,synthetic,mrr10,baseline_vs_modified,2133,25,25,0.20133333333333334,0.183,0.01833333333333333,12.0,-0.04666666666666667,0.08333333333333331,False,0.10997709049230595,0.0,3,0.4759430249832727,4.2
+pilot,topiocqa,bm25,5,complete,synthetic,mrr10,baseline_vs_harmful,2133,25,25,0.20133333333333334,0.17300000000000001,0.028333333333333332,12.0,-0.02,0.08666666666666666,False,0.2029474031764314,,3,,
+pilot,topiocqa,bm25,5,complete,synthetic,mrr10,harmful_vs_modified,2133,25,25,0.17300000000000001,0.183,-0.01,0.0,-0.03,0.0,False,-0.19999999999999998,,3,,
+pilot,topiocqa,bm25,5,complete,synthetic,recall100,baseline_vs_modified,2133,25,25,0.64,0.6,0.04,8.0,-0.08,0.2,False,0.11389895949029989,0.0,1,0.4759430249832727,4.2
+pilot,topiocqa,bm25,5,complete,synthetic,recall100,baseline_vs_harmful,2133,25,25,0.64,0.64,0.0,4.0,-0.12,0.12,False,0.0,,1,,
+pilot,topiocqa,bm25,5,complete,synthetic,recall100,harmful_vs_modified,2133,25,25,0.64,0.6,0.04,4.0,0.0,0.12,False,0.19999999999999998,,1,,
+pilot,topiocqa,bm25,5,complete,synthetic,ndcg10,baseline_vs_modified,2133,25,25,0.23968225768659834,0.21579414996946317,0.023888107717135204,12.0,-0.05643192996294627,0.10285906297149358,False,0.11622663303202106,0.0,3,0.4759430249832727,4.2
+pilot,topiocqa,bm25,5,complete,synthetic,ndcg10,baseline_vs_harmful,2133,25,25,0.23968225768659834,0.20778402214954056,0.031898235537057784,12.0,-0.037432899484486276,0.1058378378101084,False,0.17580895526711682,,3,,
+pilot,topiocqa,bm25,5,complete,synthetic,ndcg10,harmful_vs_modified,2133,25,25,0.20778402214954056,0.21579414996946317,-0.008010127819922578,0.0,-0.02403038345976774,0.0,False,-0.19999999999999998,,3,,

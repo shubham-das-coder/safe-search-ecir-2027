@@ -1,0 +1,832 @@
+{"qid": "topiocqa:validation:1:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7614532113075256, "entity_switch": false}
+{"qid": "topiocqa:validation:1:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8320577144622803, "entity_switch": false}
+{"qid": "topiocqa:validation:1:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8306064605712891, "entity_switch": false}
+{"qid": "topiocqa:validation:1:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7819127440452576, "entity_switch": false}
+{"qid": "topiocqa:validation:1:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8039568662643433, "entity_switch": false}
+{"qid": "topiocqa:validation:1:13", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7815411686897278, "entity_switch": false}
+{"qid": "topiocqa:validation:1:14", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8608421087265015, "entity_switch": false}
+{"qid": "topiocqa:validation:10:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7694263458251953, "entity_switch": false}
+{"qid": "topiocqa:validation:10:7", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.7894899845123291, "entity_switch": false}
+{"qid": "topiocqa:validation:100:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7735167741775513, "entity_switch": false}
+{"qid": "topiocqa:validation:101:2", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7797729969024658, "entity_switch": false}
+{"qid": "topiocqa:validation:101:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8290600776672363, "entity_switch": false}
+{"qid": "topiocqa:validation:101:7", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8346564769744873, "entity_switch": false}
+{"qid": "topiocqa:validation:101:8", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7450041770935059, "entity_switch": false}
+{"qid": "topiocqa:validation:101:9", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7649915218353271, "entity_switch": false}
+{"qid": "topiocqa:validation:101:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.878237783908844, "entity_switch": false}
+{"qid": "topiocqa:validation:102:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7980020046234131, "entity_switch": false}
+{"qid": "topiocqa:validation:102:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8303253650665283, "entity_switch": false}
+{"qid": "topiocqa:validation:103:5", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7993678450584412, "entity_switch": false}
+{"qid": "topiocqa:validation:103:7", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7961149215698242, "entity_switch": false}
+{"qid": "topiocqa:validation:103:9", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8066367506980896, "entity_switch": false}
+{"qid": "topiocqa:validation:103:10", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8722627758979797, "entity_switch": false}
+{"qid": "topiocqa:validation:103:11", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8324161767959595, "entity_switch": false}
+{"qid": "topiocqa:validation:104:6", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7720314264297485, "entity_switch": false}
+{"qid": "topiocqa:validation:104:7", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8039050102233887, "entity_switch": false}
+{"qid": "topiocqa:validation:104:8", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8009067177772522, "entity_switch": false}
+{"qid": "topiocqa:validation:104:9", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.823373556137085, "entity_switch": false}
+{"qid": "topiocqa:validation:105:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7888320684432983, "entity_switch": false}
+{"qid": "topiocqa:validation:105:8", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.790937066078186, "entity_switch": false}
+{"qid": "topiocqa:validation:105:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.962141752243042, "entity_switch": false}
+{"qid": "topiocqa:validation:106:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8430629968643188, "entity_switch": false}
+{"qid": "topiocqa:validation:106:7", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7908165454864502, "entity_switch": false}
+{"qid": "topiocqa:validation:107:4", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.742088794708252, "entity_switch": false}
+{"qid": "topiocqa:validation:107:8", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.9104928970336914, "entity_switch": false}
+{"qid": "topiocqa:validation:107:9", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.834625244140625, "entity_switch": false}
+{"qid": "topiocqa:validation:107:10", "dependency": "standalone", "gender": ["he", "his", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7603799104690552, "entity_switch": false}
+{"qid": "topiocqa:validation:108:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7240006327629089, "entity_switch": false}
+{"qid": "topiocqa:validation:108:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7300912737846375, "entity_switch": false}
+{"qid": "topiocqa:validation:108:6", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7996324300765991, "entity_switch": false}
+{"qid": "topiocqa:validation:108:9", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7922422885894775, "entity_switch": false}
+{"qid": "topiocqa:validation:108:11", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8418005704879761, "entity_switch": false}
+{"qid": "topiocqa:validation:108:13", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8111799955368042, "entity_switch": false}
+{"qid": "topiocqa:validation:109:4", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.8263521790504456, "entity_switch": false}
+{"qid": "topiocqa:validation:109:5", "dependency": "dependent", "gender": ["their"], "inferred_transition": true, "requirement": null, "cosine": 0.7258177399635315, "entity_switch": false}
+{"qid": "topiocqa:validation:109:6", "dependency": "dependent", "gender": ["his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8064577579498291, "entity_switch": false}
+{"qid": "topiocqa:validation:109:9", "dependency": "dependent", "gender": ["his", "their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8606610894203186, "entity_switch": false}
+{"qid": "topiocqa:validation:109:12", "dependency": "standalone", "gender": ["his", "their"], "inferred_transition": true, "requirement": null, "cosine": 0.7777984738349915, "entity_switch": false}
+{"qid": "topiocqa:validation:109:13", "dependency": "dependent", "gender": ["his", "their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8205270171165466, "entity_switch": false}
+{"qid": "topiocqa:validation:11:3", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8383204340934753, "entity_switch": false}
+{"qid": "topiocqa:validation:11:5", "dependency": "dependent", "gender": ["they"], "inferred_transition": true, "requirement": null, "cosine": 0.7524002194404602, "entity_switch": false}
+{"qid": "topiocqa:validation:11:7", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7665226459503174, "entity_switch": false}
+{"qid": "topiocqa:validation:11:9", "dependency": "dependent", "gender": ["he", "their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.773932695388794, "entity_switch": false}
+{"qid": "topiocqa:validation:11:10", "dependency": "dependent", "gender": ["he", "his", "their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8243733644485474, "entity_switch": false}
+{"qid": "topiocqa:validation:110:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7611974477767944, "entity_switch": false}
+{"qid": "topiocqa:validation:110:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8260848522186279, "entity_switch": false}
+{"qid": "topiocqa:validation:110:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8339554667472839, "entity_switch": false}
+{"qid": "topiocqa:validation:110:11", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7826410531997681, "entity_switch": false}
+{"qid": "topiocqa:validation:110:12", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8082035183906555, "entity_switch": false}
+{"qid": "topiocqa:validation:110:15", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7535731792449951, "entity_switch": false}
+{"qid": "topiocqa:validation:111:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8076469898223877, "entity_switch": false}
+{"qid": "topiocqa:validation:111:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8361689448356628, "entity_switch": false}
+{"qid": "topiocqa:validation:111:12", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8225816488265991, "entity_switch": false}
+{"qid": "topiocqa:validation:111:13", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.820947527885437, "entity_switch": false}
+{"qid": "topiocqa:validation:112:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.857254147529602, "entity_switch": false}
+{"qid": "topiocqa:validation:113:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.826417863368988, "entity_switch": false}
+{"qid": "topiocqa:validation:113:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.903847336769104, "entity_switch": false}
+{"qid": "topiocqa:validation:113:11", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9008587598800659, "entity_switch": false}
+{"qid": "topiocqa:validation:113:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7936440706253052, "entity_switch": false}
+{"qid": "topiocqa:validation:113:14", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.7921811938285828, "entity_switch": false}
+{"qid": "topiocqa:validation:114:2", "dependency": "dependent", "gender": ["their"], "inferred_transition": true, "requirement": null, "cosine": 0.709344744682312, "entity_switch": false}
+{"qid": "topiocqa:validation:114:5", "dependency": "standalone", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.8825268745422363, "entity_switch": false}
+{"qid": "topiocqa:validation:114:9", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7943980693817139, "entity_switch": false}
+{"qid": "topiocqa:validation:116:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7684553861618042, "entity_switch": false}
+{"qid": "topiocqa:validation:116:11", "dependency": "standalone", "gender": ["her"], "inferred_transition": false, "requirement": null, "cosine": 0.8002952337265015, "entity_switch": false}
+{"qid": "topiocqa:validation:116:12", "dependency": "standalone", "gender": ["her"], "inferred_transition": false, "requirement": null, "cosine": 0.7831177711486816, "entity_switch": false}
+{"qid": "topiocqa:validation:117:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7397297620773315, "entity_switch": false}
+{"qid": "topiocqa:validation:117:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8348691463470459, "entity_switch": false}
+{"qid": "topiocqa:validation:117:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.85857093334198, "entity_switch": false}
+{"qid": "topiocqa:validation:117:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8495466709136963, "entity_switch": false}
+{"qid": "topiocqa:validation:117:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8241820335388184, "entity_switch": false}
+{"qid": "topiocqa:validation:118:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7496213316917419, "entity_switch": false}
+{"qid": "topiocqa:validation:118:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8892465829849243, "entity_switch": false}
+{"qid": "topiocqa:validation:118:5", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.79405677318573, "entity_switch": false}
+{"qid": "topiocqa:validation:118:7", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8165645599365234, "entity_switch": false}
+{"qid": "topiocqa:validation:118:8", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8059920072555542, "entity_switch": false}
+{"qid": "topiocqa:validation:118:9", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8384261131286621, "entity_switch": false}
+{"qid": "topiocqa:validation:118:12", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.84316086769104, "entity_switch": false}
+{"qid": "topiocqa:validation:119:4", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8164857625961304, "entity_switch": false}
+{"qid": "topiocqa:validation:119:5", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7418892979621887, "entity_switch": false}
+{"qid": "topiocqa:validation:119:8", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7199099063873291, "entity_switch": false}
+{"qid": "topiocqa:validation:119:9", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7931571006774902, "entity_switch": false}
+{"qid": "topiocqa:validation:12:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8207899332046509, "entity_switch": false}
+{"qid": "topiocqa:validation:12:5", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8436155319213867, "entity_switch": false}
+{"qid": "topiocqa:validation:12:13", "dependency": "dependent", "gender": ["he", "his", "their", "women"], "inferred_transition": false, "requirement": null, "cosine": 0.8176467418670654, "entity_switch": false}
+{"qid": "topiocqa:validation:120:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7099988460540771, "entity_switch": false}
+{"qid": "topiocqa:validation:120:6", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8277333974838257, "entity_switch": false}
+{"qid": "topiocqa:validation:120:9", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8617543578147888, "entity_switch": false}
+{"qid": "topiocqa:validation:120:11", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7934783697128296, "entity_switch": false}
+{"qid": "topiocqa:validation:121:3", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7828625440597534, "entity_switch": false}
+{"qid": "topiocqa:validation:121:10", "dependency": "standalone", "gender": ["he", "her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8490713834762573, "entity_switch": false}
+{"qid": "topiocqa:validation:122:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8078185319900513, "entity_switch": false}
+{"qid": "topiocqa:validation:122:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8433144092559814, "entity_switch": false}
+{"qid": "topiocqa:validation:122:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8036438822746277, "entity_switch": false}
+{"qid": "topiocqa:validation:122:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8297890424728394, "entity_switch": false}
+{"qid": "topiocqa:validation:122:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7924392223358154, "entity_switch": false}
+{"qid": "topiocqa:validation:122:13", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7629044651985168, "entity_switch": false}
+{"qid": "topiocqa:validation:122:14", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7708693742752075, "entity_switch": false}
+{"qid": "topiocqa:validation:123:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8885123133659363, "entity_switch": false}
+{"qid": "topiocqa:validation:123:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9061138033866882, "entity_switch": false}
+{"qid": "topiocqa:validation:123:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.782787024974823, "entity_switch": false}
+{"qid": "topiocqa:validation:124:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7541934251785278, "entity_switch": false}
+{"qid": "topiocqa:validation:124:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8031755685806274, "entity_switch": false}
+{"qid": "topiocqa:validation:124:11", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8123605847358704, "entity_switch": false}
+{"qid": "topiocqa:validation:125:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7582544684410095, "entity_switch": false}
+{"qid": "topiocqa:validation:125:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7860390543937683, "entity_switch": false}
+{"qid": "topiocqa:validation:125:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "replacement", "cosine": 0.9041363000869751, "entity_switch": false}
+{"qid": "topiocqa:validation:125:8", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7701554298400879, "entity_switch": false}
+{"qid": "topiocqa:validation:125:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8269652724266052, "entity_switch": false}
+{"qid": "topiocqa:validation:125:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.7883321046829224, "entity_switch": false}
+{"qid": "topiocqa:validation:125:12", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.778052806854248, "entity_switch": false}
+{"qid": "topiocqa:validation:126:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7647181749343872, "entity_switch": false}
+{"qid": "topiocqa:validation:126:5", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7377855181694031, "entity_switch": false}
+{"qid": "topiocqa:validation:126:9", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7536866664886475, "entity_switch": false}
+{"qid": "topiocqa:validation:126:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8071874380111694, "entity_switch": false}
+{"qid": "topiocqa:validation:126:12", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7670570611953735, "entity_switch": false}
+{"qid": "topiocqa:validation:126:13", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8292284607887268, "entity_switch": false}
+{"qid": "topiocqa:validation:126:14", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8056913614273071, "entity_switch": false}
+{"qid": "topiocqa:validation:126:15", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8193448781967163, "entity_switch": false}
+{"qid": "topiocqa:validation:127:2", "dependency": "standalone", "gender": ["girl"], "inferred_transition": false, "requirement": null, "cosine": 0.7835068702697754, "entity_switch": false}
+{"qid": "topiocqa:validation:127:4", "dependency": "standalone", "gender": ["girl"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8255114555358887, "entity_switch": false}
+{"qid": "topiocqa:validation:127:7", "dependency": "dependent", "gender": ["girl"], "inferred_transition": false, "requirement": null, "cosine": 0.8731135129928589, "entity_switch": false}
+{"qid": "topiocqa:validation:127:10", "dependency": "standalone", "gender": ["girl"], "inferred_transition": false, "requirement": null, "cosine": 0.8063510656356812, "entity_switch": false}
+{"qid": "topiocqa:validation:127:11", "dependency": "standalone", "gender": ["girl"], "inferred_transition": false, "requirement": "addition", "cosine": 0.929563045501709, "entity_switch": false}
+{"qid": "topiocqa:validation:127:12", "dependency": "dependent", "gender": ["girl"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7937865257263184, "entity_switch": false}
+{"qid": "topiocqa:validation:127:13", "dependency": "dependent", "gender": ["girl"], "inferred_transition": false, "requirement": null, "cosine": 0.8462546467781067, "entity_switch": false}
+{"qid": "topiocqa:validation:127:16", "dependency": "standalone", "gender": ["girl", "he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8088234663009644, "entity_switch": false}
+{"qid": "topiocqa:validation:128:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7222973704338074, "entity_switch": false}
+{"qid": "topiocqa:validation:128:8", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7987744808197021, "entity_switch": false}
+{"qid": "topiocqa:validation:129:5", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8142958879470825, "entity_switch": false}
+{"qid": "topiocqa:validation:129:6", "dependency": "standalone", "gender": ["they"], "inferred_transition": true, "requirement": null, "cosine": 0.7689564824104309, "entity_switch": false}
+{"qid": "topiocqa:validation:129:7", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.7832127213478088, "entity_switch": false}
+{"qid": "topiocqa:validation:129:9", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.7849258184432983, "entity_switch": false}
+{"qid": "topiocqa:validation:129:11", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.794321596622467, "entity_switch": false}
+{"qid": "topiocqa:validation:129:13", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.811591386795044, "entity_switch": false}
+{"qid": "topiocqa:validation:129:14", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8095016479492188, "entity_switch": false}
+{"qid": "topiocqa:validation:129:15", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8039517402648926, "entity_switch": false}
+{"qid": "topiocqa:validation:13:5", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7513160705566406, "entity_switch": false}
+{"qid": "topiocqa:validation:13:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8693889379501343, "entity_switch": false}
+{"qid": "topiocqa:validation:13:14", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7831317186355591, "entity_switch": false}
+{"qid": "topiocqa:validation:13:16", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8065677881240845, "entity_switch": false}
+{"qid": "topiocqa:validation:130:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7510486245155334, "entity_switch": false}
+{"qid": "topiocqa:validation:130:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7959227561950684, "entity_switch": false}
+{"qid": "topiocqa:validation:130:8", "dependency": "dependent", "gender": ["he", "them"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8547092080116272, "entity_switch": false}
+{"qid": "topiocqa:validation:130:9", "dependency": "dependent", "gender": ["he", "them"], "inferred_transition": true, "requirement": null, "cosine": 0.7725286483764648, "entity_switch": false}
+{"qid": "topiocqa:validation:131:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8439812660217285, "entity_switch": false}
+{"qid": "topiocqa:validation:131:7", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8008072376251221, "entity_switch": false}
+{"qid": "topiocqa:validation:131:8", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7169176340103149, "entity_switch": false}
+{"qid": "topiocqa:validation:131:10", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7836461067199707, "entity_switch": false}
+{"qid": "topiocqa:validation:131:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.731814444065094, "entity_switch": false}
+{"qid": "topiocqa:validation:131:15", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7734242677688599, "entity_switch": false}
+{"qid": "topiocqa:validation:132:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.805609941482544, "entity_switch": false}
+{"qid": "topiocqa:validation:132:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8241105079650879, "entity_switch": false}
+{"qid": "topiocqa:validation:133:11", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8089514970779419, "entity_switch": false}
+{"qid": "topiocqa:validation:133:12", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8095871210098267, "entity_switch": false}
+{"qid": "topiocqa:validation:133:14", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7814086675643921, "entity_switch": false}
+{"qid": "topiocqa:validation:133:15", "dependency": "dependent", "gender": ["her", "him", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8118846416473389, "entity_switch": false}
+{"qid": "topiocqa:validation:134:2", "dependency": "dependent", "gender": ["man"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.7840774059295654, "entity_switch": false}
+{"qid": "topiocqa:validation:134:3", "dependency": "standalone", "gender": ["man"], "inferred_transition": true, "requirement": null, "cosine": 0.7799532413482666, "entity_switch": false}
+{"qid": "topiocqa:validation:134:6", "dependency": "standalone", "gender": ["man"], "inferred_transition": true, "requirement": null, "cosine": 0.75740647315979, "entity_switch": false}
+{"qid": "topiocqa:validation:134:9", "dependency": "standalone", "gender": ["man"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7973238229751587, "entity_switch": false}
+{"qid": "topiocqa:validation:134:10", "dependency": "dependent", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.7847241163253784, "entity_switch": false}
+{"qid": "topiocqa:validation:134:11", "dependency": "dependent", "gender": ["man"], "inferred_transition": true, "requirement": null, "cosine": 0.7512972950935364, "entity_switch": false}
+{"qid": "topiocqa:validation:134:12", "dependency": "dependent", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.8236185312271118, "entity_switch": false}
+{"qid": "topiocqa:validation:134:14", "dependency": "standalone", "gender": ["man"], "inferred_transition": true, "requirement": null, "cosine": 0.7722741365432739, "entity_switch": false}
+{"qid": "topiocqa:validation:135:4", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7383921146392822, "entity_switch": false}
+{"qid": "topiocqa:validation:135:6", "dependency": "dependent", "gender": ["he", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8426271677017212, "entity_switch": false}
+{"qid": "topiocqa:validation:136:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7580806612968445, "entity_switch": false}
+{"qid": "topiocqa:validation:136:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8125869035720825, "entity_switch": false}
+{"qid": "topiocqa:validation:136:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7805718779563904, "entity_switch": false}
+{"qid": "topiocqa:validation:136:8", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7489209175109863, "entity_switch": false}
+{"qid": "topiocqa:validation:136:10", "dependency": "dependent", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.8553377389907837, "entity_switch": false}
+{"qid": "topiocqa:validation:137:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8563408255577087, "entity_switch": false}
+{"qid": "topiocqa:validation:137:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8143869638442993, "entity_switch": false}
+{"qid": "topiocqa:validation:138:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8052129745483398, "entity_switch": false}
+{"qid": "topiocqa:validation:138:9", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7786423563957214, "entity_switch": false}
+{"qid": "topiocqa:validation:138:11", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7902237176895142, "entity_switch": false}
+{"qid": "topiocqa:validation:138:13", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7634122371673584, "entity_switch": false}
+{"qid": "topiocqa:validation:139:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9039270877838135, "entity_switch": false}
+{"qid": "topiocqa:validation:14:5", "dependency": "standalone", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.8247640132904053, "entity_switch": false}
+{"qid": "topiocqa:validation:14:8", "dependency": "standalone", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.808279812335968, "entity_switch": false}
+{"qid": "topiocqa:validation:14:11", "dependency": "dependent", "gender": ["his", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.8041239380836487, "entity_switch": false}
+{"qid": "topiocqa:validation:140:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8455696105957031, "entity_switch": false}
+{"qid": "topiocqa:validation:140:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7913925051689148, "entity_switch": false}
+{"qid": "topiocqa:validation:140:10", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7676525115966797, "entity_switch": false}
+{"qid": "topiocqa:validation:140:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8358012437820435, "entity_switch": false}
+{"qid": "topiocqa:validation:141:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7852095365524292, "entity_switch": false}
+{"qid": "topiocqa:validation:141:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8818544149398804, "entity_switch": false}
+{"qid": "topiocqa:validation:141:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7847869992256165, "entity_switch": false}
+{"qid": "topiocqa:validation:141:9", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7554036378860474, "entity_switch": false}
+{"qid": "topiocqa:validation:141:10", "dependency": "dependent", "gender": ["boy", "he"], "inferred_transition": false, "requirement": null, "cosine": 0.7827996015548706, "entity_switch": false}
+{"qid": "topiocqa:validation:141:13", "dependency": "standalone", "gender": ["boy", "he", "his", "them"], "inferred_transition": false, "requirement": null, "cosine": 0.7844230532646179, "entity_switch": false}
+{"qid": "topiocqa:validation:141:14", "dependency": "dependent", "gender": ["boy", "he", "his", "them"], "inferred_transition": true, "requirement": null, "cosine": 0.7751460075378418, "entity_switch": false}
+{"qid": "topiocqa:validation:142:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8641160726547241, "entity_switch": false}
+{"qid": "topiocqa:validation:142:9", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7699570655822754, "entity_switch": false}
+{"qid": "topiocqa:validation:142:11", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7789527773857117, "entity_switch": false}
+{"qid": "topiocqa:validation:142:14", "dependency": "dependent", "gender": ["he", "their", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8481794595718384, "entity_switch": false}
+{"qid": "topiocqa:validation:142:15", "dependency": "dependent", "gender": ["he", "their", "they"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.9119681715965271, "entity_switch": false}
+{"qid": "topiocqa:validation:143:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7379463911056519, "entity_switch": false}
+{"qid": "topiocqa:validation:143:6", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7708459496498108, "entity_switch": false}
+{"qid": "topiocqa:validation:143:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8586952686309814, "entity_switch": false}
+{"qid": "topiocqa:validation:143:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8320130109786987, "entity_switch": false}
+{"qid": "topiocqa:validation:143:10", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8374429941177368, "entity_switch": false}
+{"qid": "topiocqa:validation:144:3", "dependency": "standalone", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.8095440864562988, "entity_switch": false}
+{"qid": "topiocqa:validation:144:7", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8139110803604126, "entity_switch": false}
+{"qid": "topiocqa:validation:144:8", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8058689832687378, "entity_switch": false}
+{"qid": "topiocqa:validation:145:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8147220611572266, "entity_switch": false}
+{"qid": "topiocqa:validation:145:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8391934633255005, "entity_switch": false}
+{"qid": "topiocqa:validation:145:7", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7695066928863525, "entity_switch": false}
+{"qid": "topiocqa:validation:145:9", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7797991037368774, "entity_switch": false}
+{"qid": "topiocqa:validation:146:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7590639591217041, "entity_switch": false}
+{"qid": "topiocqa:validation:146:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8865174055099487, "entity_switch": false}
+{"qid": "topiocqa:validation:147:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7874060869216919, "entity_switch": false}
+{"qid": "topiocqa:validation:147:8", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7783422470092773, "entity_switch": false}
+{"qid": "topiocqa:validation:148:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7092534303665161, "entity_switch": false}
+{"qid": "topiocqa:validation:148:5", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8786923289299011, "entity_switch": false}
+{"qid": "topiocqa:validation:148:8", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8136578798294067, "entity_switch": false}
+{"qid": "topiocqa:validation:148:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8020815253257751, "entity_switch": false}
+{"qid": "topiocqa:validation:149:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7506985664367676, "entity_switch": false}
+{"qid": "topiocqa:validation:149:7", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8111057281494141, "entity_switch": false}
+{"qid": "topiocqa:validation:15:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8080785870552063, "entity_switch": false}
+{"qid": "topiocqa:validation:15:8", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7326610088348389, "entity_switch": false}
+{"qid": "topiocqa:validation:15:13", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7971415519714355, "entity_switch": false}
+{"qid": "topiocqa:validation:15:15", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7825568914413452, "entity_switch": false}
+{"qid": "topiocqa:validation:150:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8459686040878296, "entity_switch": false}
+{"qid": "topiocqa:validation:150:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7450312376022339, "entity_switch": false}
+{"qid": "topiocqa:validation:150:4", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7163407802581787, "entity_switch": false}
+{"qid": "topiocqa:validation:150:6", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7759493589401245, "entity_switch": false}
+{"qid": "topiocqa:validation:150:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8034575581550598, "entity_switch": false}
+{"qid": "topiocqa:validation:150:12", "dependency": "dependent", "gender": ["them", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8804500699043274, "entity_switch": false}
+{"qid": "topiocqa:validation:150:14", "dependency": "dependent", "gender": ["them", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8723545670509338, "entity_switch": false}
+{"qid": "topiocqa:validation:151:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8391568660736084, "entity_switch": false}
+{"qid": "topiocqa:validation:151:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7921422123908997, "entity_switch": false}
+{"qid": "topiocqa:validation:151:9", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7636492252349854, "entity_switch": false}
+{"qid": "topiocqa:validation:151:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7777647376060486, "entity_switch": false}
+{"qid": "topiocqa:validation:151:13", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7452366352081299, "entity_switch": false}
+{"qid": "topiocqa:validation:151:14", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7748508453369141, "entity_switch": false}
+{"qid": "topiocqa:validation:151:15", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7846255302429199, "entity_switch": false}
+{"qid": "topiocqa:validation:152:11", "dependency": "dependent", "gender": ["he", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8620763421058655, "entity_switch": false}
+{"qid": "topiocqa:validation:153:2", "dependency": "dependent", "gender": ["boy", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.780215322971344, "entity_switch": false}
+{"qid": "topiocqa:validation:153:3", "dependency": "standalone", "gender": ["boy", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7694827914237976, "entity_switch": false}
+{"qid": "topiocqa:validation:153:4", "dependency": "dependent", "gender": ["boy", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8004183769226074, "entity_switch": false}
+{"qid": "topiocqa:validation:153:10", "dependency": "dependent", "gender": ["boy", "her", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7648462653160095, "entity_switch": false}
+{"qid": "topiocqa:validation:153:12", "dependency": "standalone", "gender": ["boy", "her", "his", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7551435232162476, "entity_switch": false}
+{"qid": "topiocqa:validation:153:13", "dependency": "standalone", "gender": ["boy", "her", "his", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7651115655899048, "entity_switch": false}
+{"qid": "topiocqa:validation:153:14", "dependency": "standalone", "gender": ["boy", "her", "his", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.763137936592102, "entity_switch": false}
+{"qid": "topiocqa:validation:154:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8934454321861267, "entity_switch": false}
+{"qid": "topiocqa:validation:154:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8623194098472595, "entity_switch": false}
+{"qid": "topiocqa:validation:154:11", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8380227088928223, "entity_switch": false}
+{"qid": "topiocqa:validation:154:13", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.752130925655365, "entity_switch": false}
+{"qid": "topiocqa:validation:154:14", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7714763283729553, "entity_switch": false}
+{"qid": "topiocqa:validation:155:11", "dependency": "dependent", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.7842450141906738, "entity_switch": false}
+{"qid": "topiocqa:validation:155:13", "dependency": "dependent", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.8485957980155945, "entity_switch": false}
+{"qid": "topiocqa:validation:156:4", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7718027830123901, "entity_switch": false}
+{"qid": "topiocqa:validation:156:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8235586285591125, "entity_switch": false}
+{"qid": "topiocqa:validation:156:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8533020615577698, "entity_switch": false}
+{"qid": "topiocqa:validation:156:10", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7556948661804199, "entity_switch": false}
+{"qid": "topiocqa:validation:157:8", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8241134881973267, "entity_switch": false}
+{"qid": "topiocqa:validation:157:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8378071784973145, "entity_switch": false}
+{"qid": "topiocqa:validation:157:11", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.804985523223877, "entity_switch": false}
+{"qid": "topiocqa:validation:157:12", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7817636728286743, "entity_switch": false}
+{"qid": "topiocqa:validation:158:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8878442645072937, "entity_switch": false}
+{"qid": "topiocqa:validation:158:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.781247079372406, "entity_switch": false}
+{"qid": "topiocqa:validation:158:12", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8644053339958191, "entity_switch": false}
+{"qid": "topiocqa:validation:158:13", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8782953023910522, "entity_switch": false}
+{"qid": "topiocqa:validation:159:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7445687055587769, "entity_switch": false}
+{"qid": "topiocqa:validation:159:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8795211315155029, "entity_switch": false}
+{"qid": "topiocqa:validation:159:9", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8153770565986633, "entity_switch": false}
+{"qid": "topiocqa:validation:159:12", "dependency": "dependent", "gender": ["he", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7948154211044312, "entity_switch": false}
+{"qid": "topiocqa:validation:16:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7574310898780823, "entity_switch": false}
+{"qid": "topiocqa:validation:16:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9155358076095581, "entity_switch": false}
+{"qid": "topiocqa:validation:16:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8488571643829346, "entity_switch": false}
+{"qid": "topiocqa:validation:16:9", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7324848175048828, "entity_switch": false}
+{"qid": "topiocqa:validation:16:13", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8744840621948242, "entity_switch": false}
+{"qid": "topiocqa:validation:16:15", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8668074607849121, "entity_switch": false}
+{"qid": "topiocqa:validation:160:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7119194269180298, "entity_switch": false}
+{"qid": "topiocqa:validation:161:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.6867548227310181, "entity_switch": false}
+{"qid": "topiocqa:validation:161:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.801864743232727, "entity_switch": false}
+{"qid": "topiocqa:validation:161:10", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7857462167739868, "entity_switch": false}
+{"qid": "topiocqa:validation:161:13", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7937734127044678, "entity_switch": false}
+{"qid": "topiocqa:validation:161:14", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8090165853500366, "entity_switch": false}
+{"qid": "topiocqa:validation:162:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.6914008855819702, "entity_switch": false}
+{"qid": "topiocqa:validation:162:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8204580545425415, "entity_switch": false}
+{"qid": "topiocqa:validation:162:4", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8142938613891602, "entity_switch": false}
+{"qid": "topiocqa:validation:162:6", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8787930011749268, "entity_switch": false}
+{"qid": "topiocqa:validation:162:7", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.831628143787384, "entity_switch": false}
+{"qid": "topiocqa:validation:162:8", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7918155193328857, "entity_switch": false}
+{"qid": "topiocqa:validation:163:2", "dependency": "dependent", "gender": ["girl"], "inferred_transition": true, "requirement": null, "cosine": 0.7511355876922607, "entity_switch": false}
+{"qid": "topiocqa:validation:163:6", "dependency": "dependent", "gender": ["girl"], "inferred_transition": true, "requirement": null, "cosine": 0.7518151998519897, "entity_switch": false}
+{"qid": "topiocqa:validation:163:7", "dependency": "dependent", "gender": ["girl", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8352711796760559, "entity_switch": false}
+{"qid": "topiocqa:validation:163:9", "dependency": "dependent", "gender": ["girl", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7665323615074158, "entity_switch": false}
+{"qid": "topiocqa:validation:163:10", "dependency": "dependent", "gender": ["girl", "he", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8383325338363647, "entity_switch": false}
+{"qid": "topiocqa:validation:163:11", "dependency": "dependent", "gender": ["girl", "he", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.763480544090271, "entity_switch": false}
+{"qid": "topiocqa:validation:163:12", "dependency": "dependent", "gender": ["girl", "he", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7017168402671814, "entity_switch": false}
+{"qid": "topiocqa:validation:163:13", "dependency": "dependent", "gender": ["female", "girl", "he", "his", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8767821192741394, "entity_switch": false}
+{"qid": "topiocqa:validation:164:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7912873029708862, "entity_switch": false}
+{"qid": "topiocqa:validation:164:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8383839130401611, "entity_switch": false}
+{"qid": "topiocqa:validation:164:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8900344371795654, "entity_switch": false}
+{"qid": "topiocqa:validation:164:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8975282907485962, "entity_switch": false}
+{"qid": "topiocqa:validation:164:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.7971206903457642, "entity_switch": false}
+{"qid": "topiocqa:validation:165:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7794722318649292, "entity_switch": false}
+{"qid": "topiocqa:validation:165:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9352258443832397, "entity_switch": false}
+{"qid": "topiocqa:validation:165:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8213022947311401, "entity_switch": false}
+{"qid": "topiocqa:validation:165:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.846808910369873, "entity_switch": false}
+{"qid": "topiocqa:validation:165:11", "dependency": "standalone", "gender": ["her"], "inferred_transition": true, "requirement": null, "cosine": 0.772426962852478, "entity_switch": false}
+{"qid": "topiocqa:validation:166:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8546228408813477, "entity_switch": false}
+{"qid": "topiocqa:validation:166:7", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.7862990498542786, "entity_switch": false}
+{"qid": "topiocqa:validation:167:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7962490320205688, "entity_switch": false}
+{"qid": "topiocqa:validation:168:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.812921941280365, "entity_switch": false}
+{"qid": "topiocqa:validation:168:7", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7734189629554749, "entity_switch": false}
+{"qid": "topiocqa:validation:168:8", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7369074821472168, "entity_switch": false}
+{"qid": "topiocqa:validation:168:9", "dependency": "dependent", "gender": ["his"], "inferred_transition": true, "requirement": null, "cosine": 0.7342174053192139, "entity_switch": false}
+{"qid": "topiocqa:validation:169:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7509183883666992, "entity_switch": false}
+{"qid": "topiocqa:validation:169:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7758013010025024, "entity_switch": false}
+{"qid": "topiocqa:validation:169:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8634877800941467, "entity_switch": false}
+{"qid": "topiocqa:validation:169:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8449498414993286, "entity_switch": false}
+{"qid": "topiocqa:validation:169:11", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7787179946899414, "entity_switch": false}
+{"qid": "topiocqa:validation:169:14", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8093189001083374, "entity_switch": false}
+{"qid": "topiocqa:validation:17:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7648142576217651, "entity_switch": false}
+{"qid": "topiocqa:validation:17:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8014920353889465, "entity_switch": false}
+{"qid": "topiocqa:validation:17:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8252800107002258, "entity_switch": false}
+{"qid": "topiocqa:validation:17:5", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.9870269894599915, "entity_switch": false}
+{"qid": "topiocqa:validation:17:6", "dependency": "dependent", "gender": ["they"], "inferred_transition": true, "requirement": null, "cosine": 0.7764776945114136, "entity_switch": false}
+{"qid": "topiocqa:validation:17:7", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8836079835891724, "entity_switch": false}
+{"qid": "topiocqa:validation:17:9", "dependency": "dependent", "gender": ["he", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7657623291015625, "entity_switch": false}
+{"qid": "topiocqa:validation:170:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7772901058197021, "entity_switch": false}
+{"qid": "topiocqa:validation:170:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8377156257629395, "entity_switch": false}
+{"qid": "topiocqa:validation:170:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8354722261428833, "entity_switch": false}
+{"qid": "topiocqa:validation:171:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7620022892951965, "entity_switch": false}
+{"qid": "topiocqa:validation:171:6", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7937548756599426, "entity_switch": false}
+{"qid": "topiocqa:validation:172:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7206369638442993, "entity_switch": false}
+{"qid": "topiocqa:validation:172:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8593328595161438, "entity_switch": false}
+{"qid": "topiocqa:validation:172:4", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7783054113388062, "entity_switch": false}
+{"qid": "topiocqa:validation:172:5", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7639434337615967, "entity_switch": false}
+{"qid": "topiocqa:validation:172:6", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7759153842926025, "entity_switch": false}
+{"qid": "topiocqa:validation:172:8", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8058843612670898, "entity_switch": false}
+{"qid": "topiocqa:validation:172:9", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8648414015769958, "entity_switch": false}
+{"qid": "topiocqa:validation:172:10", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7544553875923157, "entity_switch": false}
+{"qid": "topiocqa:validation:173:6", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8004509210586548, "entity_switch": false}
+{"qid": "topiocqa:validation:173:7", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7758153676986694, "entity_switch": false}
+{"qid": "topiocqa:validation:173:11", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.743569016456604, "entity_switch": false}
+{"qid": "topiocqa:validation:173:12", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7879523038864136, "entity_switch": false}
+{"qid": "topiocqa:validation:173:13", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.842307984828949, "entity_switch": false}
+{"qid": "topiocqa:validation:173:14", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.858975887298584, "entity_switch": false}
+{"qid": "topiocqa:validation:173:15", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8262770175933838, "entity_switch": false}
+{"qid": "topiocqa:validation:174:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7481358051300049, "entity_switch": false}
+{"qid": "topiocqa:validation:174:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8509436845779419, "entity_switch": false}
+{"qid": "topiocqa:validation:174:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8450809717178345, "entity_switch": false}
+{"qid": "topiocqa:validation:174:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8776707649230957, "entity_switch": false}
+{"qid": "topiocqa:validation:174:7", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8175995349884033, "entity_switch": false}
+{"qid": "topiocqa:validation:174:8", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7868540287017822, "entity_switch": false}
+{"qid": "topiocqa:validation:174:10", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7846508026123047, "entity_switch": false}
+{"qid": "topiocqa:validation:175:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8221926689147949, "entity_switch": false}
+{"qid": "topiocqa:validation:176:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8513607382774353, "entity_switch": false}
+{"qid": "topiocqa:validation:176:9", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7852810025215149, "entity_switch": false}
+{"qid": "topiocqa:validation:176:10", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8330776691436768, "entity_switch": false}
+{"qid": "topiocqa:validation:176:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7990970611572266, "entity_switch": false}
+{"qid": "topiocqa:validation:176:14", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7954698801040649, "entity_switch": false}
+{"qid": "topiocqa:validation:177:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7720463871955872, "entity_switch": false}
+{"qid": "topiocqa:validation:177:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8205220699310303, "entity_switch": false}
+{"qid": "topiocqa:validation:177:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7994937896728516, "entity_switch": false}
+{"qid": "topiocqa:validation:177:6", "dependency": "standalone", "gender": ["female"], "inferred_transition": false, "requirement": null, "cosine": 0.8206040859222412, "entity_switch": false}
+{"qid": "topiocqa:validation:177:7", "dependency": "dependent", "gender": ["female"], "inferred_transition": true, "requirement": null, "cosine": 0.7733640074729919, "entity_switch": false}
+{"qid": "topiocqa:validation:177:10", "dependency": "standalone", "gender": ["female", "he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.7847615480422974, "entity_switch": false}
+{"qid": "topiocqa:validation:177:11", "dependency": "standalone", "gender": ["female", "he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.851132869720459, "entity_switch": false}
+{"qid": "topiocqa:validation:177:12", "dependency": "standalone", "gender": ["female", "he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8253645896911621, "entity_switch": false}
+{"qid": "topiocqa:validation:177:13", "dependency": "dependent", "gender": ["female", "he", "his", "their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8019171953201294, "entity_switch": false}
+{"qid": "topiocqa:validation:178:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7654630541801453, "entity_switch": false}
+{"qid": "topiocqa:validation:178:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8465296030044556, "entity_switch": false}
+{"qid": "topiocqa:validation:178:10", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8242521286010742, "entity_switch": false}
+{"qid": "topiocqa:validation:179:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.817833662033081, "entity_switch": false}
+{"qid": "topiocqa:validation:179:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8050563335418701, "entity_switch": false}
+{"qid": "topiocqa:validation:179:7", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7761086821556091, "entity_switch": false}
+{"qid": "topiocqa:validation:179:8", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7698606252670288, "entity_switch": false}
+{"qid": "topiocqa:validation:18:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8752034902572632, "entity_switch": false}
+{"qid": "topiocqa:validation:18:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7804062366485596, "entity_switch": false}
+{"qid": "topiocqa:validation:18:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8349748849868774, "entity_switch": false}
+{"qid": "topiocqa:validation:18:13", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7645075917243958, "entity_switch": false}
+{"qid": "topiocqa:validation:180:8", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7563478946685791, "entity_switch": false}
+{"qid": "topiocqa:validation:180:9", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7380862236022949, "entity_switch": false}
+{"qid": "topiocqa:validation:181:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.768211841583252, "entity_switch": false}
+{"qid": "topiocqa:validation:181:10", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.9174346923828125, "entity_switch": false}
+{"qid": "topiocqa:validation:181:11", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7848237752914429, "entity_switch": false}
+{"qid": "topiocqa:validation:182:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7470220327377319, "entity_switch": false}
+{"qid": "topiocqa:validation:182:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.816118597984314, "entity_switch": false}
+{"qid": "topiocqa:validation:182:7", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7906053066253662, "entity_switch": false}
+{"qid": "topiocqa:validation:182:11", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7619724273681641, "entity_switch": false}
+{"qid": "topiocqa:validation:183:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8967419266700745, "entity_switch": false}
+{"qid": "topiocqa:validation:183:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "replacement", "cosine": 0.7946335673332214, "entity_switch": false}
+{"qid": "topiocqa:validation:183:5", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.7882688045501709, "entity_switch": false}
+{"qid": "topiocqa:validation:183:7", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7879427075386047, "entity_switch": false}
+{"qid": "topiocqa:validation:183:9", "dependency": "dependent", "gender": ["he", "his", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7631778717041016, "entity_switch": false}
+{"qid": "topiocqa:validation:183:10", "dependency": "dependent", "gender": ["he", "his", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7925390005111694, "entity_switch": false}
+{"qid": "topiocqa:validation:183:12", "dependency": "dependent", "gender": ["he", "his", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8812677264213562, "entity_switch": false}
+{"qid": "topiocqa:validation:184:8", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8408335447311401, "entity_switch": false}
+{"qid": "topiocqa:validation:184:10", "dependency": "dependent", "gender": ["father", "he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.851131796836853, "entity_switch": false}
+{"qid": "topiocqa:validation:184:11", "dependency": "dependent", "gender": ["father", "he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8179925084114075, "entity_switch": false}
+{"qid": "topiocqa:validation:185:6", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7551308870315552, "entity_switch": false}
+{"qid": "topiocqa:validation:185:7", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7721970081329346, "entity_switch": false}
+{"qid": "topiocqa:validation:186:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7640994191169739, "entity_switch": false}
+{"qid": "topiocqa:validation:186:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7736067771911621, "entity_switch": false}
+{"qid": "topiocqa:validation:186:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8104642033576965, "entity_switch": false}
+{"qid": "topiocqa:validation:186:9", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7219178676605225, "entity_switch": false}
+{"qid": "topiocqa:validation:186:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7908014059066772, "entity_switch": false}
+{"qid": "topiocqa:validation:186:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8169957399368286, "entity_switch": false}
+{"qid": "topiocqa:validation:187:2", "dependency": "dependent", "gender": ["their"], "inferred_transition": true, "requirement": null, "cosine": 0.7198022603988647, "entity_switch": false}
+{"qid": "topiocqa:validation:187:4", "dependency": "dependent", "gender": ["he", "their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8068588972091675, "entity_switch": false}
+{"qid": "topiocqa:validation:187:11", "dependency": "dependent", "gender": ["he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8746997117996216, "entity_switch": false}
+{"qid": "topiocqa:validation:187:14", "dependency": "dependent", "gender": ["he", "his", "she", "their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8735848665237427, "entity_switch": false}
+{"qid": "topiocqa:validation:187:15", "dependency": "standalone", "gender": ["he", "his", "she", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8320105075836182, "entity_switch": false}
+{"qid": "topiocqa:validation:187:16", "dependency": "dependent", "gender": ["he", "his", "she", "their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.870705246925354, "entity_switch": false}
+{"qid": "topiocqa:validation:188:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8017241954803467, "entity_switch": false}
+{"qid": "topiocqa:validation:189:4", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7631772756576538, "entity_switch": false}
+{"qid": "topiocqa:validation:189:11", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7912546992301941, "entity_switch": false}
+{"qid": "topiocqa:validation:189:13", "dependency": "standalone", "gender": ["he", "her", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.777462363243103, "entity_switch": false}
+{"qid": "topiocqa:validation:189:14", "dependency": "dependent", "gender": ["he", "her", "his", "wife"], "inferred_transition": true, "requirement": null, "cosine": 0.7515977025032043, "entity_switch": false}
+{"qid": "topiocqa:validation:19:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7249237298965454, "entity_switch": false}
+{"qid": "topiocqa:validation:19:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8380967378616333, "entity_switch": false}
+{"qid": "topiocqa:validation:19:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8946394324302673, "entity_switch": false}
+{"qid": "topiocqa:validation:19:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.839806318283081, "entity_switch": false}
+{"qid": "topiocqa:validation:19:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8402136564254761, "entity_switch": false}
+{"qid": "topiocqa:validation:19:12", "dependency": "standalone", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.788958728313446, "entity_switch": false}
+{"qid": "topiocqa:validation:19:14", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7563556432723999, "entity_switch": false}
+{"qid": "topiocqa:validation:190:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.795774519443512, "entity_switch": false}
+{"qid": "topiocqa:validation:190:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8589884042739868, "entity_switch": false}
+{"qid": "topiocqa:validation:190:13", "dependency": "dependent", "gender": ["her"], "inferred_transition": false, "requirement": null, "cosine": 0.8382925987243652, "entity_switch": false}
+{"qid": "topiocqa:validation:191:6", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8035131692886353, "entity_switch": false}
+{"qid": "topiocqa:validation:191:9", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8287136554718018, "entity_switch": false}
+{"qid": "topiocqa:validation:191:11", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8298560380935669, "entity_switch": false}
+{"qid": "topiocqa:validation:193:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.762320876121521, "entity_switch": false}
+{"qid": "topiocqa:validation:193:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8211151957511902, "entity_switch": false}
+{"qid": "topiocqa:validation:194:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7555786371231079, "entity_switch": false}
+{"qid": "topiocqa:validation:195:6", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8719514608383179, "entity_switch": false}
+{"qid": "topiocqa:validation:195:7", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7459179162979126, "entity_switch": false}
+{"qid": "topiocqa:validation:196:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8372153639793396, "entity_switch": false}
+{"qid": "topiocqa:validation:196:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9232239127159119, "entity_switch": false}
+{"qid": "topiocqa:validation:197:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7178249359130859, "entity_switch": false}
+{"qid": "topiocqa:validation:197:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8638029098510742, "entity_switch": false}
+{"qid": "topiocqa:validation:197:10", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8385634422302246, "entity_switch": false}
+{"qid": "topiocqa:validation:198:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8021137714385986, "entity_switch": false}
+{"qid": "topiocqa:validation:198:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8413411378860474, "entity_switch": false}
+{"qid": "topiocqa:validation:199:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7284542322158813, "entity_switch": false}
+{"qid": "topiocqa:validation:199:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7763243913650513, "entity_switch": false}
+{"qid": "topiocqa:validation:199:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.787594199180603, "entity_switch": false}
+{"qid": "topiocqa:validation:199:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8215295672416687, "entity_switch": false}
+{"qid": "topiocqa:validation:199:12", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7694834470748901, "entity_switch": false}
+{"qid": "topiocqa:validation:199:14", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.833074688911438, "entity_switch": false}
+{"qid": "topiocqa:validation:199:15", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7799888253211975, "entity_switch": false}
+{"qid": "topiocqa:validation:2:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.818761944770813, "entity_switch": false}
+{"qid": "topiocqa:validation:2:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.845857560634613, "entity_switch": false}
+{"qid": "topiocqa:validation:2:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8250926733016968, "entity_switch": false}
+{"qid": "topiocqa:validation:2:10", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7674823999404907, "entity_switch": false}
+{"qid": "topiocqa:validation:2:11", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8281296491622925, "entity_switch": false}
+{"qid": "topiocqa:validation:2:12", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8500601053237915, "entity_switch": false}
+{"qid": "topiocqa:validation:2:13", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8717402219772339, "entity_switch": false}
+{"qid": "topiocqa:validation:2:14", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9247575998306274, "entity_switch": false}
+{"qid": "topiocqa:validation:20:8", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8745205402374268, "entity_switch": false}
+{"qid": "topiocqa:validation:200:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7788131237030029, "entity_switch": false}
+{"qid": "topiocqa:validation:200:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8557426929473877, "entity_switch": false}
+{"qid": "topiocqa:validation:200:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8607254028320312, "entity_switch": false}
+{"qid": "topiocqa:validation:200:12", "dependency": "dependent", "gender": ["they"], "inferred_transition": true, "requirement": null, "cosine": 0.7771905660629272, "entity_switch": false}
+{"qid": "topiocqa:validation:200:13", "dependency": "standalone", "gender": ["them", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.9053394794464111, "entity_switch": false}
+{"qid": "topiocqa:validation:201:6", "dependency": "dependent", "gender": ["he", "her", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.74894779920578, "entity_switch": false}
+{"qid": "topiocqa:validation:201:7", "dependency": "dependent", "gender": ["he", "her", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7591240406036377, "entity_switch": false}
+{"qid": "topiocqa:validation:202:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8367879390716553, "entity_switch": false}
+{"qid": "topiocqa:validation:203:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7896568775177002, "entity_switch": false}
+{"qid": "topiocqa:validation:203:9", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8549139499664307, "entity_switch": false}
+{"qid": "topiocqa:validation:203:11", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7955918312072754, "entity_switch": false}
+{"qid": "topiocqa:validation:203:12", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7681360244750977, "entity_switch": false}
+{"qid": "topiocqa:validation:204:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.687056303024292, "entity_switch": false}
+{"qid": "topiocqa:validation:204:5", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.9174425601959229, "entity_switch": false}
+{"qid": "topiocqa:validation:204:7", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8076672554016113, "entity_switch": false}
+{"qid": "topiocqa:validation:204:10", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8571352958679199, "entity_switch": false}
+{"qid": "topiocqa:validation:205:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8958041667938232, "entity_switch": false}
+{"qid": "topiocqa:validation:205:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7714661359786987, "entity_switch": false}
+{"qid": "topiocqa:validation:205:5", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7312450408935547, "entity_switch": false}
+{"qid": "topiocqa:validation:205:7", "dependency": "standalone", "gender": ["they"], "inferred_transition": true, "requirement": null, "cosine": 0.777951717376709, "entity_switch": false}
+{"qid": "topiocqa:validation:205:11", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.789574384689331, "entity_switch": false}
+{"qid": "topiocqa:validation:21:4", "dependency": "standalone", "gender": ["them", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8574215173721313, "entity_switch": false}
+{"qid": "topiocqa:validation:21:8", "dependency": "dependent", "gender": ["them", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7951359152793884, "entity_switch": false}
+{"qid": "topiocqa:validation:21:10", "dependency": "dependent", "gender": ["them", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.815706729888916, "entity_switch": false}
+{"qid": "topiocqa:validation:21:11", "dependency": "dependent", "gender": ["them", "they"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8883205056190491, "entity_switch": false}
+{"qid": "topiocqa:validation:21:12", "dependency": "dependent", "gender": ["them", "they"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8302199840545654, "entity_switch": false}
+{"qid": "topiocqa:validation:21:13", "dependency": "standalone", "gender": ["them", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7844864726066589, "entity_switch": false}
+{"qid": "topiocqa:validation:22:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7333930134773254, "entity_switch": false}
+{"qid": "topiocqa:validation:22:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.761867344379425, "entity_switch": false}
+{"qid": "topiocqa:validation:23:3", "dependency": "dependent", "gender": ["she"], "inferred_transition": false, "requirement": null, "cosine": 0.8720211982727051, "entity_switch": false}
+{"qid": "topiocqa:validation:23:8", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7861320972442627, "entity_switch": false}
+{"qid": "topiocqa:validation:23:11", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7940298318862915, "entity_switch": false}
+{"qid": "topiocqa:validation:24:3", "dependency": "dependent", "gender": ["boy"], "inferred_transition": false, "requirement": null, "cosine": 0.825195848941803, "entity_switch": false}
+{"qid": "topiocqa:validation:24:4", "dependency": "dependent", "gender": ["boy"], "inferred_transition": false, "requirement": null, "cosine": 0.8215335607528687, "entity_switch": false}
+{"qid": "topiocqa:validation:24:6", "dependency": "dependent", "gender": ["boy", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7919065952301025, "entity_switch": false}
+{"qid": "topiocqa:validation:24:8", "dependency": "dependent", "gender": ["boy", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8222837448120117, "entity_switch": false}
+{"qid": "topiocqa:validation:24:10", "dependency": "standalone", "gender": ["boy", "his", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7896718978881836, "entity_switch": false}
+{"qid": "topiocqa:validation:25:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8016547560691833, "entity_switch": false}
+{"qid": "topiocqa:validation:25:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8953925967216492, "entity_switch": false}
+{"qid": "topiocqa:validation:25:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8875038623809814, "entity_switch": false}
+{"qid": "topiocqa:validation:25:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.81577068567276, "entity_switch": false}
+{"qid": "topiocqa:validation:26:7", "dependency": "dependent", "gender": ["they"], "inferred_transition": true, "requirement": null, "cosine": 0.7765723466873169, "entity_switch": false}
+{"qid": "topiocqa:validation:26:9", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.870803713798523, "entity_switch": false}
+{"qid": "topiocqa:validation:27:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7930328249931335, "entity_switch": false}
+{"qid": "topiocqa:validation:27:5", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7744323015213013, "entity_switch": false}
+{"qid": "topiocqa:validation:27:6", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7770253419876099, "entity_switch": false}
+{"qid": "topiocqa:validation:27:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8899718523025513, "entity_switch": false}
+{"qid": "topiocqa:validation:27:9", "dependency": "dependent", "gender": ["he", "him"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8408805131912231, "entity_switch": false}
+{"qid": "topiocqa:validation:28:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.755886971950531, "entity_switch": false}
+{"qid": "topiocqa:validation:28:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7499713897705078, "entity_switch": false}
+{"qid": "topiocqa:validation:28:4", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7044697999954224, "entity_switch": false}
+{"qid": "topiocqa:validation:28:11", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7641580104827881, "entity_switch": false}
+{"qid": "topiocqa:validation:28:12", "dependency": "standalone", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7327238321304321, "entity_switch": false}
+{"qid": "topiocqa:validation:28:13", "dependency": "standalone", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7462817430496216, "entity_switch": false}
+{"qid": "topiocqa:validation:29:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8618930578231812, "entity_switch": false}
+{"qid": "topiocqa:validation:29:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8199356198310852, "entity_switch": false}
+{"qid": "topiocqa:validation:3:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8944710493087769, "entity_switch": false}
+{"qid": "topiocqa:validation:3:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8667947053909302, "entity_switch": false}
+{"qid": "topiocqa:validation:3:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8031689524650574, "entity_switch": false}
+{"qid": "topiocqa:validation:3:10", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8553374409675598, "entity_switch": false}
+{"qid": "topiocqa:validation:3:11", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8378909826278687, "entity_switch": false}
+{"qid": "topiocqa:validation:3:12", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8504077792167664, "entity_switch": false}
+{"qid": "topiocqa:validation:30:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7173042297363281, "entity_switch": false}
+{"qid": "topiocqa:validation:30:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7751219272613525, "entity_switch": false}
+{"qid": "topiocqa:validation:30:7", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.764169454574585, "entity_switch": false}
+{"qid": "topiocqa:validation:30:11", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8542925119400024, "entity_switch": false}
+{"qid": "topiocqa:validation:30:14", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7566385865211487, "entity_switch": false}
+{"qid": "topiocqa:validation:30:15", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8295384049415588, "entity_switch": false}
+{"qid": "topiocqa:validation:31:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8897441029548645, "entity_switch": false}
+{"qid": "topiocqa:validation:31:6", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7672923803329468, "entity_switch": false}
+{"qid": "topiocqa:validation:31:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7895731925964355, "entity_switch": false}
+{"qid": "topiocqa:validation:31:8", "dependency": "standalone", "gender": ["her"], "inferred_transition": true, "requirement": null, "cosine": 0.7549233436584473, "entity_switch": false}
+{"qid": "topiocqa:validation:31:9", "dependency": "dependent", "gender": ["her"], "inferred_transition": false, "requirement": null, "cosine": 0.7868630290031433, "entity_switch": false}
+{"qid": "topiocqa:validation:31:12", "dependency": "dependent", "gender": ["her"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.853780210018158, "entity_switch": false}
+{"qid": "topiocqa:validation:32:2", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7214123010635376, "entity_switch": false}
+{"qid": "topiocqa:validation:32:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7940394878387451, "entity_switch": false}
+{"qid": "topiocqa:validation:32:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8360258340835571, "entity_switch": false}
+{"qid": "topiocqa:validation:33:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7459458708763123, "entity_switch": false}
+{"qid": "topiocqa:validation:33:4", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7698900699615479, "entity_switch": false}
+{"qid": "topiocqa:validation:33:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8188587427139282, "entity_switch": false}
+{"qid": "topiocqa:validation:33:10", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7736525535583496, "entity_switch": false}
+{"qid": "topiocqa:validation:34:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8470197319984436, "entity_switch": false}
+{"qid": "topiocqa:validation:34:5", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.875361442565918, "entity_switch": false}
+{"qid": "topiocqa:validation:34:6", "dependency": "standalone", "gender": ["their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8763463497161865, "entity_switch": false}
+{"qid": "topiocqa:validation:34:10", "dependency": "standalone", "gender": ["he", "his", "their"], "inferred_transition": true, "requirement": null, "cosine": 0.7576455473899841, "entity_switch": false}
+{"qid": "topiocqa:validation:34:12", "dependency": "dependent", "gender": ["he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.9075087904930115, "entity_switch": false}
+{"qid": "topiocqa:validation:34:13", "dependency": "dependent", "gender": ["he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.8351434469223022, "entity_switch": false}
+{"qid": "topiocqa:validation:35:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8174856901168823, "entity_switch": false}
+{"qid": "topiocqa:validation:35:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8887133002281189, "entity_switch": false}
+{"qid": "topiocqa:validation:35:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8294593095779419, "entity_switch": false}
+{"qid": "topiocqa:validation:35:7", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7465094327926636, "entity_switch": false}
+{"qid": "topiocqa:validation:35:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8106223344802856, "entity_switch": false}
+{"qid": "topiocqa:validation:35:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8439573049545288, "entity_switch": false}
+{"qid": "topiocqa:validation:35:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8281947374343872, "entity_switch": false}
+{"qid": "topiocqa:validation:35:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8416801691055298, "entity_switch": false}
+{"qid": "topiocqa:validation:35:13", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8538875579833984, "entity_switch": false}
+{"qid": "topiocqa:validation:36:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8214815855026245, "entity_switch": false}
+{"qid": "topiocqa:validation:36:8", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7713056802749634, "entity_switch": false}
+{"qid": "topiocqa:validation:36:11", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.854870080947876, "entity_switch": false}
+{"qid": "topiocqa:validation:36:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8697434663772583, "entity_switch": false}
+{"qid": "topiocqa:validation:37:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7495986223220825, "entity_switch": false}
+{"qid": "topiocqa:validation:37:6", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7720873355865479, "entity_switch": false}
+{"qid": "topiocqa:validation:37:7", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7711673974990845, "entity_switch": false}
+{"qid": "topiocqa:validation:37:9", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7934975624084473, "entity_switch": false}
+{"qid": "topiocqa:validation:37:13", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8151229619979858, "entity_switch": false}
+{"qid": "topiocqa:validation:37:14", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7960509061813354, "entity_switch": false}
+{"qid": "topiocqa:validation:38:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.792384684085846, "entity_switch": false}
+{"qid": "topiocqa:validation:38:5", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8143737316131592, "entity_switch": false}
+{"qid": "topiocqa:validation:38:8", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7912098169326782, "entity_switch": false}
+{"qid": "topiocqa:validation:38:9", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.9023420810699463, "entity_switch": false}
+{"qid": "topiocqa:validation:38:10", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7694324851036072, "entity_switch": false}
+{"qid": "topiocqa:validation:38:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8079304695129395, "entity_switch": false}
+{"qid": "topiocqa:validation:38:12", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8340765237808228, "entity_switch": false}
+{"qid": "topiocqa:validation:38:13", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7536113262176514, "entity_switch": false}
+{"qid": "topiocqa:validation:39:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7793879508972168, "entity_switch": false}
+{"qid": "topiocqa:validation:39:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8301069736480713, "entity_switch": false}
+{"qid": "topiocqa:validation:39:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.791360080242157, "entity_switch": false}
+{"qid": "topiocqa:validation:39:10", "dependency": "dependent", "gender": ["him"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8425930738449097, "entity_switch": false}
+{"qid": "topiocqa:validation:39:12", "dependency": "standalone", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7596833109855652, "entity_switch": false}
+{"qid": "topiocqa:validation:39:13", "dependency": "standalone", "gender": ["he", "him", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7989805936813354, "entity_switch": false}
+{"qid": "topiocqa:validation:39:15", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8165974617004395, "entity_switch": false}
+{"qid": "topiocqa:validation:4:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.6926958560943604, "entity_switch": false}
+{"qid": "topiocqa:validation:4:5", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": true, "requirement": null, "cosine": 0.7464864253997803, "entity_switch": false}
+{"qid": "topiocqa:validation:4:6", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7809879779815674, "entity_switch": false}
+{"qid": "topiocqa:validation:40:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7501479387283325, "entity_switch": false}
+{"qid": "topiocqa:validation:40:3", "dependency": "standalone", "gender": ["she"], "inferred_transition": false, "requirement": null, "cosine": 0.822185218334198, "entity_switch": false}
+{"qid": "topiocqa:validation:40:4", "dependency": "dependent", "gender": ["she"], "inferred_transition": false, "requirement": null, "cosine": 0.8796370029449463, "entity_switch": false}
+{"qid": "topiocqa:validation:40:6", "dependency": "dependent", "gender": ["she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8176566958427429, "entity_switch": false}
+{"qid": "topiocqa:validation:40:9", "dependency": "standalone", "gender": ["he", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7963021993637085, "entity_switch": false}
+{"qid": "topiocqa:validation:41:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7635297775268555, "entity_switch": false}
+{"qid": "topiocqa:validation:41:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8003929853439331, "entity_switch": false}
+{"qid": "topiocqa:validation:41:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7904438972473145, "entity_switch": false}
+{"qid": "topiocqa:validation:42:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7567086815834045, "entity_switch": false}
+{"qid": "topiocqa:validation:42:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8200989961624146, "entity_switch": false}
+{"qid": "topiocqa:validation:42:8", "dependency": "standalone", "gender": ["him", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7884417772293091, "entity_switch": false}
+{"qid": "topiocqa:validation:42:9", "dependency": "standalone", "gender": ["him", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7546547055244446, "entity_switch": false}
+{"qid": "topiocqa:validation:43:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.834048867225647, "entity_switch": false}
+{"qid": "topiocqa:validation:43:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.847657322883606, "entity_switch": false}
+{"qid": "topiocqa:validation:43:7", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8785352110862732, "entity_switch": false}
+{"qid": "topiocqa:validation:43:9", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.816510021686554, "entity_switch": false}
+{"qid": "topiocqa:validation:44:7", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8291913866996765, "entity_switch": false}
+{"qid": "topiocqa:validation:44:10", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7658144235610962, "entity_switch": false}
+{"qid": "topiocqa:validation:44:12", "dependency": "dependent", "gender": ["his", "their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8359135389328003, "entity_switch": false}
+{"qid": "topiocqa:validation:45:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7615245580673218, "entity_switch": false}
+{"qid": "topiocqa:validation:46:7", "dependency": "dependent", "gender": ["she"], "inferred_transition": true, "requirement": null, "cosine": 0.779434084892273, "entity_switch": false}
+{"qid": "topiocqa:validation:47:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7656499147415161, "entity_switch": false}
+{"qid": "topiocqa:validation:47:6", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8551453351974487, "entity_switch": false}
+{"qid": "topiocqa:validation:47:10", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8520551323890686, "entity_switch": false}
+{"qid": "topiocqa:validation:47:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.9010224938392639, "entity_switch": false}
+{"qid": "topiocqa:validation:48:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8464517593383789, "entity_switch": false}
+{"qid": "topiocqa:validation:48:11", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.8137396574020386, "entity_switch": false}
+{"qid": "topiocqa:validation:49:8", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.9114360809326172, "entity_switch": false}
+{"qid": "topiocqa:validation:5:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7440425157546997, "entity_switch": false}
+{"qid": "topiocqa:validation:5:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8730475306510925, "entity_switch": false}
+{"qid": "topiocqa:validation:5:6", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8305647373199463, "entity_switch": false}
+{"qid": "topiocqa:validation:50:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8558739423751831, "entity_switch": false}
+{"qid": "topiocqa:validation:50:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7922708988189697, "entity_switch": false}
+{"qid": "topiocqa:validation:50:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8142123222351074, "entity_switch": false}
+{"qid": "topiocqa:validation:50:13", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7758079767227173, "entity_switch": false}
+{"qid": "topiocqa:validation:51:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8696272969245911, "entity_switch": false}
+{"qid": "topiocqa:validation:51:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.862127959728241, "entity_switch": false}
+{"qid": "topiocqa:validation:51:9", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.859140932559967, "entity_switch": false}
+{"qid": "topiocqa:validation:52:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8530513644218445, "entity_switch": false}
+{"qid": "topiocqa:validation:52:9", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8535252213478088, "entity_switch": false}
+{"qid": "topiocqa:validation:52:10", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8282058238983154, "entity_switch": false}
+{"qid": "topiocqa:validation:52:11", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.9307979941368103, "entity_switch": false}
+{"qid": "topiocqa:validation:52:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.843666672706604, "entity_switch": false}
+{"qid": "topiocqa:validation:52:13", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8816003799438477, "entity_switch": false}
+{"qid": "topiocqa:validation:52:14", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8048464059829712, "entity_switch": false}
+{"qid": "topiocqa:validation:52:15", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7619590759277344, "entity_switch": false}
+{"qid": "topiocqa:validation:53:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7779946327209473, "entity_switch": false}
+{"qid": "topiocqa:validation:53:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8712253570556641, "entity_switch": false}
+{"qid": "topiocqa:validation:53:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7336556315422058, "entity_switch": false}
+{"qid": "topiocqa:validation:53:13", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8998578190803528, "entity_switch": false}
+{"qid": "topiocqa:validation:54:10", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.765018105506897, "entity_switch": false}
+{"qid": "topiocqa:validation:55:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7547373175621033, "entity_switch": false}
+{"qid": "topiocqa:validation:55:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8285477161407471, "entity_switch": false}
+{"qid": "topiocqa:validation:55:8", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8213866353034973, "entity_switch": false}
+{"qid": "topiocqa:validation:55:9", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8721851110458374, "entity_switch": false}
+{"qid": "topiocqa:validation:55:11", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.7828547358512878, "entity_switch": false}
+{"qid": "topiocqa:validation:56:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7644720077514648, "entity_switch": false}
+{"qid": "topiocqa:validation:56:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8161595463752747, "entity_switch": false}
+{"qid": "topiocqa:validation:56:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7912139296531677, "entity_switch": false}
+{"qid": "topiocqa:validation:56:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8429605960845947, "entity_switch": false}
+{"qid": "topiocqa:validation:57:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7760980725288391, "entity_switch": false}
+{"qid": "topiocqa:validation:57:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8186445236206055, "entity_switch": false}
+{"qid": "topiocqa:validation:57:9", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7716385126113892, "entity_switch": false}
+{"qid": "topiocqa:validation:57:10", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7690048217773438, "entity_switch": false}
+{"qid": "topiocqa:validation:58:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8640414476394653, "entity_switch": false}
+{"qid": "topiocqa:validation:58:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8719104528427124, "entity_switch": false}
+{"qid": "topiocqa:validation:58:10", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7520323991775513, "entity_switch": false}
+{"qid": "topiocqa:validation:58:13", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8152168989181519, "entity_switch": false}
+{"qid": "topiocqa:validation:58:14", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8099228143692017, "entity_switch": false}
+{"qid": "topiocqa:validation:59:5", "dependency": "standalone", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.8080620765686035, "entity_switch": false}
+{"qid": "topiocqa:validation:59:9", "dependency": "standalone", "gender": ["he", "his", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.7845021486282349, "entity_switch": false}
+{"qid": "topiocqa:validation:59:10", "dependency": "dependent", "gender": ["he", "his", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.8330775499343872, "entity_switch": false}
+{"qid": "topiocqa:validation:59:11", "dependency": "dependent", "gender": ["he", "his", "man"], "inferred_transition": true, "requirement": null, "cosine": 0.7761626243591309, "entity_switch": false}
+{"qid": "topiocqa:validation:6:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8321393132209778, "entity_switch": false}
+{"qid": "topiocqa:validation:6:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7775164842605591, "entity_switch": false}
+{"qid": "topiocqa:validation:6:4", "dependency": "standalone", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.8181568384170532, "entity_switch": false}
+{"qid": "topiocqa:validation:6:5", "dependency": "dependent", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.8320343494415283, "entity_switch": false}
+{"qid": "topiocqa:validation:6:10", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.7811295986175537, "entity_switch": false}
+{"qid": "topiocqa:validation:6:12", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8115399479866028, "entity_switch": false}
+{"qid": "topiocqa:validation:60:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8034003973007202, "entity_switch": false}
+{"qid": "topiocqa:validation:60:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7708210349082947, "entity_switch": false}
+{"qid": "topiocqa:validation:60:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8046715259552002, "entity_switch": false}
+{"qid": "topiocqa:validation:60:12", "dependency": "standalone", "gender": ["he", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.8456978797912598, "entity_switch": false}
+{"qid": "topiocqa:validation:60:14", "dependency": "dependent", "gender": ["he", "man"], "inferred_transition": true, "requirement": null, "cosine": 0.762177586555481, "entity_switch": false}
+{"qid": "topiocqa:validation:60:15", "dependency": "dependent", "gender": ["he", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.8448111414909363, "entity_switch": false}
+{"qid": "topiocqa:validation:61:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7576820850372314, "entity_switch": false}
+{"qid": "topiocqa:validation:61:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.81623774766922, "entity_switch": false}
+{"qid": "topiocqa:validation:62:9", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8526320457458496, "entity_switch": false}
+{"qid": "topiocqa:validation:62:12", "dependency": "standalone", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8254152536392212, "entity_switch": false}
+{"qid": "topiocqa:validation:62:13", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8031119704246521, "entity_switch": false}
+{"qid": "topiocqa:validation:63:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.855420708656311, "entity_switch": false}
+{"qid": "topiocqa:validation:63:11", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8344981074333191, "entity_switch": false}
+{"qid": "topiocqa:validation:64:10", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8122531175613403, "entity_switch": false}
+{"qid": "topiocqa:validation:65:4", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8633439540863037, "entity_switch": false}
+{"qid": "topiocqa:validation:65:8", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7544990181922913, "entity_switch": false}
+{"qid": "topiocqa:validation:65:9", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7604202032089233, "entity_switch": false}
+{"qid": "topiocqa:validation:65:11", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8248015642166138, "entity_switch": false}
+{"qid": "topiocqa:validation:65:13", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8301752805709839, "entity_switch": false}
+{"qid": "topiocqa:validation:66:3", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.9117295742034912, "entity_switch": false}
+{"qid": "topiocqa:validation:66:5", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7252033948898315, "entity_switch": false}
+{"qid": "topiocqa:validation:66:6", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8108838796615601, "entity_switch": false}
+{"qid": "topiocqa:validation:66:10", "dependency": "dependent", "gender": ["he", "his", "their"], "inferred_transition": true, "requirement": null, "cosine": 0.7767592072486877, "entity_switch": false}
+{"qid": "topiocqa:validation:66:11", "dependency": "standalone", "gender": ["he", "his", "their"], "inferred_transition": false, "requirement": null, "cosine": 0.7925430536270142, "entity_switch": false}
+{"qid": "topiocqa:validation:67:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8276879787445068, "entity_switch": false}
+{"qid": "topiocqa:validation:67:5", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8626383543014526, "entity_switch": false}
+{"qid": "topiocqa:validation:67:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8132688403129578, "entity_switch": false}
+{"qid": "topiocqa:validation:67:11", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8482800722122192, "entity_switch": false}
+{"qid": "topiocqa:validation:68:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8841261863708496, "entity_switch": false}
+{"qid": "topiocqa:validation:68:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7856728434562683, "entity_switch": false}
+{"qid": "topiocqa:validation:69:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7676617503166199, "entity_switch": false}
+{"qid": "topiocqa:validation:69:10", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.77162766456604, "entity_switch": false}
+{"qid": "topiocqa:validation:7:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7540569305419922, "entity_switch": false}
+{"qid": "topiocqa:validation:7:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.905489444732666, "entity_switch": false}
+{"qid": "topiocqa:validation:7:14", "dependency": "dependent", "gender": ["he", "his", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8501851558685303, "entity_switch": false}
+{"qid": "topiocqa:validation:70:12", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.843096911907196, "entity_switch": false}
+{"qid": "topiocqa:validation:70:15", "dependency": "dependent", "gender": ["he", "his", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8875102996826172, "entity_switch": false}
+{"qid": "topiocqa:validation:70:16", "dependency": "standalone", "gender": ["he", "his", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8253703117370605, "entity_switch": false}
+{"qid": "topiocqa:validation:71:5", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7628507018089294, "entity_switch": false}
+{"qid": "topiocqa:validation:71:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.838497519493103, "entity_switch": false}
+{"qid": "topiocqa:validation:71:14", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8204479217529297, "entity_switch": false}
+{"qid": "topiocqa:validation:71:15", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7697944641113281, "entity_switch": false}
+{"qid": "topiocqa:validation:72:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8247628211975098, "entity_switch": false}
+{"qid": "topiocqa:validation:72:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8216177225112915, "entity_switch": false}
+{"qid": "topiocqa:validation:72:8", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8253008127212524, "entity_switch": false}
+{"qid": "topiocqa:validation:72:10", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7610018253326416, "entity_switch": false}
+{"qid": "topiocqa:validation:72:11", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.765407919883728, "entity_switch": false}
+{"qid": "topiocqa:validation:72:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8237031698226929, "entity_switch": false}
+{"qid": "topiocqa:validation:73:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8201678991317749, "entity_switch": false}
+{"qid": "topiocqa:validation:73:4", "dependency": "dependent", "gender": ["his"], "inferred_transition": true, "requirement": null, "cosine": 0.7504596710205078, "entity_switch": false}
+{"qid": "topiocqa:validation:73:6", "dependency": "standalone", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.8003307580947876, "entity_switch": false}
+{"qid": "topiocqa:validation:74:8", "dependency": "dependent", "gender": ["he", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7723134756088257, "entity_switch": false}
+{"qid": "topiocqa:validation:75:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7874401807785034, "entity_switch": false}
+{"qid": "topiocqa:validation:75:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.812928318977356, "entity_switch": false}
+{"qid": "topiocqa:validation:75:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.807228147983551, "entity_switch": false}
+{"qid": "topiocqa:validation:76:2", "dependency": "standalone", "gender": ["man"], "inferred_transition": true, "requirement": null, "cosine": 0.7213571071624756, "entity_switch": false}
+{"qid": "topiocqa:validation:76:4", "dependency": "standalone", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.8440324068069458, "entity_switch": false}
+{"qid": "topiocqa:validation:76:6", "dependency": "standalone", "gender": ["man"], "inferred_transition": false, "requirement": null, "cosine": 0.7815892100334167, "entity_switch": false}
+{"qid": "topiocqa:validation:76:7", "dependency": "standalone", "gender": ["man"], "inferred_transition": true, "requirement": null, "cosine": 0.7612351775169373, "entity_switch": false}
+{"qid": "topiocqa:validation:77:7", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8338549137115479, "entity_switch": false}
+{"qid": "topiocqa:validation:77:11", "dependency": "standalone", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7577427625656128, "entity_switch": false}
+{"qid": "topiocqa:validation:78:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.767128586769104, "entity_switch": false}
+{"qid": "topiocqa:validation:78:9", "dependency": "dependent", "gender": ["he"], "inferred_transition": true, "requirement": null, "cosine": 0.7795165777206421, "entity_switch": false}
+{"qid": "topiocqa:validation:78:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8693220615386963, "entity_switch": false}
+{"qid": "topiocqa:validation:78:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8194048404693604, "entity_switch": false}
+{"qid": "topiocqa:validation:78:13", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8151949644088745, "entity_switch": false}
+{"qid": "topiocqa:validation:78:14", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.809288740158081, "entity_switch": false}
+{"qid": "topiocqa:validation:79:11", "dependency": "standalone", "gender": ["he", "him", "his", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.7869410514831543, "entity_switch": false}
+{"qid": "topiocqa:validation:79:14", "dependency": "dependent", "gender": ["he", "him", "his", "man"], "inferred_transition": false, "requirement": null, "cosine": 0.7906553149223328, "entity_switch": false}
+{"qid": "topiocqa:validation:79:15", "dependency": "dependent", "gender": ["he", "him", "his", "man"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8109917044639587, "entity_switch": false}
+{"qid": "topiocqa:validation:8:4", "dependency": "dependent", "gender": ["girl"], "inferred_transition": true, "requirement": null, "cosine": 0.7747819423675537, "entity_switch": false}
+{"qid": "topiocqa:validation:8:6", "dependency": "dependent", "gender": ["girl"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7878164052963257, "entity_switch": false}
+{"qid": "topiocqa:validation:8:7", "dependency": "dependent", "gender": ["girl"], "inferred_transition": true, "requirement": null, "cosine": 0.7703993320465088, "entity_switch": false}
+{"qid": "topiocqa:validation:8:9", "dependency": "dependent", "gender": ["girl"], "inferred_transition": false, "requirement": null, "cosine": 0.7851510047912598, "entity_switch": false}
+{"qid": "topiocqa:validation:8:10", "dependency": "dependent", "gender": ["girl", "he"], "inferred_transition": false, "requirement": "addition", "cosine": 0.9073954820632935, "entity_switch": false}
+{"qid": "topiocqa:validation:8:11", "dependency": "dependent", "gender": ["girl", "he"], "inferred_transition": true, "requirement": null, "cosine": 0.7675586938858032, "entity_switch": false}
+{"qid": "topiocqa:validation:80:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7914323806762695, "entity_switch": false}
+{"qid": "topiocqa:validation:80:5", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7680724859237671, "entity_switch": false}
+{"qid": "topiocqa:validation:80:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8253468871116638, "entity_switch": false}
+{"qid": "topiocqa:validation:80:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.7965301275253296, "entity_switch": false}
+{"qid": "topiocqa:validation:80:11", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7701104283332825, "entity_switch": false}
+{"qid": "topiocqa:validation:81:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7680590152740479, "entity_switch": false}
+{"qid": "topiocqa:validation:81:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8638095259666443, "entity_switch": false}
+{"qid": "topiocqa:validation:81:9", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7664343118667603, "entity_switch": false}
+{"qid": "topiocqa:validation:81:10", "dependency": "dependent", "gender": ["he", "his"], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8100793361663818, "entity_switch": false}
+{"qid": "topiocqa:validation:82:5", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.8677704930305481, "entity_switch": false}
+{"qid": "topiocqa:validation:82:6", "dependency": "dependent", "gender": ["their"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8318819999694824, "entity_switch": false}
+{"qid": "topiocqa:validation:82:7", "dependency": "standalone", "gender": ["their"], "inferred_transition": false, "requirement": null, "cosine": 0.8072763681411743, "entity_switch": false}
+{"qid": "topiocqa:validation:82:12", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7743790745735168, "entity_switch": false}
+{"qid": "topiocqa:validation:82:13", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.8312034606933594, "entity_switch": false}
+{"qid": "topiocqa:validation:83:3", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7764846086502075, "entity_switch": false}
+{"qid": "topiocqa:validation:83:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8080302476882935, "entity_switch": false}
+{"qid": "topiocqa:validation:84:5", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8265781402587891, "entity_switch": false}
+{"qid": "topiocqa:validation:84:13", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": true, "requirement": null, "cosine": 0.7743916511535645, "entity_switch": false}
+{"qid": "topiocqa:validation:84:14", "dependency": "dependent", "gender": ["he", "him", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.9102377891540527, "entity_switch": false}
+{"qid": "topiocqa:validation:85:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8830887079238892, "entity_switch": false}
+{"qid": "topiocqa:validation:85:10", "dependency": "standalone", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8187820315361023, "entity_switch": false}
+{"qid": "topiocqa:validation:85:15", "dependency": "dependent", "gender": ["her", "she"], "inferred_transition": false, "requirement": null, "cosine": 0.8402527570724487, "entity_switch": false}
+{"qid": "topiocqa:validation:86:5", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8117007613182068, "entity_switch": false}
+{"qid": "topiocqa:validation:86:6", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": false, "requirement": null, "cosine": 0.7858515381813049, "entity_switch": false}
+{"qid": "topiocqa:validation:86:8", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7397240400314331, "entity_switch": false}
+{"qid": "topiocqa:validation:86:10", "dependency": "dependent", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7772994041442871, "entity_switch": false}
+{"qid": "topiocqa:validation:86:11", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7598370313644409, "entity_switch": false}
+{"qid": "topiocqa:validation:86:12", "dependency": "standalone", "gender": ["their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7780534029006958, "entity_switch": false}
+{"qid": "topiocqa:validation:86:14", "dependency": "standalone", "gender": ["he", "their", "they"], "inferred_transition": true, "requirement": null, "cosine": 0.7526229619979858, "entity_switch": false}
+{"qid": "topiocqa:validation:86:15", "dependency": "dependent", "gender": ["he", "their", "they"], "inferred_transition": false, "requirement": "addition", "cosine": 0.7860976457595825, "entity_switch": false}
+{"qid": "topiocqa:validation:87:2", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7727388143539429, "entity_switch": false}
+{"qid": "topiocqa:validation:87:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8246721625328064, "entity_switch": false}
+{"qid": "topiocqa:validation:87:7", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.930936872959137, "entity_switch": false}
+{"qid": "topiocqa:validation:87:9", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.817101001739502, "entity_switch": false}
+{"qid": "topiocqa:validation:87:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.827319860458374, "entity_switch": false}
+{"qid": "topiocqa:validation:87:11", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "replacement", "cosine": 0.8202292919158936, "entity_switch": false}
+{"qid": "topiocqa:validation:87:12", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8358227014541626, "entity_switch": false}
+{"qid": "topiocqa:validation:88:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8498634099960327, "entity_switch": false}
+{"qid": "topiocqa:validation:88:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8835750818252563, "entity_switch": false}
+{"qid": "topiocqa:validation:88:12", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8636729717254639, "entity_switch": false}
+{"qid": "topiocqa:validation:89:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8490954637527466, "entity_switch": false}
+{"qid": "topiocqa:validation:89:4", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8408687114715576, "entity_switch": false}
+{"qid": "topiocqa:validation:89:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8298105001449585, "entity_switch": false}
+{"qid": "topiocqa:validation:89:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8893777132034302, "entity_switch": false}
+{"qid": "topiocqa:validation:89:10", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.734764039516449, "entity_switch": false}
+{"qid": "topiocqa:validation:89:14", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.9154140949249268, "entity_switch": false}
+{"qid": "topiocqa:validation:89:15", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8114407062530518, "entity_switch": false}
+{"qid": "topiocqa:validation:89:16", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.6990201473236084, "entity_switch": false}
+{"qid": "topiocqa:validation:9:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.7872129678726196, "entity_switch": false}
+{"qid": "topiocqa:validation:9:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8130521774291992, "entity_switch": false}
+{"qid": "topiocqa:validation:9:10", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8281001448631287, "entity_switch": false}
+{"qid": "topiocqa:validation:90:2", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7218537330627441, "entity_switch": false}
+{"qid": "topiocqa:validation:90:3", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8818467855453491, "entity_switch": false}
+{"qid": "topiocqa:validation:90:5", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7699835300445557, "entity_switch": false}
+{"qid": "topiocqa:validation:90:7", "dependency": "dependent", "gender": ["they"], "inferred_transition": false, "requirement": null, "cosine": 0.8523647785186768, "entity_switch": false}
+{"qid": "topiocqa:validation:91:2", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7932088971138, "entity_switch": false}
+{"qid": "topiocqa:validation:91:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.821047842502594, "entity_switch": false}
+{"qid": "topiocqa:validation:91:8", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7585085034370422, "entity_switch": false}
+{"qid": "topiocqa:validation:91:10", "dependency": "dependent", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7870649099349976, "entity_switch": false}
+{"qid": "topiocqa:validation:91:11", "dependency": "standalone", "gender": ["he", "his"], "inferred_transition": false, "requirement": null, "cosine": 0.8293513059616089, "entity_switch": false}
+{"qid": "topiocqa:validation:92:6", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.8764100074768066, "entity_switch": false}
+{"qid": "topiocqa:validation:93:3", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7501059770584106, "entity_switch": false}
+{"qid": "topiocqa:validation:93:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8191204071044922, "entity_switch": false}
+{"qid": "topiocqa:validation:93:9", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8197659254074097, "entity_switch": false}
+{"qid": "topiocqa:validation:93:10", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7982432842254639, "entity_switch": false}
+{"qid": "topiocqa:validation:94:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8201255798339844, "entity_switch": false}
+{"qid": "topiocqa:validation:94:7", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8633986711502075, "entity_switch": false}
+{"qid": "topiocqa:validation:94:8", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8705623745918274, "entity_switch": false}
+{"qid": "topiocqa:validation:95:3", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8212034702301025, "entity_switch": false}
+{"qid": "topiocqa:validation:95:7", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7690905332565308, "entity_switch": false}
+{"qid": "topiocqa:validation:95:8", "dependency": "standalone", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.7770358324050903, "entity_switch": false}
+{"qid": "topiocqa:validation:95:12", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": "addition", "cosine": 0.8550193309783936, "entity_switch": false}
+{"qid": "topiocqa:validation:95:13", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8408689498901367, "entity_switch": false}
+{"qid": "topiocqa:validation:95:14", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7916864156723022, "entity_switch": false}
+{"qid": "topiocqa:validation:95:15", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7823864817619324, "entity_switch": false}
+{"qid": "topiocqa:validation:95:16", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.797263503074646, "entity_switch": false}
+{"qid": "topiocqa:validation:96:5", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7809032201766968, "entity_switch": false}
+{"qid": "topiocqa:validation:96:6", "dependency": "dependent", "gender": [], "inferred_transition": true, "requirement": null, "cosine": 0.764197826385498, "entity_switch": false}
+{"qid": "topiocqa:validation:96:7", "dependency": "dependent", "gender": ["him"], "inferred_transition": false, "requirement": "addition", "cosine": 0.8250622749328613, "entity_switch": false}
+{"qid": "topiocqa:validation:96:8", "dependency": "standalone", "gender": ["he", "him"], "inferred_transition": false, "requirement": null, "cosine": 0.8451365828514099, "entity_switch": false}
+{"qid": "topiocqa:validation:96:11", "dependency": "standalone", "gender": ["he", "him"], "inferred_transition": true, "requirement": null, "cosine": 0.7600926160812378, "entity_switch": false}
+{"qid": "topiocqa:validation:97:9", "dependency": "standalone", "gender": ["he"], "inferred_transition": false, "requirement": null, "cosine": 0.7845727205276489, "entity_switch": false}
+{"qid": "topiocqa:validation:98:6", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8088741302490234, "entity_switch": false}
+{"qid": "topiocqa:validation:98:11", "dependency": "standalone", "gender": ["his"], "inferred_transition": false, "requirement": null, "cosine": 0.9117534160614014, "entity_switch": false}
+{"qid": "topiocqa:validation:99:2", "dependency": "standalone", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.8757628202438354, "entity_switch": false}
+{"qid": "topiocqa:validation:99:6", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7855113744735718, "entity_switch": false}
+{"qid": "topiocqa:validation:99:8", "dependency": "dependent", "gender": [], "inferred_transition": false, "requirement": null, "cosine": 0.7973428964614868, "entity_switch": false}
