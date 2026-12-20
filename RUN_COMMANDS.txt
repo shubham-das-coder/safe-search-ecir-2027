@@ -1,0 +1,29 @@
+# Windows PowerShell with Git and Python 3.12 installed
+git --version
+py -3.12 --version
+git clone https://github.com/shubham-das-coder/safe-search-ecir-2027.git
+if ($LASTEXITCODE -ne 0) { throw "Clone failed" }
+Set-Location .\safe-search-ecir-2027
+if (!(Test-Path .\study.py)) { throw "This branch does not contain the study pipeline." }
+
+.\run.ps1 -Stage Setup
+.\run.ps1 -Stage Data
+.\run.ps1 -Stage Corpora -Dataset both
+.\.venv\Scripts\python.exe prepare.py preview
+if ($LASTEXITCODE -ne 0) { throw "QReCC preview preparation failed" }
+
+$env:CHECK_MODELS = "1"
+try { .\run.ps1 -Stage Test } finally { Remove-Item Env:CHECK_MODELS }
+.\run.ps1 -Stage StudyPreview -Dataset both -Limit 10 -RetrievalOnly
+
+# The study uses the calibrated 0.80 default on both datasets.
+.\run.ps1 -Stage Study -Dataset both -Model all
+
+Start-Process .\results\index.html
+Start-Process .\results\comparison.csv
+
+# Optional reproduction of the balanced threshold selection
+.\.venv\Scripts\python.exe score_topics.py
+if ($LASTEXITCODE -ne 0) { throw "Topic scoring failed" }
+.\.venv\Scripts\python.exe select_topics.py
+if ($LASTEXITCODE -ne 0) { throw "Threshold selection failed" }

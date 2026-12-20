@@ -1,15 +1,15 @@
-import csv
+﻿import csv
 import gzip
 import io
 import json
-import random
+
 import zipfile
 from itertools import chain
 
 import ijson
-from tqdm import tqdm
 
-from common import write
+
+
 
 
 def qrecc(stream):
@@ -47,44 +47,3 @@ def documents(path):
                     for x in qrecc(io.BufferedReader(f)):
                         yield (x.get("id", x.get("doc_id", x.get("passage_id"))),
                                x.get("title"), x.get("contents", x.get("text", x.get("passage"))))
-
-
-def build(path, dest, queries, cfg, reduced):
-    wanted = {i for q in queries for i in q["relevant_ids"]}
-    missing = wanted.copy()
-    rng = random.Random(cfg["seed"])
-    reservoir = []
-    limit = cfg["distractors"]
-    count = 0
-
-    def select():
-        nonlocal count
-        for key, title, text in tqdm(documents(path), desc="Passages"):
-            if key is None or not str(key).strip() or not isinstance(text, str):
-                raise ValueError(f"Invalid passage in {path}, id={key}")
-            key = str(key).strip()
-            # The official TSV may omit the source namespace used in Gold_passage.
-            if path.suffix == ".tsv" and key.isdigit() and namespace:
-                key = "wiki:" + key
-            d = dict(doc_id=key, title=title or "", text=text)
-            if key in wanted:
-                missing.discard(key)
-                yield d
-            elif not reduced:
-                yield d
-            else:
-                count += 1
-                if count <= limit:
-                    reservoir.append(d)
-                else:
-                    j = rng.randrange(count)
-                    if j < limit:
-                        reservoir[j] = d
-        if missing:
-            raise ValueError(f"{len(missing)} unmatched qrels. Check ID mapping: {sorted(missing)[:5]}")
-        yield from reservoir
-
-    namespace = any(x.startswith("wiki:") for x in wanted)
-    if not wanted:
-        raise ValueError("No judged queries")
-    write(dest, select())

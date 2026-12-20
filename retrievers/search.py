@@ -16,6 +16,30 @@ class Search:
         self.cache = sqlite3.connect(root/"search.sqlite")
         self.cache.execute("CREATE TABLE IF NOT EXISTS hits(k TEXT PRIMARY KEY, v TEXT)")
 
+    def documents(self, keys):
+        # Byte offsets avoid loading either full passage collection into RAM.
+        db = self.cache
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE name='offsets'").fetchone():
+            def positions():
+                with self.corpus.open("rb") as f:
+                    while True:
+                        pos = f.tell()
+                        line = f.readline()
+                        if not line:
+                            break
+                        yield json.loads(line)["doc_id"], pos
+            with db:
+                db.execute("BEGIN")
+                db.execute("CREATE TABLE offsets(id TEXT PRIMARY KEY, pos INTEGER) WITHOUT ROWID")
+                db.executemany("INSERT INTO offsets VALUES (?,?)",positions())
+        docs = {}
+        with self.corpus.open("rb") as f:
+            for key in keys:
+                pos, = db.execute("SELECT pos FROM offsets WHERE id=?",(key,)).fetchone()
+                f.seek(pos)
+                docs[key] = json.loads(f.readline())
+        return docs
+
     def query(self, name, texts):
         if name == "rrf":
             a = self.query("bm25", texts)

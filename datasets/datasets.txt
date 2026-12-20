@@ -1,0 +1,79 @@
+How these datasets were prepared
+================================
+
+The files here contain processed data, not the original downloads. The conversion
+is implemented by prepare.py and preprocessing/corpus.py. Run the Data stage to
+rebuild the question files from the releases named in fetch.py. Run Test to audit
+the histories. No questions were generated, translated, paraphrased or sampled
+by the conversion. No train, validation or test splits were merged or reassigned.
+
+Source                                           Output                         Rows
+McGill-NLP/TopiOCQA data/topiocqa_train.jsonl    topiocqa/train.jsonl          45,450
+McGill-NLP/TopiOCQA data/topiocqa_valid.jsonl    topiocqa/validation.jsonl      2,514
+Zenodo 5760304 qrecc-training.json               qrecc/train.jsonl             63,501
+Zenodo 5760304 qrecc-test.json                   qrecc/test.jsonl              16,451
+
+TopiOCQA originally uses one JSON object per line. QReCC uses JSON arrays.
+Both outputs are UTF-8 JSON Lines, with one object per question and 22 fields.
+The converter checks configured MD5 values for both QReCC question files.
+
+Fields and conversion rules
+---------------------------
+1. dataset and split come from the source file mapping above.
+2. Within each split, sort numerically by Conversation_no, then Turn_no.
+   conversation_id is the string form of Conversation_no. turn_id is the integer
+   Turn_no. Reject non-positive or repeated turn numbers within a conversation.
+   qid joins dataset, split, conversation_id and turn_id with colons.
+3. question is Question with surrounding whitespace removed. Preserve case,
+   punctuation and wording. history is a copy of the earlier observed questions
+   in that conversation from oldest to newest. history_size counts those entries.
+   Reset at each conversation and split. QReCC can skip turn numbers. No missing
+   turn is invented, so history_size can differ from turn_id minus one.
+4. context preserves Context or uses an empty list. It may contain answers or
+   rewrites. It is kept separate from history and excluded from the model inputs.
+5. Copy Answer to answer, Additional_answers to additional_answers (default []),
+   Rewrite to rewrite, Answer_URL to answer_url, Topic_section to topic_section,
+   Rationale to rationale, is_nq to is_nq and Conversation_source to
+   conversation_source. Absent optional scalar fields become null.
+6. topic is Topic or null. previous_topic is the last observed topic or null.
+   topic_change is true for different known topics on consecutive turn numbers,
+   false for equal known topics on consecutive turns and null otherwise.
+   QReCC has no topic labels. Predicted changes are stored in run outputs only.
+7. relevant_ids uses Gold_passage.id when provided, otherwise Passages with
+   Answer_passages as the fallback for an absent Passages key. Wrap a single
+   string in a list, convert IDs to trimmed strings, discard null and blank IDs
+   and deduplicate in first-seen order. scorable is true for a nonempty list.
+   Missing judgments are retained as [] and false. All TopiOCQA turns have IDs.
+   QReCC train has none and QReCC test has 8,282 judged turns.
+8. Only these fields are emitted. Embedded passages are stored separately.
+
+Passage files
+-------------
+Each line has doc_id, title and text. Match relevant_ids to doc_id within the
+same dataset. Identifiers are strings. A missing title becomes an empty string.
+
+topiocqa/passages_preview.jsonl has 31,214 distinct Gold_passage records from
+both TopiOCQA splits. Replace U+2019 in passage text with ASCII apostrophe.
+Deduplicate by ID and reject conflicting content. This reference-selected
+collection is for software checks only.
+qrecc/passages_preview.jsonl uses the first 5,000 complete rows of the first
+non-directory 0.jsonl member in the QReCC ZIP. Read id and contents, set title
+to empty. The preview command can use a partial archive and its prefix is
+unverified until the complete archive passes its checksum.
+
+The Corpora stage builds each full passages.jsonl separately. TopiOCQA uses
+full_wiki_segments.tsv from Zenodo 6149599. Read ID, title and text and prefix
+numeric IDs with wiki:. QReCC uses passages.zip from Zenodo 5760304. Read
+JSON arrays or lines, including gzip streams. Accept id/doc_id/passage_id and
+contents/text/passage. Strip ID whitespace. Reject missing or blank IDs and
+non-string text. Only publish a nonempty full collection after finding every
+referenced ID. A .part file is incomplete. The previews never replace full data.
+
+Evaluation selection is separate from conversion
+------------------------------------------------
+Use validation for TopiOCQA and test for QReCC. Require at least one prior
+question and at least one judged passage. This leaves 2,309 and 6,915 eligible
+follow-ups respectively before preview filtering. A preview additionally
+requires every judged ID in its small collection. The CLI limit selects the
+first eligible turns in order. Answers and annotations are evaluation fields.
+No model predictions or experimental scores are written into the dataset files.
