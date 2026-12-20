@@ -1,4 +1,0 @@
-version,dataset,model,exp,condition,source,metric,contrast,eligible,n,conversations,baseline_mean,modified_mean,damage,harm_pct,ci_low,ci_high,significant,dz,recovery_pct,recovery_n,jaccard10,rank_shift
-pilot,topiocqa,rrf,4,standalone_medium,synthetic,mrr10,baseline_vs_modified,186,25,23,0.47611111111111115,0.41738095238095235,0.05873015873015874,24.0,0.0006887508626639074,0.1267361111111111,True,0.35676247350621093,,0,0.7116317016317018,3.52
-pilot,topiocqa,rrf,4,standalone_medium,synthetic,recall100,baseline_vs_modified,186,25,23,1.0,1.0,0.0,0.0,0.0,0.0,False,,,0,0.7116317016317018,3.52
-pilot,topiocqa,rrf,4,standalone_medium,synthetic,ndcg10,baseline_vs_modified,186,25,23,0.5465573160408548,0.5023035741935004,0.04425374184735447,24.0,5.123259528464059e-05,0.095306971407174,True,0.3550889282445414,,0,0.7116317016317018,3.52
