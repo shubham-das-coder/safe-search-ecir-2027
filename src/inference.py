@@ -1,0 +1,154 @@
+import platform
+import re
+import shutil
+import subprocess
+import sys
+
+import psutil
+import torch
+import transformers
+
+from .common import ROOT, C, digest
+from .download import sha
+from .prompting import EXTRA, SHARED
+
+
+def doctor():
+    gpu = None
+    if shutil.which("nvidia-smi"):
+        gpu = subprocess.run(
+            ["nvidia-smi"], capture_output=True, text=True
+        ).stdout.split("Processes:")[0]
+    return dict(
+        os=platform.platform(),
+        python=sys.version,
+        executable=sys.executable,
+        torch=torch.__version__,
+        cuda=torch.version.cuda,
+        cuda_available=torch.cuda.is_available(),
+        gpu=gpu,
+        ram_GiB=psutil.virtual_memory().total / 2**30,
+        available_GiB=psutil.virtual_memory().available / 2**30,
+    )
+
+
+def model_path(cfg):
+    return C / "models" / cfg["model"] / cfg["revision"]
+
+
+def settings(cfg):
+    path = model_path(cfg)
+    if (
+        not list(path.glob("*.safetensors"))
+        or not (path / "tokenizer_config.json").exists()
+        or list(path.glob("*.part"))
+    ):
+        raise FileNotFoundError(
+            "Missing local snapshot. Run src.download explicitly for " + str(path)
+        )
+    device = cfg["device"]
+    if device == "auto":
+        device = "cuda:0" if torch.cuda.is_available() else "cpu"
+    return dict(
+        **cfg,
+        resolved=device,
+        dtype="float32" if device == "cpu" else "float16",
+        files={p.name: sha(p) for p in path.iterdir() if p.is_file()},
+        torch=str(torch.__version__),
+        transformers=transformers.__version__,
+        seed=42,
+        max_input=2048,
+        max_new=64,
+        greedy=True,
+        thinking=False,
+        shared=digest(SHARED),
+        extra=digest(EXTRA),
+        code={f: sha(ROOT / "src" / f) for f in ("prompting.py", "inference.py")},
+    )
+
+
+def checked(query, text, reason=None):
+    text = text.strip()
+    if not reason and (
+        not text
+        or len(text.splitlines()) != 1
+        or not any(c.isalnum() for c in text)
+        or re.search(
+            r"<[/|]?think|<\||^(?:answer|(?:rewritten |search )?query|here is|the answer is)\s*[: ]",
+            text,
+            re.I,
+        )
+    ):
+        reason = "invalid format"
+    return dict(query=query if reason else text, fallback=reason)
+
+
+class Engine:
+    def __init__(self, cfg):
+        torch.manual_seed(42)
+        torch.set_num_threads(cfg["threads"])
+        path = model_path(cfg)
+        self.tokenizer = transformers.AutoTokenizer.from_pretrained(
+            path, local_files_only=True, padding_side="left"
+        )
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        device = cfg["resolved"]
+        kwargs = {}
+        if cfg["quantization"]:
+            if device == "cpu" or cfg["quantization"] not in (4, 8):
+                raise ValueError("Use CUDA and 4 or 8 bits")
+            kwargs.update(
+                device_map={"": device},
+                quantization_config=transformers.BitsAndBytesConfig(
+                    load_in_4bit=cfg["quantization"] == 4,
+                    load_in_8bit=cfg["quantization"] == 8,
+                ),
+            )
+        self.model = transformers.AutoModelForCausalLM.from_pretrained(
+            path,
+            local_files_only=True,
+            use_safetensors=True,
+            dtype=getattr(torch, cfg["dtype"]),
+            **kwargs,
+        ).eval()
+        if not kwargs:
+            self.model.to(device)
+        self.cfg = cfg
+
+    @torch.inference_mode()
+    def generate(self, batch):
+        tok = self.tokenizer
+        try:
+            inputs = tok.pad(
+                [dict(input_ids=item[0]) for item in batch],
+                return_tensors="pt",
+                return_attention_mask=True,
+            ).to(self.model.device)
+            width = inputs.input_ids.shape[1]
+            eos = self.model.generation_config.eos_token_id
+            config = transformers.GenerationConfig(
+                do_sample=False,
+                num_beams=1,
+                max_new_tokens=64,
+                pad_token_id=tok.pad_token_id,
+                eos_token_id=eos,
+            )
+            outputs = self.model.generate(
+                **inputs,
+                generation_config=config,
+                use_model_defaults=False,
+                do_sample=False,
+                num_beams=1,
+            )[:, width:].tolist()
+            stops = eos if isinstance(eos, list) else [eos]
+            return [
+                checked(
+                    q,
+                    tok.decode(out, skip_special_tokens=True),
+                    None if set(out).intersection(stops) else "length limit",
+                )
+                for (_, q), out in zip(batch, outputs)
+            ]
+        except Exception as exc:
+            return [checked(q, "", repr(exc)) for _, q in batch]

@@ -1,0 +1,219 @@
+import datetime
+import json
+import shutil
+import sqlite3
+
+from .analysis import analyze
+from .common import METHODS, ROOT, TIERS, C, R, digest, read, save
+from .data import PROOF
+from .download import sha
+from .inference import Engine, doctor, settings
+from .preprocessing import select
+from .prompting import prompts
+from .retrieval import Index, build
+from .validation import validate
+
+
+def stamp():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+
+
+def plan(mode, cfg, methods):
+    report = validate()
+    if report["issues"]:
+        raise ValueError("review validation report")
+    p = build()
+    selected = select(mode, set(read(p / "ids.json")))
+    split = "test" if mode == "full" else "dev"
+    if not selected:
+        raise ValueError("empty cohort")
+    m = dict(
+        mode=mode,
+        split=split,
+        selected=[r["query_id"] for r in selected],
+        methods=methods,
+        seed=42,
+        bootstrap=2000,
+        tiers=TIERS,
+        sampling="sorted IDs, seeded shuffle for dev, pilot joint Follow-up then Correction, full census excluding dev conversations",
+        preprocessing="drop oldest complete QA jointly, recent last two, JSON question/answer only",
+        model=settings(cfg) if methods != ["raw_query"] else None,
+        retrieval=read(p / "index.json"),
+        dataset=read(PROOF),
+        source={f.name: sha(f) for f in sorted((ROOT / "src").glob("*.py"))},
+    )
+    from collections import Counter
+
+    from .common import D, rows
+
+    all_counts = Counter(r["tier"] for r in rows(D / (split + ".jsonl")))
+    picked = Counter(r["tier"] for r in selected)
+    m["cohort"] = {
+        tier: dict(total=n, selected=picked[tier], not_selected=n - picked[tier])
+        for tier, n in all_counts.items()
+    }
+    if mode == "dev200":
+        m["sampling"] = "Sorted IDs shuffled with seed 42, jointly judged dev queries only, 69 Follow-up, 87 Correction, 22 Return-1 and 22 Return-2+"
+    return m, p, selected
+
+
+def freeze(cfg, pilot, reviewed):
+    if not reviewed or not pilot or not (pilot / "COMPLETE").exists():
+        raise ValueError("supply --reviewed and --run completed pilot")
+    old = read(pilot / "manifest.json")
+    if old["mode"] != "pilot" or old["methods"] != METHODS:
+        raise ValueError("review a four-method development pilot")
+    m, _, _ = plan("full", cfg, METHODS)
+    for k in (
+        "model",
+        "dataset",
+        "retrieval",
+        "source",
+        "seed",
+        "bootstrap",
+        "tiers",
+        "preprocessing",
+    ):
+        if old[k] != m[k]:
+            raise ValueError("pilot mismatch " + k)
+    f = R / ("freeze_" + digest(m) + ".json")
+    with f.open("x") as out:
+        json.dump(dict(plan=m, pilot=pilot.name, reviewed=True), out, indent=2)
+    print(f)
+
+
+def cache_key(cfg, ids):
+    return digest([cfg, ids])
+
+
+def execute(args, cfg):
+    mode = args.command
+    methods = [args.method] if args.method else METHODS
+    if mode == "full" and (not args.frozen or methods != METHODS):
+        raise ValueError("full requires --frozen and all methods")
+    m, p, selected = plan(mode, cfg, methods)
+    if mode == "full":
+        frozen = read(args.frozen)
+        if (
+            frozen["plan"] != m
+            or not frozen["reviewed"]
+            or args.frozen.name != "freeze_" + digest(m) + ".json"
+        ):
+            raise ValueError("freeze mismatch")
+    run = (
+        args.resume
+        or R
+        / f"convrevise_{m['split']}_{mode}_bm25_{cfg['model'].split('/')[-1]}_seed42_{stamp()}"
+    )
+    if args.resume:
+        if (run / "COMPLETE").exists() or read(run / "manifest.json") != m:
+            raise ValueError("completed or incompatible run")
+    else:
+        run.mkdir()
+        save(run / "manifest.json", m)
+        save(run / "hardware.json", doctor())
+        for f in ("validation_report.json", "dataset_statistics.json"):
+            shutil.copyfile(R / f, run / f)
+        if mode == "full":
+            shutil.copyfile(args.frozen, run / "freeze.json")
+
+    def log(msg):
+        print(msg, flush=True)
+        with (run / "execution.log").open("a", encoding="utf8") as f:
+            print(stamp(), msg, file=f)
+
+    log(str(run))
+    cache = sqlite3.connect(C / "rewrite.sqlite")
+    state = sqlite3.connect(run / "checkpoint.sqlite")
+    cache.execute("CREATE TABLE IF NOT EXISTS cache (k TEXT PRIMARY KEY,value TEXT)")
+    state.execute(
+        "CREATE TABLE IF NOT EXISTS done (method TEXT,q TEXT,g TEXT,h TEXT,PRIMARY KEY(method,q))"
+    )
+    idx = Index(p)
+    engine = None
+    for method in methods:
+        pending = []
+
+        def flush():
+            if not pending:
+                return
+            generated = engine.generate([(ids, q) for ids, q, *_ in pending])
+            with cache:
+                for (_, _, key, *_), v in zip(pending, generated):
+                    cache.execute(
+                        "INSERT OR REPLACE INTO cache VALUES (?,?)",
+                        (key, json.dumps(v)),
+                    )
+            for (_, _, _, meta), v in zip(pending, generated):
+                finish(meta, v)
+            pending.clear()
+
+        def finish(meta, v):
+            hits = idx.search(v["query"])
+            g = dict(**meta, **v)
+            with state:
+                state.execute(
+                    "INSERT INTO done VALUES (?,?,?,?)",
+                    (
+                        method,
+                        meta["query_id"],
+                        json.dumps(g),
+                        json.dumps(
+                            dict(method=method, query_id=meta["query_id"], hits=hits)
+                        ),
+                    ),
+                )
+
+        # Group similar lengths to limit the cost of left padding on CPU.
+        for row in sorted(
+            selected,
+            key=lambda r: len(
+                json.dumps(
+                    r["history"][-2:] if method == "recent_history" else r["history"]
+                )
+            ),
+        ):
+            qid = row["query_id"]
+            if state.execute(
+                "SELECT 1 FROM done WHERE method=? AND q=?", (method, qid)
+            ).fetchone():
+                continue
+            question = row["current_question"]
+            meta = dict(method=method, query_id=qid)
+            if method == "raw_query":
+                finish(meta, dict(query=question, fallback=None))
+                continue
+            if engine is None:
+                engine = Engine(m["model"])
+            try:
+                ids, n = prompts(row, method, engine.tokenizer)
+            except ValueError as exc:
+                finish(meta, dict(query=question, fallback=str(exc)))
+                continue
+            key = cache_key(m["model"], ids)
+            meta.update(prompt_hash=digest(ids), retained=n, input_tokens=len(ids))
+            found = cache.execute(
+                "SELECT value FROM cache WHERE k=?", (key,)
+            ).fetchone()
+            if found:
+                finish(meta, json.loads(found[0]))
+            else:
+                pending.append((ids, question, key, meta))
+                if len(pending) >= cfg["batch_size"]:
+                    flush()
+        flush()
+        log(method + " complete")
+    for col, name in [("g", "generated_queries"), ("h", "retrieval_results")]:
+        save(
+            run / (name + ".jsonl"),
+            (
+                json.loads(v)
+                for (v,) in state.execute("SELECT " + col + " FROM done ORDER BY rowid")
+            ),
+            True,
+        )
+    cache.close()
+    state.close()
+    analyze(run, run)
+    log("complete")
+    (run / "COMPLETE").touch(exist_ok=False)
