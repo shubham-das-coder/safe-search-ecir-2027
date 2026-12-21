@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "corpus": 434179,
+    "train": 839,
+    "dev": 431,
+    "test": 3500
+  },
+  "issues": {},
+  "overlap": {
+    "train_dev": [],
+    "train_test": [],
+    "dev_test": []
+  },
+  "revision": "6ab17a1775d47e34ab11477e135756485ba37c5f"
+}

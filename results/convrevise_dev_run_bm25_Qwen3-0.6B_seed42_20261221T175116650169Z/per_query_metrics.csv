@@ -1,0 +1,9 @@
+method,query_id,tier,conversation_id,fallback,g,s,StaleHit@5,GoldHit@5,GoldHit@5_joint,StaleBeforeGold@5,MRR@10,SafeGold@5
+raw_query,v32d_c800001_t9,Return-1,topiocqa_train:88,,,,,0.0,,,0.0,
+raw_query,v32d_c800002_t14,Return-2+,topiocqa_train:88,,,,,0.0,,,0.0,
+full_history,v32d_c800001_t9,Return-1,topiocqa_train:88,,,,,0.0,,,0.0,
+full_history,v32d_c800002_t14,Return-2+,topiocqa_train:88,,,,,0.0,,,0.0,
+recent_history,v32d_c800001_t9,Return-1,topiocqa_train:88,,,,,0.0,,,0.0,
+recent_history,v32d_c800002_t14,Return-2+,topiocqa_train:88,,,,,0.0,,,0.0,
+correction_aware,v32d_c800001_t9,Return-1,topiocqa_train:88,,,,,0.0,,,0.0,
+correction_aware,v32d_c800002_t14,Return-2+,topiocqa_train:88,,,,,0.0,,,0.0,

@@ -66,7 +66,9 @@ def analyze(run, out):
     examples = []
     seen = Counter()
     primary = {}
-    for tier in TIERS + (["pilot_screen"] if m["mode"] == "pilot" else []):
+    for tier in m.get("tiers", TIERS) + (
+        ["pilot_screen"] if m["mode"] == "pilot" else []
+    ):
         qs = [
             q
             for q in m["selected"]
@@ -211,6 +213,14 @@ def analyze(run, out):
         f"Pilot screen passed = {verdict['passed']} (None means inapplicable).",
         "",
     ]
+    if (run / "answers.jsonl").exists():
+        from .answers import summarize
+
+        counts = summarize(run, out)
+        lines.append("## Answer generation outcomes (not accuracy)")
+        for method, values in counts.items():
+            lines.append(f"- {method} {dict(values)}")
+        lines.append("")
     for t in transitions:
         lines.append(
             f"- {t['tier']} vs {t['baseline']} removed {t['stale_removed']} stale hits and introduced {t['stale_introduced']}. Gold hits gained {t['gold_gained']}, lost {t['gold_lost']}."

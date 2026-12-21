@@ -10,6 +10,7 @@ def test_resume_and_no_overwrite(tmp_path, monkeypatch):
         save(r / (name + ".json"), {})
     for k in ("C", "R"):
         monkeypatch.setattr(exp, k, r)
+    monkeypatch.setattr(exp, "answer_stage", lambda *a: None)
     monkeypatch.setattr(exp, "doctor", lambda: {})
     selected = [
         dict(query_id=str(i), current_question="q" + str(i), history=[])

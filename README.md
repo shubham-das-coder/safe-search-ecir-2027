@@ -1,6 +1,26 @@
 ﻿# After the Correction: Can a Training-Free Rewriter Reduce Stale Evidence in Conversational Search?
 
-SAFE-SEARCH at ECIR 2027 · Retrieval study with ConvRevise TopiOCQA. The [incoming README](docs/incoming-README.md) is archived verbatim. Its older protocol and commands are superseded.
+SAFE-SEARCH at ECIR 2027 · Conversational retrieval and answer generation with ConvRevise TopiOCQA. The [incoming README](docs/incoming-README.md) is archived verbatim. Its older protocol and commands are superseded.
+
+## Run conversational RAG
+
+After setup and model download, try two questions on the local GPU, then omit the limit for all 431 development questions across all six tiers.
+
+```powershell
+.\.venv\Scripts\python.exe -m src.main run --config configs/gpu.yaml --rows 2
+.\.venv\Scripts\python.exe -m src.main run --config configs/gpu.yaml
+```
+
+Without --config, run uses configs/rag.yaml (Qwen3-0.6B, automatic GPU or CPU). Other commands retain configs/base.yaml. To force CPU use configs/small.yaml. On Linux use .venv/bin/python. The positive --rows limit selects the first N questions in file order, shared by all methods. A prefix is a functionality check and can be unrepresentative. Use --method correction_aware for one method. The named smoke, pilot, dev200 and reviewed full experiments retain their predefined cohorts. All now generate answers, including raw_query, which skips rewriting only. Keep the test split separate and follow the freeze procedure below.
+
+The same local model answers the original question for every method. The reader sees recent history and up to --top-k 5 positive-score BM25 passages (range 1?10). It never receives the rewrite or relevance labels. History drops oldest exchanges first at a 1024-token prompt budget. Passage excerpts start at 1500 characters each and shrink together to fit 3072 input tokens. Greedy answer decoding uses --answer-tokens 128 by default (range 1?1024). These options do not change the ten stored retrieval ranks. Repeat options for pilot, freeze and full.
+
+Each timestamped results directory includes
+
+- **answers.csv** for comparing questions, search queries, answers, status and passage IDs by method.
+- **answers.jsonl** for the exact history and evidence excerpts supplied to the reader, ranks, scores, token counts, prompt hashes and answer text. Join to per_query_metrics.csv by method and query_id.
+- **answer_summary.json** for per-method counts. Generated text can be wrong. An explicit UNANSWERABLE is marked abstained. With no positive hits the reader is skipped and status is no_evidence. Empty and truncated outputs are flagged separately. The dataset has passage judgments without current-turn reference answers, so these counts do not measure correctness or faithfulness.
+- **checkpoint.sqlite** for progress. Repeat the command with identical options and --resume followed by the interrupted directory. Each completed answer is committed individually. COMPLETE appears after analysis and exports succeed. Old retrieval-only runs remain readable with evaluate. Rerun generation to obtain answers.
 
 ## Reproduce development
 
@@ -162,4 +182,4 @@ The manifest records selection, revisions, preprocessing and hashes. Inspect gen
 
 First gold and stale ranks g and s are infinite on misses (null in per-query exports). StaleHit@5 uses s ≤ 5 on stale-judged records. GoldHit@5 uses g ≤ 5 on all gold-judged records and separately on jointly judged records. MRR@10 averages 1/g over gold judgments with zero on misses. StaleBeforeGold@5 requires s ≤ 5 and s < g. SafeGold@5 requires g ≤ 5 and s > 5. Both require joint judgments. Missing scores are excluded, with counts by metric. Hit rates are percentages. Positive paired improvements favor correction_aware, in percentage points or native MRR units. Within each tier and metric, 2000 seed-42 draws resample eligible conversations with replacement, recomputing the query-weighted paired mean. Intervals use percentile endpoints 2.5 and 97.5. Small cluster counts can produce uninformative intervals.
 
-The 50-query feasibility screen requires at least five full_history stale hits, three net stale removals and at most one net gold loss. Smaller pilots have no pass criterion. This descriptive screen does not establish effectiveness or equivalence. Unlabelled stale evidence may remain. No downstream answers are generated.
+The 50-query feasibility screen requires at least five full_history stale hits, three net stale removals and at most one net gold loss. Smaller pilots have no pass criterion. This descriptive screen does not establish effectiveness or equivalence. Unlabelled stale evidence may remain. Answer generation outcomes are reported separately from retrieval metrics.

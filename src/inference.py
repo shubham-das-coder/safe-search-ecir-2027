@@ -117,7 +117,7 @@ class Engine:
         self.cfg = cfg
 
     @torch.inference_mode()
-    def generate(self, batch):
+    def generate(self, batch, *, answer_tokens=None):
         tok = self.tokenizer
         try:
             inputs = tok.pad(
@@ -130,7 +130,7 @@ class Engine:
             config = transformers.GenerationConfig(
                 do_sample=False,
                 num_beams=1,
-                max_new_tokens=64,
+                max_new_tokens=answer_tokens or 64,
                 pad_token_id=tok.pad_token_id,
                 eos_token_id=eos,
             )
@@ -142,6 +142,21 @@ class Engine:
                 num_beams=1,
             )[:, width:].tolist()
             stops = eos if isinstance(eos, list) else [eos]
+            if answer_tokens:
+                out = outputs[0]
+                text = tok.decode(out, skip_special_tokens=True).strip()
+                status = (
+                    "truncated"
+                    if not set(out).intersection(stops)
+                    else (
+                        "empty"
+                        if not text
+                        else "abstained"
+                        if text.upper().rstrip(".") == "UNANSWERABLE"
+                        else "generated"
+                    )
+                )
+                return dict(answer=text, status=status, output_tokens=len(out))
             return [
                 checked(
                     q,
@@ -151,4 +166,6 @@ class Engine:
                 for (_, q), out in zip(batch, outputs)
             ]
         except Exception as exc:
+            if answer_tokens:
+                raise
             return [checked(q, "", repr(exc)) for _, q in batch]

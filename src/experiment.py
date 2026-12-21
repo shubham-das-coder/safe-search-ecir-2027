@@ -4,6 +4,7 @@ import shutil
 import sqlite3
 
 from .analysis import analyze
+from .answers import answer_stage
 from .common import METHODS, ROOT, TIERS, C, R, digest, read, save
 from .data import PROOF
 from .download import sha
@@ -18,12 +19,18 @@ def stamp():
     return datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 
 
-def plan(mode, cfg, methods):
+def plan(mode, cfg, methods, limit=None):
     report = validate()
     if report["issues"]:
         raise ValueError("review validation report")
     p = build()
-    selected = select(mode, set(read(p / "ids.json")))
+    from .common import D, rows
+
+    selected = (
+        list(rows(D / "dev.jsonl"))[:limit]
+        if mode == "run"
+        else select(mode, set(read(p / "ids.json")))
+    )
     split = "test" if mode == "full" else "dev"
     if not selected:
         raise ValueError("empty cohort")
@@ -34,17 +41,18 @@ def plan(mode, cfg, methods):
         methods=methods,
         seed=42,
         bootstrap=2000,
-        tiers=TIERS,
+        tiers=list(dict.fromkeys(r["tier"] for r in selected))
+        if mode == "run"
+        else TIERS,
+        row_limit=limit,
         sampling="sorted IDs, seeded shuffle for dev, pilot joint Follow-up then Correction, full census excluding dev conversations",
         preprocessing="drop oldest complete QA jointly, recent last two, JSON question/answer only",
-        model=settings(cfg) if methods != ["raw_query"] else None,
+        model=settings(cfg),
         retrieval=read(p / "index.json"),
         dataset=read(PROOF),
         source={f.name: sha(f) for f in sorted((ROOT / "src").glob("*.py"))},
     )
     from collections import Counter
-
-    from .common import D, rows
 
     all_counts = Counter(r["tier"] for r in rows(D / (split + ".jsonl")))
     picked = Counter(r["tier"] for r in selected)
@@ -52,8 +60,12 @@ def plan(mode, cfg, methods):
         tier: dict(total=n, selected=picked[tier], not_selected=n - picked[tier])
         for tier, n in all_counts.items()
     }
+    if mode == "run":
+        m["sampling"] = "Development file order, all tiers, optional prefix"
     if mode == "dev200":
-        m["sampling"] = "Sorted IDs shuffled with seed 42, jointly judged dev queries only, 69 Follow-up, 87 Correction, 22 Return-1 and 22 Return-2+"
+        m["sampling"] = (
+            "Sorted IDs shuffled with seed 42, jointly judged dev queries only, 69 Follow-up, 87 Correction, 22 Return-1 and 22 Return-2+"
+        )
     return m, p, selected
 
 
@@ -91,7 +103,7 @@ def execute(args, cfg):
     methods = [args.method] if args.method else METHODS
     if mode == "full" and (not args.frozen or methods != METHODS):
         raise ValueError("full requires --frozen and all methods")
-    m, p, selected = plan(mode, cfg, methods)
+    m, p, selected = plan(mode, cfg, methods, getattr(args, "rows", None))
     if mode == "full":
         frozen = read(args.frozen)
         if (
@@ -213,6 +225,9 @@ def execute(args, cfg):
             True,
         )
     cache.close()
+    if engine is None:
+        engine = Engine(m["model"])
+    answer_stage(run, state, selected, engine, log)
     state.close()
     analyze(run, run)
     log("complete")

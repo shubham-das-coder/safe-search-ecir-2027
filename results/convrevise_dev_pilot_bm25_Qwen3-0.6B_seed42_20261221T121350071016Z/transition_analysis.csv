@@ -1,0 +1,4 @@
+tier,baseline,n,baseline_stale,stale_removed,stale_introduced,gold_gained,gold_lost,removed_preserved,removed_both,return_miss,net_removed,net_gold
+Follow-up,full_history,50,1,1,0,0,1,0,0,0,1,-1
+Follow-up,recent_history,50,3,3,0,4,1,0,0,0,3,3
+Follow-up,raw_query,50,0,0,0,8,0,0,0,0,0,8

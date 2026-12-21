@@ -1,6 +1,6 @@
 import matplotlib
 
-from .common import METHODS, TIERS, D, R, read, rows
+from .common import METHODS, D, R, read, rows
 from .evaluation import METRICS
 
 matplotlib.use("Agg")
@@ -44,7 +44,7 @@ def data_plot():
 
 
 def plots(out, s, d, t):
-    tiers = [a for a in TIERS if any(r["tier"] == a for r in s)]
+    tiers = list(dict.fromkeys(r["tier"] for r in s))
     methods = list(dict.fromkeys(r["method"] for r in s))
     tex = [
         r"\begin{tabular}{llrrrrrr}",
@@ -93,7 +93,7 @@ def plots(out, s, d, t):
                         width=0.76 / len(names),
                         **style,
                     )
-            ax.set_xticks(range(len(tiers)), tiers, rotation=12)
+            ax.set_xticks(range(len(tiers)), tiers, rotation=30)
             ax.set_title(k + ("" if k == "MRR@10" else (" (pp)" if paired else " (%)")))
             ax.axhline(0, color="0.4", lw=0.7)
             ax.grid(axis="y", alpha=0.25)

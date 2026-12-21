@@ -17,15 +17,28 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "command",
-        choices="doctor prepare validate analyze-data build-index smoke pilot dev200 evaluate analyze freeze full report".split(),
+        choices="doctor prepare validate analyze-data build-index run smoke pilot dev200 evaluate analyze freeze full report".split(),
     )
-    parser.add_argument("--config", type=Path, default=ROOT / "configs/base.yaml")
+    parser.add_argument("--config", type=Path)
     parser.add_argument("--method", choices=METHODS)
     for flag in ("run", "frozen", "resume"):
         parser.add_argument("--" + flag, type=Path)
     parser.add_argument("--reviewed", action="store_true")
+    parser.add_argument(
+        "--rows",
+        type=int,
+        help="First N questions per method (run only, default all dev rows)",
+    )
+    parser.add_argument("--top-k", type=int, choices=range(1, 11), default=5)
+    parser.add_argument("--answer-tokens", type=int, default=128)
     args = parser.parse_args()
-    cfg = yaml.safe_load(args.config.read_text())
+    if args.rows is not None and (args.command != "run" or args.rows < 1):
+        parser.error("--rows requires run and a positive integer")
+    if not 1 <= args.answer_tokens <= 1024:
+        parser.error("--answer-tokens must be between 1 and 1024")
+    default = "rag.yaml" if args.command == "run" else "base.yaml"
+    cfg = yaml.safe_load((args.config or ROOT / "configs" / default).read_text())
+    cfg.update(top_k=args.top_k, answer_tokens=args.answer_tokens)
     cmd = args.command
     if cmd == "doctor":
         print(json.dumps(doctor(), indent=2))

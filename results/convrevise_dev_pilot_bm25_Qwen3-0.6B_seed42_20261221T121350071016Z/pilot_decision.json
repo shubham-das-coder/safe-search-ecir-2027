@@ -1,0 +1,25 @@
+{
+  "n": 50,
+  "enforced": true,
+  "checks": {
+    "stale_hits": false,
+    "net_removed": false,
+    "gold_preserved": true
+  },
+  "passed": false,
+  "transitions": {
+    "tier": "pilot_screen",
+    "baseline": "full_history",
+    "n": 50,
+    "baseline_stale": 1,
+    "stale_removed": 1,
+    "stale_introduced": 0,
+    "gold_gained": 0,
+    "gold_lost": 1,
+    "removed_preserved": 0,
+    "removed_both": 0,
+    "return_miss": 0,
+    "net_removed": 1,
+    "net_gold": -1
+  }
+}
