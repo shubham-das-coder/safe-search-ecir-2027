@@ -8,7 +8,7 @@ Development results for the six README experiments, generated on 22 December 202
 |---|---|---|
 | Trial, 5 Correction questions | `convrevise_dev_run_bm25_Qwen3.8-27B_seed42_20261222T102748164586Z` | Complete |
 | Main, all 431 questions, thinking disabled | `convrevise_dev_run_bm25_Qwen3.8-27B_seed42_20261222T102957419428Z` | Complete |
-| Second, all 431 questions, thinking enabled for topic extraction only | `convrevise_dev_run_bm25_Qwen3.8-27B-topicthink_seed42_20261222T113703008688Z` | Running, not yet included |
+| Second, all 431 questions, thinking enabled for topic extraction only | `convrevise_dev_run_bm25_Qwen3.8-27B-topicthink_seed42_20261222T113703008688Z` | Complete |
 
 ## Setup
 
@@ -44,7 +44,7 @@ GoldHit@5 by tier, in percent:
 
 - Rewriting from the full history finds the gold passage far more often than the raw question or the last two exchanges.
 - correction_aware shows no clear benefit over full_history. They differ by three gold hits and one stale hit.
-- **contrastive was not effectively tested.** See the limitation below.
+- **contrastive was not effectively tested in this run.** See the limitation and the second run below.
 
 ## Main run: experiment 6
 
@@ -58,7 +58,7 @@ Change in GoldHit@5 after removing the whole history (`empty`), in percentage po
 | correction_aware | -32.5 | -38.1 to -27.0 |
 | contrastive | -32.5 | -38.1 to -27.0 |
 
-drop_first, drop_second and drop_both changed one history out of 431, so they give no usable evidence.
+drop_first, drop_second and drop_both changed one history out of 431, so they give no usable evidence here. The second run tests them.
 
 ## Limitation: topic extraction without thinking
 
@@ -66,7 +66,63 @@ contrastive and the three drop conditions need the model to list the topics the 
 
 Local and API token counts matched on the checked prompts, and sending the exact token IDs also gave an empty list for four of five questions, so a client fault is unlikely. With thinking enabled, the model listed two rejected topics for each of those five questions.
 
-The second run enables thinking for topic extraction only (`configs/ida_topic_thinking.yaml`, up to 32,768 tokens). This departs from the original protocol and must be reported as such.
+## Second run: thinking enabled for topic extraction
+
+`configs/ida_topic_thinking.yaml` enables thinking for topic extraction only, with up to 32,768 tokens. **This departs from the original protocol and must be reported as such.** Rewrites and answers keep thinking disabled. The per-question retrieval metrics of the other four methods are identical to the main run.
+
+The model now supplied usable topics for 373 of 431 questions. Two lists were validly empty and 56 were invalid, which leaves the ranking unchanged. Of those 56, 54 assigned one turn to two topics, which the parser rejects, and two had no parsable output.
+
+### Experiment 5: contrastive
+
+| Method | GoldHit@5 (n=431) | StaleHit@5 (n=330) | SafeGold@5 (n=330) | MRR@10 (n=431) | Answered |
+|---|---|---|---|---|---|
+| full_history | 42.0% (181) | 2.4% (8) | 44.8% (148) | 0.301 | 162 |
+| correction_aware | 41.3% (178) | 2.1% (7) | 43.6% (144) | 0.290 | 160 |
+| contrastive | 36.7% (158) | 0.6% (2) | 41.5% (137) | 0.266 | 157 |
+
+contrastive minus correction_aware, paired by question. The intervals use 2,000 conversation bootstrap samples:
+
+| Metric | Difference | 95% interval | Questions gained / lost |
+|---|---|---|---|
+| GoldHit@5 | -4.6 points | -7.1 to -2.4 | 3 / 23 |
+| StaleHit@5 | -1.5 points (fewer stale hits) | -3.3 to -0.3 | 0 / 5 |
+| SafeGold@5 | -2.1 points | -4.6 to 0.3 | 4 / 11 |
+| MRR@10 | -0.023 | -0.038 to -0.009 | 23 / 39 |
+
+Suppression at penalty 0.5 removed five of seven stale hits but lost 20 gold hits net. Stale hits were already rare, so there was little to gain. GoldHit@5 by tier, in percent:
+
+| Tier | n | correction_aware | contrastive |
+|---|---|---|---|
+| Follow-up | 69 | 47.8 | 47.8 |
+| Correction | 87 | 46.0 | 43.7 |
+| Self-repair | 42 | 40.5 | 38.1 |
+| Value revision | 44 | 38.6 | 29.5 |
+| Return-1 | 107 | 35.5 | 29.9 |
+| Return-2+ | 82 | 40.2 | 31.7 |
+
+A likely contributor is extracted topics that overlap the target, for example "museums in Birmingham" when the user asks about libraries in Birmingham. An extracted topic shared a content word with the search query in 13 of the 23 lost questions, against 89 of all 373 questions with topics. This is an association from a simple word match, not a demonstrated cause.
+
+### Experiment 6: changed histories
+
+Change in GoldHit@5 against the original history, in percentage points with 95% intervals. Only questions whose history changed are counted:
+
+| Method | drop_first (n=373) | drop_second (n=197) | drop_both (n=373) | empty (n=431) |
+|---|---|---|---|---|
+| raw_query | 0.0 | 0.0 | 0.0 | 0.0 |
+| full_history | -6.7 (-10.9 to -2.4) | 3.6 (-0.5 to 8.0) | -7.5 (-12.1 to -3.0) | -33.6 (-39.2 to -27.9) |
+| recent_history | 0.8 (-2.8 to 4.5) | 7.6 (3.0 to 12.9) | 9.1 (3.3 to 14.7) | -13.5 (-17.4 to -9.9) |
+| correction_aware | -4.6 (-8.4 to -0.8) | 0.5 (-2.8 to 4.0) | -7.0 (-10.8 to -3.3) | -32.5 (-38.1 to -27.0) |
+| contrastive | -1.1 (-5.2 to 3.3) | 0.5 (-3.3 to 4.4) | -5.4 (-9.5 to -1.4) | -27.8 (-33.4 to -22.7) |
+
+- Removing the extracted topics helped recent_history, whose two-exchange window can then reach earlier turns, and hurt the full-history methods. Removed turns can contain useful context, and the extraction is imperfect.
+- For 176 questions only one topic was available, so drop_both equals drop_first for them. Do not pool the conditions.
+- Topics are extracted again from each changed history. Invalid lists rose to 129, 109, 157 and 120 of 431 for drop_first, drop_second, drop_both and empty. This affects contrastive only.
+
+### Cautions
+
+- Many comparisons are reported without correction for multiple testing.
+- Only the default penalty of 0.5 was run. Other values could be tuned on development data only.
+- Topic extraction accuracy was not measured against human labels.
 
 ## Files
 

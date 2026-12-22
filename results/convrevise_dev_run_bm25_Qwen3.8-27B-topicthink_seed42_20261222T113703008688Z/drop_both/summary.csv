@@ -1,0 +1,181 @@
+tier,method,metric,n,excluded,numerator,value
+Return-1,raw_query,StaleHit@5,32,75,0.0,0.0
+Return-1,raw_query,GoldHit@5,107,0,9.0,8.411214953271028
+Return-1,raw_query,GoldHit@5_joint,32,75,9.0,28.125
+Return-1,raw_query,StaleBeforeGold@5,32,75,0.0,0.0
+Return-1,raw_query,MRR@10,107,0,7.601190476190476,0.07103916332888295
+Return-1,raw_query,SafeGold@5,32,75,9.0,28.125
+Return-1,full_history,StaleHit@5,32,75,0.0,0.0
+Return-1,full_history,GoldHit@5,107,0,42.0,39.25233644859813
+Return-1,full_history,GoldHit@5_joint,32,75,19.0,59.375
+Return-1,full_history,StaleBeforeGold@5,32,75,0.0,0.0
+Return-1,full_history,MRR@10,107,0,31.440079365079367,0.2938325174306483
+Return-1,full_history,SafeGold@5,32,75,19.0,59.375
+Return-1,recent_history,StaleHit@5,32,75,0.0,0.0
+Return-1,recent_history,GoldHit@5,107,0,40.0,37.38317757009346
+Return-1,recent_history,GoldHit@5_joint,32,75,20.0,62.5
+Return-1,recent_history,StaleBeforeGold@5,32,75,0.0,0.0
+Return-1,recent_history,MRR@10,107,0,30.030555555555555,0.2806593977154725
+Return-1,recent_history,SafeGold@5,32,75,20.0,62.5
+Return-1,correction_aware,StaleHit@5,32,75,0.0,0.0
+Return-1,correction_aware,GoldHit@5,107,0,43.0,40.18691588785047
+Return-1,correction_aware,GoldHit@5_joint,32,75,19.0,59.375
+Return-1,correction_aware,StaleBeforeGold@5,32,75,0.0,0.0
+Return-1,correction_aware,MRR@10,107,0,30.93174603174603,0.28908173861444886
+Return-1,correction_aware,SafeGold@5,32,75,19.0,59.375
+Return-1,contrastive,StaleHit@5,32,75,0.0,0.0
+Return-1,contrastive,GoldHit@5,107,0,39.0,36.44859813084112
+Return-1,contrastive,GoldHit@5_joint,32,75,18.0,56.25
+Return-1,contrastive,StaleBeforeGold@5,32,75,0.0,0.0
+Return-1,contrastive,MRR@10,107,0,28.39404761904762,0.2653649310191366
+Return-1,contrastive,SafeGold@5,32,75,18.0,56.25
+Return-2+,raw_query,StaleHit@5,56,26,0.0,0.0
+Return-2+,raw_query,GoldHit@5,82,0,3.0,3.658536585365854
+Return-2+,raw_query,GoldHit@5_joint,56,26,3.0,5.357142857142857
+Return-2+,raw_query,StaleBeforeGold@5,56,26,0.0,0.0
+Return-2+,raw_query,MRR@10,82,0,0.8666666666666667,0.01056910569105691
+Return-2+,raw_query,SafeGold@5,56,26,3.0,5.357142857142857
+Return-2+,full_history,StaleHit@5,56,26,2.0,3.5714285714285716
+Return-2+,full_history,GoldHit@5,82,0,35.0,42.68292682926829
+Return-2+,full_history,GoldHit@5_joint,56,26,27.0,48.214285714285715
+Return-2+,full_history,StaleBeforeGold@5,56,26,2.0,3.5714285714285716
+Return-2+,full_history,MRR@10,82,0,21.69126984126984,0.2645276809910956
+Return-2+,full_history,SafeGold@5,56,26,27.0,48.214285714285715
+Return-2+,recent_history,StaleHit@5,56,26,3.0,5.357142857142857
+Return-2+,recent_history,GoldHit@5,82,0,25.0,30.48780487804878
+Return-2+,recent_history,GoldHit@5_joint,56,26,19.0,33.92857142857143
+Return-2+,recent_history,StaleBeforeGold@5,56,26,3.0,5.357142857142857
+Return-2+,recent_history,MRR@10,82,0,14.348412698412698,0.1749806426635695
+Return-2+,recent_history,SafeGold@5,56,26,19.0,33.92857142857143
+Return-2+,correction_aware,StaleHit@5,56,26,1.0,1.7857142857142858
+Return-2+,correction_aware,GoldHit@5,82,0,35.0,42.68292682926829
+Return-2+,correction_aware,GoldHit@5_joint,56,26,27.0,48.214285714285715
+Return-2+,correction_aware,StaleBeforeGold@5,56,26,1.0,1.7857142857142858
+Return-2+,correction_aware,MRR@10,82,0,21.926190476190477,0.2673925667828107
+Return-2+,correction_aware,SafeGold@5,56,26,27.0,48.214285714285715
+Return-2+,contrastive,StaleHit@5,56,26,0.0,0.0
+Return-2+,contrastive,GoldHit@5,82,0,25.0,30.48780487804878
+Return-2+,contrastive,GoldHit@5_joint,56,26,19.0,33.92857142857143
+Return-2+,contrastive,StaleBeforeGold@5,56,26,0.0,0.0
+Return-2+,contrastive,MRR@10,82,0,15.152777777777779,0.184789972899729
+Return-2+,contrastive,SafeGold@5,56,26,19.0,33.92857142857143
+Correction,raw_query,StaleHit@5,87,0,7.0,8.045977011494253
+Correction,raw_query,GoldHit@5,87,0,9.0,10.344827586206897
+Correction,raw_query,GoldHit@5_joint,87,0,9.0,10.344827586206897
+Correction,raw_query,StaleBeforeGold@5,87,0,5.0,5.747126436781609
+Correction,raw_query,MRR@10,87,0,5.933333333333334,0.0681992337164751
+Correction,raw_query,SafeGold@5,87,0,7.0,8.045977011494253
+Correction,full_history,StaleHit@5,87,0,1.0,1.1494252873563218
+Correction,full_history,GoldHit@5,87,0,32.0,36.7816091954023
+Correction,full_history,GoldHit@5_joint,87,0,32.0,36.7816091954023
+Correction,full_history,StaleBeforeGold@5,87,0,1.0,1.1494252873563218
+Correction,full_history,MRR@10,87,0,24.638492063492063,0.2832010582010582
+Correction,full_history,SafeGold@5,87,0,32.0,36.7816091954023
+Correction,recent_history,StaleHit@5,87,0,0.0,0.0
+Correction,recent_history,GoldHit@5,87,0,26.0,29.885057471264368
+Correction,recent_history,GoldHit@5_joint,87,0,26.0,29.885057471264368
+Correction,recent_history,StaleBeforeGold@5,87,0,0.0,0.0
+Correction,recent_history,MRR@10,87,0,20.171825396825398,0.23186006203247583
+Correction,recent_history,SafeGold@5,87,0,26.0,29.885057471264368
+Correction,correction_aware,StaleHit@5,87,0,0.0,0.0
+Correction,correction_aware,GoldHit@5,87,0,31.0,35.632183908045974
+Correction,correction_aware,GoldHit@5_joint,87,0,31.0,35.632183908045974
+Correction,correction_aware,StaleBeforeGold@5,87,0,0.0,0.0
+Correction,correction_aware,MRR@10,87,0,23.276190476190475,0.2675424192665572
+Correction,correction_aware,SafeGold@5,87,0,31.0,35.632183908045974
+Correction,contrastive,StaleHit@5,87,0,0.0,0.0
+Correction,contrastive,GoldHit@5,87,0,32.0,36.7816091954023
+Correction,contrastive,GoldHit@5_joint,87,0,32.0,36.7816091954023
+Correction,contrastive,StaleBeforeGold@5,87,0,0.0,0.0
+Correction,contrastive,MRR@10,87,0,23.053968253968254,0.26498814085020983
+Correction,contrastive,SafeGold@5,87,0,32.0,36.7816091954023
+Self-repair,raw_query,StaleHit@5,42,0,1.0,2.380952380952381
+Self-repair,raw_query,GoldHit@5,42,0,0.0,0.0
+Self-repair,raw_query,GoldHit@5_joint,42,0,0.0,0.0
+Self-repair,raw_query,StaleBeforeGold@5,42,0,1.0,2.380952380952381
+Self-repair,raw_query,MRR@10,42,0,0.0,0.0
+Self-repair,raw_query,SafeGold@5,42,0,0.0,0.0
+Self-repair,full_history,StaleHit@5,42,0,0.0,0.0
+Self-repair,full_history,GoldHit@5,42,0,9.0,21.428571428571427
+Self-repair,full_history,GoldHit@5_joint,42,0,9.0,21.428571428571427
+Self-repair,full_history,StaleBeforeGold@5,42,0,0.0,0.0
+Self-repair,full_history,MRR@10,42,0,6.37063492063492,0.15168178382464095
+Self-repair,full_history,SafeGold@5,42,0,9.0,21.428571428571427
+Self-repair,recent_history,StaleHit@5,42,0,4.0,9.523809523809524
+Self-repair,recent_history,GoldHit@5,42,0,4.0,9.523809523809524
+Self-repair,recent_history,GoldHit@5_joint,42,0,4.0,9.523809523809524
+Self-repair,recent_history,StaleBeforeGold@5,42,0,4.0,9.523809523809524
+Self-repair,recent_history,MRR@10,42,0,2.3333333333333335,0.05555555555555556
+Self-repair,recent_history,SafeGold@5,42,0,3.0,7.142857142857143
+Self-repair,correction_aware,StaleHit@5,42,0,0.0,0.0
+Self-repair,correction_aware,GoldHit@5,42,0,10.0,23.80952380952381
+Self-repair,correction_aware,GoldHit@5_joint,42,0,10.0,23.80952380952381
+Self-repair,correction_aware,StaleBeforeGold@5,42,0,0.0,0.0
+Self-repair,correction_aware,MRR@10,42,0,8.319444444444445,0.19808201058201058
+Self-repair,correction_aware,SafeGold@5,42,0,10.0,23.80952380952381
+Self-repair,contrastive,StaleHit@5,42,0,0.0,0.0
+Self-repair,contrastive,GoldHit@5,42,0,10.0,23.80952380952381
+Self-repair,contrastive,GoldHit@5_joint,42,0,10.0,23.80952380952381
+Self-repair,contrastive,StaleBeforeGold@5,42,0,0.0,0.0
+Self-repair,contrastive,MRR@10,42,0,7.936111111111111,0.18895502645502646
+Self-repair,contrastive,SafeGold@5,42,0,10.0,23.80952380952381
+Follow-up,raw_query,StaleHit@5,69,0,0.0,0.0
+Follow-up,raw_query,GoldHit@5,69,0,6.0,8.695652173913043
+Follow-up,raw_query,GoldHit@5_joint,69,0,6.0,8.695652173913043
+Follow-up,raw_query,StaleBeforeGold@5,69,0,0.0,0.0
+Follow-up,raw_query,MRR@10,69,0,4.916666666666667,0.071256038647343
+Follow-up,raw_query,SafeGold@5,69,0,6.0,8.695652173913043
+Follow-up,full_history,StaleHit@5,69,0,0.0,0.0
+Follow-up,full_history,GoldHit@5,69,0,33.0,47.82608695652174
+Follow-up,full_history,GoldHit@5_joint,69,0,33.0,47.82608695652174
+Follow-up,full_history,StaleBeforeGold@5,69,0,0.0,0.0
+Follow-up,full_history,MRR@10,69,0,23.987301587301587,0.3476420519898781
+Follow-up,full_history,SafeGold@5,69,0,33.0,47.82608695652174
+Follow-up,recent_history,StaleHit@5,69,0,0.0,0.0
+Follow-up,recent_history,GoldHit@5,69,0,29.0,42.028985507246375
+Follow-up,recent_history,GoldHit@5_joint,69,0,29.0,42.028985507246375
+Follow-up,recent_history,StaleBeforeGold@5,69,0,0.0,0.0
+Follow-up,recent_history,MRR@10,69,0,23.033333333333335,0.333816425120773
+Follow-up,recent_history,SafeGold@5,69,0,29.0,42.028985507246375
+Follow-up,correction_aware,StaleHit@5,69,0,0.0,0.0
+Follow-up,correction_aware,GoldHit@5,69,0,31.0,44.927536231884055
+Follow-up,correction_aware,GoldHit@5_joint,69,0,31.0,44.927536231884055
+Follow-up,correction_aware,StaleBeforeGold@5,69,0,0.0,0.0
+Follow-up,correction_aware,MRR@10,69,0,22.642857142857142,0.3281573498964803
+Follow-up,correction_aware,SafeGold@5,69,0,31.0,44.927536231884055
+Follow-up,contrastive,StaleHit@5,69,0,0.0,0.0
+Follow-up,contrastive,GoldHit@5,69,0,30.0,43.47826086956522
+Follow-up,contrastive,GoldHit@5_joint,69,0,30.0,43.47826086956522
+Follow-up,contrastive,StaleBeforeGold@5,69,0,0.0,0.0
+Follow-up,contrastive,MRR@10,69,0,21.642857142857142,0.3136645962732919
+Follow-up,contrastive,SafeGold@5,69,0,30.0,43.47826086956522
+Value revision,raw_query,StaleHit@5,44,0,0.0,0.0
+Value revision,raw_query,GoldHit@5,44,0,1.0,2.272727272727273
+Value revision,raw_query,GoldHit@5_joint,44,0,1.0,2.272727272727273
+Value revision,raw_query,StaleBeforeGold@5,44,0,0.0,0.0
+Value revision,raw_query,MRR@10,44,0,0.325,0.007386363636363636
+Value revision,raw_query,SafeGold@5,44,0,1.0,2.272727272727273
+Value revision,full_history,StaleHit@5,44,0,0.0,0.0
+Value revision,full_history,GoldHit@5,44,0,2.0,4.545454545454546
+Value revision,full_history,GoldHit@5_joint,44,0,2.0,4.545454545454546
+Value revision,full_history,StaleBeforeGold@5,44,0,0.0,0.0
+Value revision,full_history,MRR@10,44,0,1.6650793650793652,0.037842712842712845
+Value revision,full_history,SafeGold@5,44,0,2.0,4.545454545454546
+Value revision,recent_history,StaleHit@5,44,0,0.0,0.0
+Value revision,recent_history,GoldHit@5,44,0,4.0,9.090909090909092
+Value revision,recent_history,GoldHit@5_joint,44,0,4.0,9.090909090909092
+Value revision,recent_history,StaleBeforeGold@5,44,0,0.0,0.0
+Value revision,recent_history,MRR@10,44,0,2.365079365079365,0.05375180375180375
+Value revision,recent_history,SafeGold@5,44,0,4.0,9.090909090909092
+Value revision,correction_aware,StaleHit@5,44,0,0.0,0.0
+Value revision,correction_aware,GoldHit@5,44,0,2.0,4.545454545454546
+Value revision,correction_aware,GoldHit@5_joint,44,0,2.0,4.545454545454546
+Value revision,correction_aware,StaleBeforeGold@5,44,0,0.0,0.0
+Value revision,correction_aware,MRR@10,44,0,1.6650793650793652,0.037842712842712845
+Value revision,correction_aware,SafeGold@5,44,0,2.0,4.545454545454546
+Value revision,contrastive,StaleHit@5,44,0,0.0,0.0
+Value revision,contrastive,GoldHit@5,44,0,2.0,4.545454545454546
+Value revision,contrastive,GoldHit@5_joint,44,0,2.0,4.545454545454546
+Value revision,contrastive,StaleBeforeGold@5,44,0,0.0,0.0
+Value revision,contrastive,MRR@10,44,0,1.6650793650793652,0.037842712842712845
+Value revision,contrastive,SafeGold@5,44,0,2.0,4.545454545454546
