@@ -1,0 +1,25 @@
+tier,baseline,n,baseline_stale,stale_removed,stale_introduced,gold_gained,gold_lost,removed_preserved,removed_both,return_miss,net_removed,net_gold
+Return-1,raw_query,107,0,0,0,31,2,0,0,69,0,29
+Return-1,full_history,107,0,0,0,2,8,0,0,69,0,-6
+Return-1,recent_history,107,11,11,0,27,3,1,0,69,11,24
+Return-1,correction_aware,107,0,0,0,0,0,0,0,69,0,0
+Return-2+,raw_query,82,0,0,1,29,1,0,0,51,-1,28
+Return-2+,full_history,82,1,1,1,3,6,0,0,51,0,-3
+Return-2+,recent_history,82,20,19,0,25,0,0,0,51,19,25
+Return-2+,correction_aware,82,1,0,0,0,0,0,0,51,0,0
+Correction,raw_query,87,7,7,1,25,2,1,1,0,6,23
+Correction,full_history,87,2,1,0,4,9,0,0,0,1,-5
+Correction,recent_history,87,7,7,1,17,2,3,0,0,6,15
+Correction,correction_aware,87,1,0,0,0,0,0,0,0,0,0
+Self-repair,raw_query,42,1,1,3,11,0,0,0,0,-2,11
+Self-repair,full_history,42,5,2,0,1,8,1,0,0,2,-7
+Self-repair,recent_history,42,14,13,2,8,2,1,1,0,11,6
+Self-repair,correction_aware,42,3,0,0,0,1,0,0,0,0,-1
+Follow-up,raw_query,69,0,0,0,26,0,0,0,0,0,26
+Follow-up,full_history,69,0,0,0,4,3,0,0,0,0,1
+Follow-up,recent_history,69,0,0,0,9,4,0,0,0,0,5
+Follow-up,correction_aware,69,0,0,0,0,0,0,0,0,0,0
+Value revision,raw_query,44,0,0,7,13,1,0,0,0,-7,12
+Value revision,full_history,44,7,2,2,4,4,1,0,0,0,0
+Value revision,recent_history,44,10,6,3,4,5,1,2,0,3,-1
+Value revision,correction_aware,44,7,0,0,0,0,0,0,0,0,0

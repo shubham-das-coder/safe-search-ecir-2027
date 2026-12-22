@@ -1,0 +1,2588 @@
+{
+  "v32d_c800001_t9": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "fa9acd3e24d990c3b4f6f54e8456db1be28079596a19d049302d41bb30f435d7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800002_t14": {
+    "raw": "[]",
+    "prompt_hash": "d232ce7f9997d58bc4547d5d7655e2b331ddc25971035641f7562d8e31b99b0b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800003_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0877ab7bf0c543073dc08720598d47e1af1bc0f841edcb7fc8fe58d380519d4b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800004_t11": {
+    "raw": "[]",
+    "prompt_hash": "b5d5de7adab975ba42caee1dca5347111a4836499978cf57d45faae3d436c2ef",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800005_t6": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "8aee45cfa2c85e1842e3b10ab4e440892ff6e092947094114d7eb4bca681d13f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800006_t11": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "ae025b7371bfc8a568a07e50d335823965d21974bc6158149495e2eaf22d6d3e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800007_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "380ee41dffc99ae1f5fa5a9dd7521b22d2e3a28f10e408fb2e398b96b8698c55",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800008_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e09a3c44e087c8cdf5b65a04131caf9cd8abffb784641c13344a0f64a8c99bee",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800009_t6": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "fc89f01b265ad6c7aca7a1cb9009e014e22b0d763c53df9366cee5d25c8a6896",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800010_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5b853be8c890136137bf82f7cf7c30a76c7ac191dc9bc1e69555e719b083e853",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800011_t7": {
+    "raw": "[]",
+    "prompt_hash": "ee489c486b47c52ab8a1935bc44770c00d997487bd81319680915910ac4cc8ca",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800012_t10": {
+    "raw": "[]",
+    "prompt_hash": "b7ea4879504c137e49e6c6f9e7564d553f99c177027757616a0b92e8b99e4237",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800013_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "41dbf6a316bbad492a8d7535f2bf56f30a014e95fbb23a139d980f5ee5cad2a8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800014_t6": {
+    "raw": "[]",
+    "prompt_hash": "d6909c1f779ce3b453196a0f31ffb28743bbd2d3367e27250cef867bcbe3317b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800015_t6": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "afee7eb3b2bf264a1e8442674f401ae644caebf53622229ebdd9aa09661a62f5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800016_t10": {
+    "raw": "[]",
+    "prompt_hash": "1f751c37601509a7007d40f5b8903a6cf36c625b899428617c6480029d1d544b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800017_t10": {
+    "raw": "[]\n*(No prior topics to identify; this is the first turn.)*",
+    "prompt_hash": "3de2ebd9ee9795043fea26597d5accc9b3d53e77034dcd125af666d261406ec6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800018_t3": {
+    "raw": "[]",
+    "prompt_hash": "a4f33cea3ce4e0e303d1951c53db1e4366580e75fa459c0e2348a3fafd74d970",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800019_t4": {
+    "raw": "[]",
+    "prompt_hash": "7236668dbdae809514a989c5929a51950db628023ee97f16c8be1a055cdca109",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800020_t6": {
+    "raw": "[]",
+    "prompt_hash": "530027752c83faf12e8efa98132dbe5e4c49f34044d1a6476a0033fe97f973dd",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800021_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2bf10b847115bea40b903ea4418e69c10bdac85969bae708027fdf2be95cd906",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800022_t14": {
+    "raw": "[]",
+    "prompt_hash": "7560c97e58e596880e316cf40733d7ac9ca4e021e719eb53dceb4eddf0f28878",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800023_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2469a0957835e2ce9c18ec51b81972c904d1ec6ad356862ff603aa1985412e83",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800024_t13": {
+    "raw": "[]",
+    "prompt_hash": "abbc517fd7fd1c38f986493dd6d695d49dd40ea3442b75a71d00f50cf9549277",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800025_t7": {
+    "raw": "[]",
+    "prompt_hash": "25a40b33ce5124130b742af648fcc258b77b8953b443f8ca9dcf5c19949e1995",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800026_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1592ca68f4a89d22dd3fbac324a8a3008b6c94c125900d2fc5a7663e79425b3d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800027_t8": {
+    "raw": "[]",
+    "prompt_hash": "b4009ac37bc1cd97f5f9db3f8cb9664249e44139a138af30f563d185ea3f33af",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800028_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4e96a19d3c252f5158c2c14f994a6a8902e86d448063119692c11cebf8f93626",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800029_t8": {
+    "raw": "[]",
+    "prompt_hash": "6f0a7d548efc2c44444d14745ba89d038b04f91eb62c89c1037163a3b4f43808",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800030_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "84e8a5959867f833ed77b2dbadf6b553289fbe45377f7ba21b026fa589e01485",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800031_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "201a5e834176f5398fcec9577830a21acd57f98297ba98e6288324ca35928cd4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800032_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ec19498a3bbc32f72699dda257656bdf31a1222715ad8f2afe6465e1267a9bc6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800033_t10": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "22f45599757bc2b07402cc0380cb6c51cd8054e2d7e5039a055a8151973005a4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800034_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2dcf49d102227019c186f16ffc0feb6c46967cc3caaa0ba509585e34b69e0ff7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800035_t9": {
+    "raw": "[]",
+    "prompt_hash": "73257781d0e8c149008fa92215d8fe8a80e695f6b66c402a5946f7eb11e0dc96",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800036_t8": {
+    "raw": "[]",
+    "prompt_hash": "107eea0a8bd0e6d93554d086a59ce8d7daefb04af87a12766994a9c084da85d9",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800037_t9": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "d5cc9df501e5b8ee2319c50850589a7179f275c1072183981900c247f5d6b680",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800038_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d0c7add0d0bedbb5ccd5535ee3f044503ddc8fc89e69c6225d340ae314b815a5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800039_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "78452d8eb31d0e728436d385799c5b6ab3d329b74e2a52b0ffbbbaa2130a5e14",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800040_t6": {
+    "raw": "[]",
+    "prompt_hash": "750f3a8341d64b1acc98e3254b92719377fd00da39d5b404fecf251b35f9b9b0",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800041_t11": {
+    "raw": "[]",
+    "prompt_hash": "a6a886c42a3981887bde2881765eeeeff35c310f0e20ccb232b78ef964dcd433",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800042_t8": {
+    "raw": "[]",
+    "prompt_hash": "d0e5e733910dd911849988dc03ad4c2a32863c7b53e4ca2f8c77a609ec6d1ca7",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800043_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "511cc5eccf83e79b3f846a60235f163798c4fe5ec92c6ca04a645713e3164c16",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800044_t12": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "e06566dbd9a6909185eca4d99602eaac0eecf4e4f7d70fa699683c806c189033",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800045_t9": {
+    "raw": "[]",
+    "prompt_hash": "fe75fecfbd6f6c255ea0e8f9971c62e146c0a1d56f853baf28e15e6f31dc77a9",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800046_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "72e9702fd4929ecb36d91c0c46857e6cd9d76654c568e67fdecfd979d5d69e3e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800047_t6": {
+    "raw": "[]\n*(No prior topics to identify; this is the first turn.)*",
+    "prompt_hash": "318c2da040a6c8d5d0ea579c56fce9373fff3c412555e9d8ebd63d9d9c7e0d2a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800048_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b6300155a8cd9fff8421cb9c185a7e65d981561d4544db402fae2b6cd0bf4190",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800049_t7": {
+    "raw": "[]",
+    "prompt_hash": "a7940e29aaa7ea7821651b8548b01f4721192fc75809c622a996282738ccebe9",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800050_t11": {
+    "raw": "[]",
+    "prompt_hash": "80feddf9a4893e675b26e5b9648de4aa658b842402a6ae5ffb6fd8092e9eaddd",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800051_t5": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "4cd6c11abe543e1adc47985a35981f32ab499d29dd11e88091ecca1c175799fb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800052_t14": {
+    "raw": "[]",
+    "prompt_hash": "9377f940ce1c743ed11d61def3c70835eda09db012b88fd86f5ba73c01e1d84c",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800053_t9": {
+    "raw": "[]",
+    "prompt_hash": "cfe8bec9b7326bd55411041cf9d96a70bf7b029616ddf365923f7bfff813aac3",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800054_t9": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "0d15f476b85c47556b0411b20b3f20cfc04d330b63dc0ae2644ac32e3badee65",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800055_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dbe31900bace22960de218c70cc34a8cf2199391ef19c46414843f41ad48fdb2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800056_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "12691fce335c98d61b0a796753405c801ae1cf030456cf4e8bd7c0191a9024a3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800057_t11": {
+    "raw": "[]",
+    "prompt_hash": "8ac8c76cd08c71a07fdfd16d414d3f66041b7beb90c6b8ed0fc029ccbb20d859",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800058_t7": {
+    "raw": "[]",
+    "prompt_hash": "ff4c219d271cd9495d186f56f944e4c4ac37e9cf89d720fa858ffb61117918ac",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800059_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "00cc6346e814d7bb3876ee2494b499aace8f868dedd6eb2b95419ec4cdc2b190",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800060_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c9db5f3548518e05db1cb4b30be5609174f9a296b4db82396f0d13a257235726",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800061_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9f85f8a5002149514a2812e09827f8361ddac0379989cb25f08659262fa0910c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800062_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dea4cafc879ab3a466e140d34e9e95d4716fb8f52f4f1eea035b132e6856b5c3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800063_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "19b8f6aae0a681ad12670f4b7432ff69eb54920b2e430c3c64493d8bcd0ba59f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800064_t6": {
+    "raw": "[]",
+    "prompt_hash": "d951d4b0f1b1625e12b77176f628d4c41cb78cdeb79034ce5aadb41e25a11949",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800065_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "046a2227abfe2392e81ed894db7d0c7cf11a6d2d4f023a0c092bac3c42f8b396",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800066_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0deadd4525a9169a3275bd1a5eaca91a1caab9766fb4ca4e429c5357bfaa5a52",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800067_t8": {
+    "raw": "[]",
+    "prompt_hash": "1b34648b2e57acf3aa725c06a2dcc702c99385141275988632d9bb6b48d2aaa4",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800068_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ebe9af76e999d8ac34e990a2d2bc7c778ac98a3c39372cf8a71c116098278fde",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800069_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c867f9cf3f6ea49b4f54466f5111fbe25b5ea7e931a58f422dcfbe10856f74a0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800070_t11": {
+    "raw": "[]",
+    "prompt_hash": "21e5e90c47d70af3c4ec122b166c0584dd858ce465438442481a01029ad57d37",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800071_t4": {
+    "raw": "[]",
+    "prompt_hash": "e897e82595b0d9c2ed48226484ece355775439c41e6a641e1340f9a89ab00a2f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800072_t10": {
+    "raw": "[]",
+    "prompt_hash": "7b14cc71222f7eab35347036728fcd6142a609ce83f6a69d17a7c0d9e646bfe4",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800073_t6": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "90d47190058ad8513a599990f8098fc9169ac8369d70fb134dd4e659637163ba",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800074_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ed3b2f5655ae0bb65756e5c21137f4c1b83b59dd086befb4208e9daeffeee04f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800075_t12": {
+    "raw": "[]",
+    "prompt_hash": "3205b3e108b22ff9cf2b8acfa5720bb7079bc2df82b91b9f4815f15abe48745b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800076_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2f236cdd4c0bd8ac686e559a5070342ce646093cdbae118c73030337611848af",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800077_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9a7155834e9d626547ff1d230b66a9a05cd3255ddf68bc2524b1441768a88169",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800078_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7636c398ded7e0d1549f6b27877fc262bfcc232b47ef6fc8745ccc147d349186",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800079_t9": {
+    "raw": "[]",
+    "prompt_hash": "7a2a0b67b6c15556669de428ada2e5a148859eded58db3758437477d1f02e956",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800080_t7": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "135a9d105e62b19782f45c57e0e34e9a77f1f9cb9befa83ae88b689d55649ace",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800081_t3": {
+    "raw": "[]",
+    "prompt_hash": "1a249a115815ed6643b917778744dcbba56e3a7d0446def68e2786960c4df25a",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800082_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "427dfe4d10dbb6ffafbd5211787495529886b17974287a50a4a8b742a281a18e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800083_t7": {
+    "raw": "[]",
+    "prompt_hash": "5ac515b288ffb209050c43f81511dcb286df4c6d78e1743967deefcf9fa0eb05",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800084_t8": {
+    "raw": "[]",
+    "prompt_hash": "1795a8aa556b9acb432ea7c01274c8f4d9153f4048b5d0f228d0d03afb3af814",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800085_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1c1bdd1d995d09d511ff3fd3e8f2d6bcb5141a267f5d0d26d1f3241f260f5d38",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800086_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1464557e59e3eb5330879c718b05f42496523621887aa02fbed0e09e653269aa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800087_t10": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "71b772474fdc81bace99e140108051bad373b20eddb54ae0e9f1380b4d2472d8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800088_t14": {
+    "raw": "[]",
+    "prompt_hash": "871955872bb2ef768328467181847d7dca31a999b4fec126adf5cd9d00709492",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800089_t11": {
+    "raw": "[]",
+    "prompt_hash": "aa15500fea10cbbf33ad140dfcf90bfacdb73ecfb0610a5891e1b7fe160c6c78",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800090_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "86994794e49706a7b512d68a6c7703b240b09c177bf3232719eb9ea71e88ec22",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800091_t4": {
+    "raw": "[]",
+    "prompt_hash": "1aca966c41fb360e401cffc1b7d16e09b7f24fb6b9d5b3d99f82968b1dd0c3d3",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800092_t6": {
+    "raw": "[]",
+    "prompt_hash": "4e568fbe8c90c908e63a894415161644a9c67028588b541b1d52b028c7d69c74",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800093_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f20a899a0523a82f8c3091516561539499f7044a9887cf178d216d9ebfed7f7d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800094_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "829864ec0e606d214a5264f73bc590a1e8df2aa0b4153605e4c803cf8e866a74",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800095_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "71ba4344ea1692320d233c81dec42a25024ce6310278d21b8d2bb4f7914d3642",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800096_t7": {
+    "raw": "[]",
+    "prompt_hash": "086adf89a53308dfd6530af080eca513c3573372c8694d27563c51b92a04087c",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800097_t9": {
+    "raw": "[]",
+    "prompt_hash": "3bced72bd446ff76ee325029420cf4f51205b942491c07b65ab953bd59b5400f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800098_t7": {
+    "raw": "[]",
+    "prompt_hash": "1c6c98bcf8dc96cad00779e41ac873fc379cd5cc386ce7c82f4a521475182452",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800099_t8": {
+    "raw": "[]\n*(No prior topics to reference; first question in the conversation.)*",
+    "prompt_hash": "7d8a5f56c9a9da51b7e248290678bed10c2aa8aacaeaa8d966fc05e8756e4f75",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800100_t16": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "fd413759676cc764549521eeeabce525c6213c90409296ca0efbd88023e04f92",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800101_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2b202f2a6d15c65c409c7f39deb8529d9843c04a3b3e1c89dbcbc15fb1d3a324",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800102_t7": {
+    "raw": "[]",
+    "prompt_hash": "02fc28ed7fb106f72bbe86458a47e21bdde004664185d3b3759f10ad5e492c3c",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800103_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3026bd5106af58586b813f0c738527f2fe1b19322c180308e726206bba8951bf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800104_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2ff3a33e63773d42418b3bfca89abb44293c76b34ea5316a047a21aa9af67e5b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800105_t7": {
+    "raw": "[]",
+    "prompt_hash": "a7371a01f9969074054a56ab8dc3afc6dd8c84b26f50f99ed30e9a532c8cffa8",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800106_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a7bc2083ace0911350267bee42235ea6cb3858e4449ee8af3c702d5bbb14f7f4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800107_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e24ef457ae0bd1d25615bc8fb9df0b13a00f676d62205cfd4613dfee735e9288",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800108_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fd2710a784bb9c4c4c0bca2bf6e1785cda576cb8c2c9418a5e3a4cf312726bdc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800109_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "13dd476d509706078679dbe32e7defe44981434e620394577f6b6dc4f9817825",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800110_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cb331cef5e06823e0fd942316ad76064336f0870e4d789721d26f0c64ff55a4e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800111_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5907bee3ba365c81d9f051b6d05269d2fc725b626899ffa5f7f19bde6e5ea9c3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800112_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "16b8988e54bb7de562626b916c60a13cf3459a3a99c68b93c1cabe1412057de6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800113_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2978b7f251b2d418e26e4974a0852aeb29997a4116271010ab74f6deead73178",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800114_t6": {
+    "raw": "[]",
+    "prompt_hash": "b3a522dc5fd25ab7997de109d86403e83b65d7ca17ae64d205a00abfdba6f310",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800115_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5b37c6448d8d2276bd62341c5965f54adb62b2e6b114fd8580007d7a4a3e4866",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800116_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6afc6704a413c0fdbc9af78a6b2c53a36d5d494d1e1603b6b79e03987f798fe8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800117_t8": {
+    "raw": "[]",
+    "prompt_hash": "e0f4a4d4d46fe98bb8c764e3f448ea0eb6e9e8f7eeb24f1680d868f541323663",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800118_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "91b5fbb2b95770bb11541e0cd55dfc36c61233c06f181a77de638c5303177bc7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800119_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ce29d2e008a13b1a770e169d594f49f59a5f59e71b50f839ae8eb02c3c57f3bb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800120_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "496bc8a80f7e52df5249741b05da832733d1cc8bf7a136613f2f19e760b9aa43",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800121_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "407bfe20c11368ce69834020ac46766424ca1131585750b089f1b5fa67fb7d43",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800122_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "67f8da86f199a48f79b3fd8f4d42b33a3afe9deaccd15ad04762c70c7f567680",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800123_t7": {
+    "raw": "[]",
+    "prompt_hash": "c57a22ca81c3f780accb726a7161e7e1d68d49be8bbf9e880b40544d2d0bc2ba",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800124_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "65899b3c3bd3fc3567a41d5b410573bd32eda232fe8734cc42cfe224a958ca4c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800125_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d1920daaf8f80c4e6f9bd2991e04ad415336417169ed1629c1165b31bca2d9aa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800126_t6": {
+    "raw": "[]",
+    "prompt_hash": "83f7eabc92f76929ab20e4792901ad00b2de84737fb085e7908e3c9e1123470d",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800127_t6": {
+    "raw": "[]",
+    "prompt_hash": "f4a455257a0491e1c85d92c28b2353b065f55e997b42fe57a272353e3b740be3",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800128_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "96bec89d912b93d0b4c100937c6cb6ed5465fa40e90d40351410b8c3f5611029",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800129_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f29266ac5df06f5798c67394fa243f16c2e44713426df3014bd5571674aaa720",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800130_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b0761da277bc2b268d5931004f4f9c05a1f4c7eeefed3d8fd2844f500136e308",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800131_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "513f193129509dd1f6153a781a3b528eb74ec4aeab3a549ac35b9106d541b151",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800132_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f6def625b6f0a8195c231f42f040d6931605529d7611a6995d24c985faa6c9d8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800133_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "07ad5c21032d5e21b8a46e58ca5069d780bdc4c4c95765ddb59620411068db05",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800134_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b8d6a2a7125cf7a37b26ad3d20272e155cf233e10fbb1759a88fc1a1cb2e1ead",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800135_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ab7933c1b2343f44cc813badb71cf3ba99e05e3452206338e8888445b634bbef",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800136_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b23fa28d192fb14e772d4263c7bcae3c58e01cf45159fefb739d15020a87f34b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800137_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2a348b8eba7f1b0b20d2701f278c2e298a2a970a1f6a808faf85811352e77a4e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800138_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a7b654e4760c418192aa3df23437334557e7c84a84f092669bd0697375b87fbb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800139_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3e35d5890a6ea2b2882fb3aca6f3c2078f61b4ebb90957ecc06f49b40f2f4e17",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800140_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "71eb6e5cc2f5b76923eb2535ebfe007e8dc946e7186a18e38f9bcbd060729bbf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800141_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ab9c84c835fa899aaa2a6092a0bdb1a6917bb705349fad4b0b1b94c4cbf6c8b2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800142_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "91d599d07f640a1d3c70b11519b9ce4a43adccc0b36f45753492d7936f08a14f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800143_t7": {
+    "raw": "[]\n*(No prior topics to identify in this initial question.)*",
+    "prompt_hash": "d24cdf93b47114038381d27bab1461fa3494bdb12412fc109f8dffea1100a141",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800144_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9f21a44273942731e3f8ee529ef6f015fa58cee033af04c36f8ac8bff1356705",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800145_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3bb7343edebf728a9525a9ced861c4be749eba892c51220eb241786c28bf6062",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800146_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4d5a0ef00d9821bde27fe4abd09a1d1d0a4cdb4f687f3c397ef4976f1610403d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800147_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "701e44f35a950c11399577ab4395f7b998571512c4b6db32ce5515a6ae254552",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800148_t9": {
+    "raw": "[]",
+    "prompt_hash": "db17211101a2a2de8017e4d73d12f79726515e160af07d28b37f8e89bc8b908f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800149_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ba2c38561271024a799507349803638fc645d406a4956435903cd26923b441ae",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800150_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a56f117a0eebf6146b216768515291eae0e88d4dc8037d5bb4308d77186d551f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800151_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c8dfae9bf31d1740db9a0389d73d6e3d8824442cf388526bf183fd300e80aaa3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800152_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4c65af473888d49c7186f7a613591ca46c71c9de6aeb02f7b8a7848ac4e6d546",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800153_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6ca1eb9055195d409d4f8f7202b18d68eb89bb4d206baf10a429aedcf7097f2c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800154_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bde98fbf635491a0886de2b2213ba0c9c27fab449b0db8c3c56552d76cf5f055",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800155_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dac21790fe6abc77c23d7985597dc7ebb069074630336d70d762a4010096ee4a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800156_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c62f82a686ce76c34c8379ec1045b5f68878b0765472d12ad0847fcc74a0a972",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800157_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7543565d44225ecc478db7b68b4c0cb848815329d40ce4d06539653c68f6c3c9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800158_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "92584a96d39e9c628ff9fae06eea31472588ab9b8592c8d6c8ea2cf530ca03bf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800159_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "845fdb9eafc942205290999f48cc8434eddb05a47c7157527953bf7937a1a41a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800160_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6589abbc2801f14b3567036fc154f22694845299f88333de8122d4b85afa8aae",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800161_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0bfae5458bedb884d1ab4b756a675c49bda542b35cb52164185bf4be2d9006e2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800162_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3d774217d6c92489681b6d3cd7acefac79beee0aac6a8e2ee9da997baaebc4e9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800163_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1ad7fc597fc7e78486918dec6e687ed74f0122aa010f0f13e45ab595e1736508",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800164_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a90f0f100abddb68d7415ea5592848bd6d2e916ee40e2a74007d393b3fdd0152",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800165_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ee6cacce25bb49512c92852b830dfd57dc8651b513e9fb8e60cbdc21ac0a9e0e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800166_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e0aacb29a74e0b6049a716a96960b45ef1f43c171389a9841b278623c84daa03",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800167_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c280418443bd68c52f0a01a4218f08efc5ff278fae38c98e294a65f3265f73d5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800168_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "95284cf3b50718aa6b95b154da209b1e6ca52aed47dd8977e4d1254487e78597",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800169_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bc6eacd66cbc161ef784bfdf1ef7aa93401fe06b0a05a19cbde0a72f96866b82",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800170_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "02edcf1c3fe311a342fc2903af52a42956cdb4266695d36b16d02bcad854b83b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800171_t8": {
+    "raw": "[]",
+    "prompt_hash": "61849c0e679ff1a007fd9e0477b88329af10625ac746bc5877676ddb59c45920",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800172_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a201ba9790bb35a7da53d6719652ad5dae6b41d26b4abf2958754b814c99f267",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800173_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b5fc64e25e85c60fc3566c8b04d51b790d421e891af1516b28940d3aeb5e1b13",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800174_t8": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "4750b728f1b71e2fe35ea049693a4990ad52daef3800681628e7d9501d6be335",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800175_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d7929fb894045a4936be50b283dbb7b4ef145e41c787aba1d1f6526c26031eaa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800176_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "099a3296d575bf3d026a68dd650dd11b841a5f0d2af420ebaee38933df8ce209",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800177_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bf2e9a6d5000ec4dbf347793dd3c04e1ed9316dd9cf3c8345f9f050a74a13c85",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800178_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3d7cc8319f7f9584aeb047a5f8a8d2a89c4574118ba04027d5859c5999b5b716",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800179_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "73fc5bf1626c9e962fd5d4a681bac9cf85b908b7a42b84901e24f17d0fa88e68",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800180_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "31f0438f638694bf380897f75cafaa5c6aa07d7e695630ca717ec4db4e569245",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800181_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3218402359407aa7c0421ff784a2af67294646cbe54a335e317956739744a0d1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800182_t7": {
+    "raw": "[]",
+    "prompt_hash": "cea43c22e6ce2d5442b8df14b8005ca2fa31740168e82bb39ffdd7f810447927",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800183_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "352009246ce8c23aa03976e98d4ab6640ecf8595f110dd2dbabec76cc00e7788",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800184_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "398e3274f25694227ce5c52054992be112b5755888b513e35f1b2d96f649d64d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800185_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "aa01774917dcc717cd2720846202ce95a37fc4b024eb31c46b89f8fe8f148696",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800186_t8": {
+    "raw": "[]",
+    "prompt_hash": "3502c9ea460959c3fb3e425a362c7b038f26dc5025bb4228f04b4659bbacd562",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800187_t8": {
+    "raw": "[]",
+    "prompt_hash": "a4ce9002e1d2e265e3c77b761622b975bbc035adca12d7dd2d7ebbea24f72fb0",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800188_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cbbd6c4cc436d15d64b7116a7e7187ca4d0a6f0190e6133b64e61d600e54e15f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800189_t7": {
+    "raw": "[]",
+    "prompt_hash": "a3e6677eebc2fde7904611b1cd72a67337f8c9761b87b321b179d56334b4adf8",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800190_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "644c921618bab84c2cacca11ac8fd952643a87c7df0f3e583431f478e62bc628",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800191_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3e9d191307f001c209d5be5a2ad85cf603ff2803e54fa4efe0497f14b8d4abd5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800192_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3962ad6d164b46ac086d8f1755a92338834d409c4ee086821f7619770ee2c76f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800193_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "783cf85f335957fb93c89822280e2cae57f1d2e09f2c27ed9ae99e9ee32c0a17",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800194_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "78bfe882ac803eb7e6ed346915bdbcbe14fb8c9a5f308d96bed707600a13f851",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800195_t6": {
+    "raw": "[]",
+    "prompt_hash": "fb3e8574d9d17a5f00350649543952eb5281064e30d31dbf247d915b192956d1",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800196_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "535213fbde2bdb01b083d503919f79b2562baa003da94a1252d229b48e61c94a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800197_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "16acf9fe36c1dd05f502dbad632f9aacc02d63bec8a0c3e6e65c644d86ffa653",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800198_t10": {
+    "raw": "[]",
+    "prompt_hash": "7d0f388e259af702fd07496e9b273d1acacc9ad56173bccde98a27e88ac56f9b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800199_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "805914b52623d711798fb9c245dd03f58d52309725abbd766e6a11200b346544",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800200_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "33f20841e9b2b431b105583ffe262baeb4ea4bf21af79250765aa42b5c3da742",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800201_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "80cc4769097ae379a7a75a60b738d34a6d99b2635acecfe79bfaddff136027f6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800202_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "59a5bf3f445bc7c6085e490f2b282e3a586448c7a901fd6994370a0ea312294f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800203_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4b36e7528773165a3757c89228adf171be1349a0833ba0b44649507c5e342e96",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800204_t8": {
+    "raw": "[]",
+    "prompt_hash": "bbb548ff4ad6b0a819d7b15533e7d98684512f8a3e96c3f3552049a9b87dc275",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800205_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9d1bbe7918f969c07305cc8a388dabd8a3a5670da62dfbbf193c54fa039a8e94",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800206_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "80f1a8457cbb49bcc938aa62120e9943c2ccc411970c9017d8a6d08a07a786ad",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800207_t8": {
+    "raw": "[]",
+    "prompt_hash": "e4f742f9fe48f1c1bc5e72c8f69f446a91b9d0408d263b5f9dba079404fde06b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800208_t8": {
+    "raw": "[]",
+    "prompt_hash": "bb1d54be0da59fe3902abfc8a60451fda8848cbe12210ae660154d0a0d69d283",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800209_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "959749dd50ca12f3587dba936761d920f6b36533c5a15d483e445d4a286a8c34",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800210_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c9b46c401190a2fc453a03d91ec1d27afcc9e20bc6f2999f821d8e1afc388e4c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800211_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e568bc4ab04f0affd4134d075c2eaac38859d013f60396bf583c4e9f06dd00e5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800212_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6546050cc12310169a555175c9399a7bd210f20a0d09c03463b7e18207fdb0e0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800213_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "25812718165918e2953e5276d4eb6a341fd4ae892727288cedd779ce529f9ced",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800214_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f056f4c772ecb8a38b93ced510703e0ac69f9e6c4790bee9addd4328ba63eff5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800215_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7c7f49e5bf399151912400a16bcd45400a689593d72e95adb1a54e3b03ce9e0c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800216_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cd83d468ae252f88b3c052c227ccc87c2cc92d4faea7d8f0cda525f8090c30d1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800217_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6f604f8b59711de526957be1af6942e8473dfe8df290e4f56f0fa8264fa20c58",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800218_t12": {
+    "raw": "[]",
+    "prompt_hash": "f7417ebc00689b8fb8af45d3d0fd89167e075b6d57621a3b10e04866e8a46ebf",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800219_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "213fa261a39171e51f4b24464c57a542050309f85585fa3ee9c01b9f4bc363b0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800220_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a5a892b626258affcff30049543827fc0f95d0a94756f0558a2d64e108db310a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800221_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8a33f06dd1663175e25dda71d4db182e19ab78dce104f09aba9548dc91e5cb11",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800222_t18": {
+    "raw": "[]",
+    "prompt_hash": "6dfe26d2ad015462563b2ec6dea8c324b0add52f22b450c6374048e7bdd56fd1",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800223_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4d49e4ce1f84634e7fd441abbb07d01b04409b237ef077d84261ffcb8b884126",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800224_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e427043771e8ef49cdbddf11e0a2837ccbfce97113182bb9428295db2406945a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800225_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e06e48b42182804f724ac61951d20edf90283d896d8a68a48691c609bd06e9a4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800226_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3371673d46d2f2075c5fc83894469ef43105e457ded51918945001e94675ebe5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800227_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b7f91e4b18f07f31222a3f8d01d687f68726b3053725311c5b13e322735295e2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800228_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "49ba4079378c4b0779c8a7a3452556cbb0a37cef56a239738dc2dcd3d8e62c55",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800229_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b79b5a6d3f7348eb2e057bcb3af0310ca6d5e638ea7a157c661a9cc6db80eb33",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800230_t13": {
+    "raw": "[]",
+    "prompt_hash": "102f789558adcd3aa882a70e2b311ea0f4ae44d136d0461fe4b8d5298f416b3d",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800231_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ef665c599dc1387222c6bd0c69de58cc90a82ae8246e4ce2ffc14e05adc8d161",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800232_t8": {
+    "raw": "[]",
+    "prompt_hash": "0d9e235fd48b8ca002e0896d931d12a17c191222f60d57d7b8ab7a59c080dfad",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800233_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a355cc8a5c6d47eeaa0d7d44143ec2d91afa65fc4870f6e0215dd44da8e943c7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800234_t9": {
+    "raw": "[]",
+    "prompt_hash": "071e80d2325a286ff7f96b217b10a8fd881e0dd97d038e9334c0bd0eb96b2a18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800235_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b9227eff193a6690b05d9bae662e4e335efa23c62ef16663aa3c0f341c6fb2c3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800236_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "900f6b3baf6ddea609ef2697c6fe07cb69d84ecacc4b5e081b5c1861baad3c3e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800237_t9": {
+    "raw": "[]",
+    "prompt_hash": "071e80d2325a286ff7f96b217b10a8fd881e0dd97d038e9334c0bd0eb96b2a18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800238_t17": {
+    "raw": "[]",
+    "prompt_hash": "4599e8c08457f2f9299d72a5ba9a08ed79cdd177d3cf7b6523897e23e078518e",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800239_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4ab7fb3fb88ac941f325c0e98351f3375de5055ab934cd59eb30048086958b26",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800240_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800241_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "68b2a4d6af4a63413302b68094ad69e1a584f7de9f1b473b46349c7433da0663",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800242_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9ca1a436b620ffe53ddcb3d3c16b2c96d89f23af3c43386db598854ef332f086",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800243_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800244_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "340cdf6e1805a60d9cb53b363f56f9f4c9a980b719381470262e30669fc80a3f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800245_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "33834468e896b11fe4807ba90f934af2ba179c23d0617f1e464980b1fb16d566",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800246_t16": {
+    "raw": "[]",
+    "prompt_hash": "a036a41ebe1e3d2b02da2281c9b6118f8c896a9b486d73d809bfced6c29d8c28",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800247_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6d6f0795710af61874556e88cf3a67f499122093ddb3f23d5054045ea2030446",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800248_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b26da92bc657d22de251998c606c7431ed153c2bf0800f2a7516f0dd99303eaf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800249_t16": {
+    "raw": "[]",
+    "prompt_hash": "a036a41ebe1e3d2b02da2281c9b6118f8c896a9b486d73d809bfced6c29d8c28",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800250_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "aaa7081fc5a353084668a59a3dfaead2f5640ec0e81e7b56fa462be6b49337be",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800251_t20": {
+    "raw": "[]",
+    "prompt_hash": "22168c30aff0470de4304f462e2059f364d1ced60d8281756754121fd3e88e94",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800252_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b90d585067dfe1e9f80c5096cf0e6cb2e4bc815683ec154e4e9c65466a5a9266",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800253_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3999bc8de61cc8a4cd8836c767b21b2f5f9245fda84b1a79e2824114bcc7953d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800254_t9": {
+    "raw": "[]",
+    "prompt_hash": "d713b64e4d0685159529bf77702311529b8b16429db76ef32a472e20808e5d36",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800255_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "85ab0f75f601d0cc5faf1f8ec303c47f47e7e148abc24cb16c9e9d72eab3ebd8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800256_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f3ddecd14812a2174457f4a23a232815637e07a8912bd86fa848e54d74696111",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800257_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "93e70054355ac70b505ed32e7e0019fd94e381c34e9a4a005bdfddef2548ddf0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800258_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a10c69f2011a5c6a4ce22fdd9ad4c026dd4873130a4144be8c66e3403963a335",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800259_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f8bc418966154c42d34359a1f3a76ee74a3213c081ad1c543e5426965b0e69fc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800260_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800261_t13": {
+    "raw": "[]",
+    "prompt_hash": "9aeeb32cd79c81062066121620ed2e326da5c48bcf0b4f50b2a2e9face8b898c",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800262_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1a34a37a3e59b9e84a2027fb8cea708af802402bfc9edf1620e9c51143d4b176",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800263_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800264_t16": {
+    "raw": "[]",
+    "prompt_hash": "7a11e109e0502f9f5f272656a2a3d32e7dc04f2ae1bc4da8aff4c9b2f5faddd0",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800265_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5f1b85c18c466d0fca10ff48bc94fa3460a548d047a6c128bdf2dc9a5f013ee8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800266_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800267_t16": {
+    "raw": "[]",
+    "prompt_hash": "01583cb614ff9a403fa0d066b41a2d993734a94543a7450addf541bc245bc2bc",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800268_t16": {
+    "raw": "[]",
+    "prompt_hash": "4658ef1531322f182c842329ec031f53b5e20c5a3e428cfce9b71961ee2d9936",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800269_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800270_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "109dc48b7ccd20c1515287e3a71387fb2edbe65fa0fd4dc55e775ae05d4a78a2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800271_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e078fd48628518f58bbc21c165934147376a26bd50fa905618416945ff7efdb3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800272_t16": {
+    "raw": "[]",
+    "prompt_hash": "146058858d5b0fbf99f94c0a1233fd8ac780415393bfb4da0ab8255fef07f9ac",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800273_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f1b31726df6d7e5338667b99308671e2e33465a988efc4dee3a7573cecc8bf5d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800274_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dd86a84d592eb09e0ca8f51e2e3e2ab2b5a028640ce557ba17aa57fb38aec590",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800275_t16": {
+    "raw": "[]",
+    "prompt_hash": "146058858d5b0fbf99f94c0a1233fd8ac780415393bfb4da0ab8255fef07f9ac",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800276_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "15116508da7f8a45c3b60be5e2114e3b2b5814ba10ecab839c07f787b015f971",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800277_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "abc6137e0cbbf656ddeb6610e62b51f5bb2e310d7c8b7cf394c6d4634be5165f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800278_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ce015197d24d537d56508ad8833f562f6767bace177b904043eb888cb4d55671",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800279_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "799089c0f62057fda2bca98afba10eb9843147524f91c55d02db6a93586f9c29",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800280_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6bf8af8d8a1a5388ff6f639420b83e072d1114f73fd4ab33a646f19389950569",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800281_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0dfd49e764900a2ead727288e0b99e0929c29f431f8844643ee93f9b052bfa46",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800282_t20": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800283_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1c3b2db7495fd7a0cb018f505564ed9f17501200bada89712a2084dc78b46448",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800284_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cea53ca92e48498144b34e421bd6fb9651dc2fa245754ce3681bdb40bc8a2eed",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800285_t20": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800286_t12": {
+    "raw": "[]",
+    "prompt_hash": "f4e37a91cffd91bae48d8e8ce0c7b83baf849e5c80e84a0eb146efeb49fad4b6",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800287_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2385a77d01ce71c8ec0226c4bde00aa1589253b2e6326ba74d849b3dc7faa529",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800288_t13": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800289_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a02eebd91d22ba847db51a939ba0f3f28b1a679a2de1d2941db6467a6902369b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800290_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8e1fa2230ee7e43742ef4da39ca08634faea3cb17df1126de3ab5a0dc51975ae",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800291_t13": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800292_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bbf4d5ba16e3753334bfe48c0fb7136a502e176079fdc015d1f88ff2c949fba8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800293_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6f8f1b5b5410de2bf5e0767302f5bed931185d4836273db85b33f35c861e141d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800294_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "886257ae4ab73f232e7ad9f0fb256b6410122f910aff40afd09cf82aad78bf40",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800295_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d72b755a1cf7b0ed72fead8030434ab463d36c567cf3d0f38e5aeac653e0d9b7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800296_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3453f0b910bb9b841211f9b0a877350a5c091e8cc4cbc020fed7a36964a1c49e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800297_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6042d1a161b65db40207e596d7ab8aa84979dac84498822a98db47a39a717edd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800298_t13": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800299_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "874bec4bcb44344a4d2cfaff5ba801a97d7413ace152291e998cd271ecfc2440",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800300_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "087ddd4ee5590ffb514c42bcc73721def974bd2dccdbaecb816fa017f97a85c1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800301_t13": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800302_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "22a9d74a412f5cbb3d783b5defc11e1e6e55fede9ce868cfbc0340c6bda38900",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800303_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e18da4b772fe38d2392d8697f5b82a36cd8f5251f90768f5de2db47559da395b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800304_t11": {
+    "raw": "[]",
+    "prompt_hash": "c6d782df26461c3d07c9851dcfa7dffa0826c68b47ad43ebb7c69bef444a595e",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800305_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "aa55a6a6c6bd6535a933918e892d33f13babb734147dcf8fcccd24eef092b170",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800306_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "72206a0355ec7cecdaa4139d70db414bcd4d908fa064f2b6b2ba78ae0386a634",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800307_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "aff0ff585a2a6a4769c2ca2f82d4717710a3812b4fa59e3deff6553c9e4cf96f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800308_t23": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800309_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "709581a9c7385e4e25fa27c17bee8c332e2f3dac7302cd1e79ff099cc5bab671",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800310_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "55c753c9957dd297b5dd421132c5dc9bcec1d365fd2fce6b37c2faa08ee5f2b8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800311_t23": {
+    "raw": "[]",
+    "prompt_hash": "91668acc7f9488c690e1221c3d269c2304db6b805608cc1c6cbc70b422340e18",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800312_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "25464292bf00b1f2093ebac67658da0c595c695afce7e2eae27c9e6a29eb626b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800313_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "81c53d52e815a0a618d6c6505a87b9c953be3ee78c3922f6753ff9be98d21e8b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800314_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800315_t10": {
+    "raw": "[]",
+    "prompt_hash": "debc49295465efba2242c5920325524577e1cc8e6e23eb004423f3589591e339",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800316_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8e20972e6927633c5293b561bc55b19a7bbc85ae7e1df84e2fd48460968c57b0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800317_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e2a169062fcc2e5f98107b6a0538eeb7be22137501de1dae2c0546882379ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800318_t12": {
+    "raw": "[]",
+    "prompt_hash": "d4a0fb2119de81b6ee53e8d11f204935b75bbfe45d3406b518f5b8f3dffc4d21",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800319_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "efbfd07c8b0e74d8400bc4bf832428b9c8e3d377453ed481eb7b7b6d7e436cef",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800320_t12": {
+    "raw": "[]",
+    "prompt_hash": "f09267b640849a04524cfbdd4541d8b565f10cfb3355fad5a0f7947fed8e6fcd",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800321_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "eb45a5d279ad7d6c320d7f7fb1deeda1704aec1f822645bd294888bdafbe341a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800322_t8": {
+    "raw": "[]\n*(No prior topics to identify before this standalone question.)*",
+    "prompt_hash": "39d10a7af6c526bf4cf30ec62245498bdab7ea08c28b3e542398f3b45d28e693",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800323_t7": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "7a88b273910a9ed6d83f6d6d8bf3bb3704363b283213ef69cc8098c65a42cea6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800324_t8": {
+    "raw": "[]",
+    "prompt_hash": "7eb2289eefad20df6f22b4251f86b5b208d5ac15db42562c612772e53d0d3f61",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800325_t8": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "2abcb12d18d5fb291b9d9aa69ac7675dc7174beebb0d4811f03c2d131c880408",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800326_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1d72ff0ae2fa0d4edd9233570fd4bd70e845bbba3a010ff4616788a7e3617ab9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800327_t8": {
+    "raw": "[]",
+    "prompt_hash": "db5b0edf52baadd0c15e842d76afec8ebb0a5876a7d93961460a564ddea4c577",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800328_t11": {
+    "raw": "[]",
+    "prompt_hash": "aa448b3252d5894301fc049687f57fc2e3acd062247c5dfbf75a809e732690ee",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800329_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c5e3bbf66fbde1ae9c4e84dd925c0727975da4f7cdf1c963ccc6772c8b9567a2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800330_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "82cd61db662b860b66d6ea3c51388387edecd8fdd1db819921b771013fa908c0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800331_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "52a4ed388d19ec7f583d50b3baf2b0c23de000bb3576b123734dbd0ec0e069e7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800332_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f1620b51b65b268670e403e91fc5039070dbaabcf42e7f21604d3a507a958914",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800333_t8": {
+    "raw": "[]",
+    "prompt_hash": "5375a7f7ef014818459b7c365394705ffb39d42501ad4b85731dd2c56b9632f8",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800334_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e996c3f6d770f26a350b8531c7cc7c98740a5ba31527d32670c941371f2fd210",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800335_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0a2c0907f58e3b79dee9f1d784280f16eba2d9ce99135c03d139ffc856445f72",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800336_t9": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "40a406ed17b7b05fe0f9acd07d092e3b249319903572ad78fa0c839c147aea22",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800337_t9": {
+    "raw": "[]",
+    "prompt_hash": "a5f4c8127e60fcb8c5a88eb53f6ee5d893b6165e21bbc92c0cdf457d45b1c34e",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800338_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5e4beed610ed4a3df1d66b089a6b8712e1687ace7d101e3bab1a16a9165ec830",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800339_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e83638834e20163d890b084c04874d4ad1ff26a7670d6c175e9036ff278f527d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800340_t7": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "9cf1e5a526c3d8f9095da53465718385c10eeaba2671142529bbc68ff4781cc0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800341_t8": {
+    "raw": "[]",
+    "prompt_hash": "192d0c9550b702bfb449d4ee205d2fe56cba1389c9020bdd7a2a3014505dbe40",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800342_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d7c60f9fd6f8c2d77afad07f75acf1f307236bf957097013df845679ca5e66b5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800343_t8": {
+    "raw": "[]",
+    "prompt_hash": "b5f8885e4c1f65bd1c73d32cfc8b2ea71c9455c1b8066010db53efeab7b31e2e",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800344_t10": {
+    "raw": "[]",
+    "prompt_hash": "9a8e682689be64d10cd72809b99f31751e2f43e8604797d68b9ccdd7a9417af4",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800345_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "385db506c40873ea9ce57a39d52f5fa50ac02ae092acd566df70f8bf3dd1b669",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800346_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "778af22a11e761eaede2c77c6f744128f79cbea4cadd4f0298554a4fe0780727",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800347_t8": {
+    "raw": "[]",
+    "prompt_hash": "4d4f9e680259ddcbfb06e1dbebe263a247b2141c2074aebe2550027674cc0e2d",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800348_t8": {
+    "raw": "[]",
+    "prompt_hash": "5fd96ce0e5b43a78dbcec28b7fa7b28b19715b8c71461efb31b7053b15f2b324",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800349_t9": {
+    "raw": "[]",
+    "prompt_hash": "bdfa9ec90a27b6dc23d87ad2617303e7ce5fff33d0f6df97c646c78733b6614e",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800350_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c5955ec14b4be529a5f6d59a50988fa4a22cb6bf528ccfef6edd4a574991872e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800351_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9718dc074bb1d7b7f496127e253ee3b4850dc68f7909260651cdd44617c55f51",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800352_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b8d2c5bee6b2cf0eefa5d77d4b8200e1a98a5604b18ee9a72067cf4a100c5989",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800353_t10": {
+    "raw": "[]",
+    "prompt_hash": "11d19f87727161556a5c2a18d369092f7a2a8743939c4aa4819592fa1daca97b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800354_t8": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "c91e53f1f952700993a7f9589e8fa0e6a4f6fd745eea316d1a9366050c7a1a05",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800355_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9b9c1a778ced584557673e3c771dbbd46a1f8185a0be4ee3eee233943fe05d15",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800356_t8": {
+    "raw": "[]",
+    "prompt_hash": "67e7210f0f3d53946d30623da347be0bd284078badb4b826fc97e97137cef1c6",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800357_t9": {
+    "raw": "[]",
+    "prompt_hash": "41e1ad954bd0876fbf7c5f788e6dd1fd95497cedcadadc1e645625b3c4a836a5",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800358_t9": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "f6a5d8839c4c96aea7c49d3a355c213a37889361e9f21debe214430d8f0b08e5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800359_t7": {
+    "raw": "[]",
+    "prompt_hash": "744183f5cad942a1addb475cce92b432f56f517ec60c421c68bd91dbe2194c7c",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800360_t8": {
+    "raw": "[]",
+    "prompt_hash": "13a9c946c4038e5b77ca0e6965e70b6297f70bd65ce3bba9f0a727b423fd0d39",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800361_t9": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "dccf874aeaa1253c465eeaa239eed235826dbebd4e3a516c1bacd047f0d89af1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800362_t8": {
+    "raw": "[]",
+    "prompt_hash": "606a58f60ad060c9d73a7f7ff64bb60bc693cea2b4f2a70c4ef27084d0d2d5d1",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800363_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bf819f83fd4ce5c6cd58fce070ae1059096354e28ad3460f134f8bd63cf40928",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800364_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "30bfde237ce33ba5fdfce4e56a5c918457a5339ed9321d8dc3caccf5ced5eb6a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800365_t10": {
+    "raw": "[]",
+    "prompt_hash": "f707f5710ab99f0ec9aa73d41300e7eae484c2432da822b091d344f9203fc433",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800366_t10": {
+    "raw": "[]\n*(No prior topics to identify.)*",
+    "prompt_hash": "3820b4f91c5acbc86b1bc7940ec6b5f771c32f4ee32bb233dba789db013f3e8b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800367_t9": {
+    "raw": "[]",
+    "prompt_hash": "3253158c1327a9729663795bbb35081a656dbec400bf3010b84afef9f9bb7c65",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800368_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4c70b57d175d2aaba27d637f4fd0e5faeff51ed07b934f30d55c8844fe77b81b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800369_t11": {
+    "raw": "[]",
+    "prompt_hash": "27004ee3a3d763d3789cf908c6510cfff009fbc4597725b9a3be40ad0638c754",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800370_t16": {
+    "raw": "[]",
+    "prompt_hash": "2ecb942bb8f819ae671ab021756f9596fd30a3ae71ac626e5cd18da83f258dac",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800371_t13": {
+    "raw": "[]",
+    "prompt_hash": "18d5e961455e4af9463f3f1676e978d10814aba024513e9af14047a86d12ac90",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800372_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5ca7bbfc8601370704ac27d54c3bce31d67fd2cc44826278a313784b8336804d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800373_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "27ad87b3aca8084154e1bca6ab328ac1e951a945c37f29b474bb150383595842",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800374_t14": {
+    "raw": "[]",
+    "prompt_hash": "efe3adbcdc9a1de420d040a9e5157c761aac756de05e2ff11fd1151c9090a838",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800375_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d049db45d8dd3f05e916bc18209962fb6bd2300e78dad2d3b3ede0e1e2396104",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800376_t10": {
+    "raw": "[]",
+    "prompt_hash": "1b33a6ee419ed119856d9ba98600c2de9058e470ae9d46226d23aaca129a3f39",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800377_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "86e7a31f91e6c7cf2a2dafdad7e49af7621ea695d410cff57eeace56ce58c153",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800378_t12": {
+    "raw": "[]",
+    "prompt_hash": "99a7e393a64276d9c4497b674abb8a4b693686045e4b180a0a7b019ef1d778c6",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800379_t14": {
+    "raw": "[]",
+    "prompt_hash": "e1cc8b846f849f8bc69ba53d969897841ca0c41031d026517ac7da0b0c93a8ba",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800380_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "18d4e282399458443a80292abfe20dcb645bcfa394324a22ec912632d9c3c532",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800381_t11": {
+    "raw": "[]",
+    "prompt_hash": "e4fd96ee6c393bdd97439da422b2ecd0b471ab6ddeb67f0bb07083256ead3eac",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800382_t11": {
+    "raw": "[]",
+    "prompt_hash": "f70eca38972531eb162605b16680f71d030fa3ac102ce712e691d91ed82f0f43",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800383_t15": {
+    "raw": "[]",
+    "prompt_hash": "dd80c4dc9284dfd8052e9a2a473299d9a6439b17f3b8f62ad2a3a41862cfff3b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800384_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "666fe4c34d0248c390927ba664050290c602bdcc5b4f74ff15e6e176fec77a8a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800385_t11": {
+    "raw": "[]",
+    "prompt_hash": "87699818a9bac6d854a190d5b8d6eb7280e3260e1e762565c4b720ea1174292b",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800386_t19": {
+    "raw": "[]",
+    "prompt_hash": "c83539e92e4badc4b18dcdfe4404405a4cab0eb2d02d34aa274a5b0cc98d46d0",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800387_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a509aafa14169ea4b2b1870fadd6a5d23ab4f49595c1e0422e63192b6b49e8da",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800388_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2059421a127cef6c441b0ef8f4e151be261eadb7cd36b0caecb834008da81176",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800389_t5": {
+    "raw": "[]",
+    "prompt_hash": "a35f75d97e07762f678ee935e80dcc85af312f9e02c3d7b421c953f616056751",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800390_t10": {
+    "raw": "[]",
+    "prompt_hash": "67b0674a1a3b9bafff3fae3522c939a08d8896481083720f5cde8e3f410e9642",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800391_t10": {
+    "raw": "[]",
+    "prompt_hash": "9ca5840adb652877045f42fb81c483ff1df069d575ae730c045062e36c6436ff",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800392_t11": {
+    "raw": "[]",
+    "prompt_hash": "5622e4ec3d22e56d2dd5bd52f48d13a797c5e52cd51cf54821279eee4bab55f1",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800393_t4": {
+    "raw": "[]",
+    "prompt_hash": "34487f96091a33be5c0a0d2d34ecab31bdc25d12b27da16d4d34b520966d4055",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800394_t8": {
+    "raw": "[]",
+    "prompt_hash": "1fe023f4f3f991f3b6c771d429852ecfbc1dce093a7ca3bfdda2bca3bf9284ae",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800395_t15": {
+    "raw": "[]",
+    "prompt_hash": "9299107a3fb9e9cba789288646fbfbbace5a924059da22742111b7ca85efbffd",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800396_t3": {
+    "raw": "[]",
+    "prompt_hash": "30f201b99f5d66ff2c3156c55babf6b4cce56d78d6c4bd3e70575faeca13ec0f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800397_t11": {
+    "raw": "[]",
+    "prompt_hash": "bf6f3deea96f9c970576bc2d0ebad92a610140fc3ae3deaa9de0928c47053536",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800398_t3": {
+    "raw": "[]",
+    "prompt_hash": "0ff8710e6b22a4426748c359152d8fcc576b2f7915095a4497729a36dab631f6",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800399_t3": {
+    "raw": "[]",
+    "prompt_hash": "ed15f319af7f1cb7ef81df751e4ed2a148d9794245811c73dbe6eae51e4ba2ea",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800400_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8a473834458467001353f0003824103188757cbb588485b085d7080f4c4961b2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800401_t3": {
+    "raw": "[]",
+    "prompt_hash": "36b3b7ed7626bcf18297128cc84983855310fcbe6d2b1a83a2b39c6e62adcbae",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800402_t4": {
+    "raw": "[]",
+    "prompt_hash": "ce4b52dd7113c82c7bf04123f98bc882a8ad9aff6bea890c043ed5514a76c289",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800403_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "48b7d7603d16768b8520b336cb659e3586aabc175fc564d979eea562c63a01bd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800404_t13": {
+    "raw": "[]",
+    "prompt_hash": "6077b0002ad475e908179cada72ae006c02d6b5f4ad32b9520cfbb964bd8f404",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800405_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2e49a182a98162b87194b7dfd4a9ccb62bee7aa36bd306e463fe847f1fe85295",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800406_t6": {
+    "raw": "[]",
+    "prompt_hash": "f8a0ac6d44f7c05fa04ddec519b410ebf8489d7ab2423426d8b891f3901753f0",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800407_t9": {
+    "raw": "[]",
+    "prompt_hash": "f84fd30efbe268802f0c7a1b235508651f6cec26eafbaa397a2c19e6278ad4f8",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800408_t6": {
+    "raw": "[]",
+    "prompt_hash": "dc7fac599ac144693ad89e0ee3d0e9a4e409e5015cac30ffba6f8d387bd8299f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800409_t3": {
+    "raw": "[]",
+    "prompt_hash": "bcbdefd8792910ef77053365bae8c671d35a6bc05d71f3459a5568935ccd71f9",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800410_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "77b47559f4bd1e222799cb3c579dfc69b251f7982f39c1b32ea01dadbe6c7ae6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800411_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fa3c45c118cf369ee6109fd163c1dbfbb984d1fc47ad724c4adf9abb7295d324",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800412_t3": {
+    "raw": "[]",
+    "prompt_hash": "743b978a33e83040019ec0aac283894bd1006c2d8c6292b7ae3322db6ab38dbf",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800413_t3": {
+    "raw": "[]",
+    "prompt_hash": "280256aaed8f14639bf972f96067550ed1e753006870267eed2f1dcbb122b786",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800414_t6": {
+    "raw": "[]",
+    "prompt_hash": "b990e2533ab8d5a8798bd2d8376ba2566750a0451b8986f11bf169b96150c5df",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800415_t3": {
+    "raw": "[]",
+    "prompt_hash": "ed15f319af7f1cb7ef81df751e4ed2a148d9794245811c73dbe6eae51e4ba2ea",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800416_t4": {
+    "raw": "[]",
+    "prompt_hash": "ee8f031f35b7303352aa8852746c6a970b88e40990abe20433099b6e2b25c966",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800417_t3": {
+    "raw": "[]",
+    "prompt_hash": "a4c61178c1e4cda349347a0ac54fe3cb1b61bbe8f756496817d060ae01e352c7",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800418_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b614d29d1613d1f76587e6d518cd2f7432a703b5574127a1699a6c9f71b1f685",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800419_t3": {
+    "raw": "[]",
+    "prompt_hash": "c950339ba62536fb9985ca2444bbc4a9b46701e52c7a30023365d29948d7eb41",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800420_t3": {
+    "raw": "[]",
+    "prompt_hash": "e4dc7a56530026a1a1281214356a0f777073f823f5dc9a41568f607101cb67f4",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800421_t4": {
+    "raw": "[]",
+    "prompt_hash": "5b0a29ccd54cb394601d8bbca2c72939de748c6f245920cbd1dc14463283775f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800422_t8": {
+    "raw": "[]",
+    "prompt_hash": "603bf7cad1428fd8212ca5c3ae264fb45a78617a8e3bf2e0cd436ed9591d1e31",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800423_t4": {
+    "raw": "[]",
+    "prompt_hash": "3f4fb799a36e973d5f1594c8654df550a84d23bbbe44ba360e4d15999f0cac2f",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800424_t10": {
+    "raw": "[]",
+    "prompt_hash": "8016b34d8a08893653ab85f3bba6ab25e78beb6aaf1163b44740316fed37a16e",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800425_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "89f8f2253c4bd21b1516ca874ddc616b4f79a1b3b0f77c1abe98ddde49ec52bf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800426_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "88f3fc813cef9c26c77f1257c9b6db7ef9df951d1a51fa86ddd63fefe518519c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800427_t4": {
+    "raw": "[]",
+    "prompt_hash": "1c302f4cebc5afe40a52cc83dfc6ade93105836303f20cc4fa0df776b55d5db0",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800428_t5": {
+    "raw": "[]",
+    "prompt_hash": "808c6929d669cb60783a522f5a608659795825f83066e5b8e809e2ecee2c4739",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800429_t11": {
+    "raw": "[]",
+    "prompt_hash": "46b17fa22887f93338210d3146782aa443679e3e4df56a6788ff32fe41a5c2b6",
+    "groups": [],
+    "error": null
+  },
+  "v32d_c800430_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "89bbe4646bb7a34d82c2cf81f2dc7372d8fd689568fa239aae4a82eb22bc2fe9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800431_t4": {
+    "raw": "[]",
+    "prompt_hash": "bb569ad17e6bfcd3e33c88832886a044bef9f46fc167cf6eff16593b9e2babf7",
+    "groups": [],
+    "error": null
+  }
+}

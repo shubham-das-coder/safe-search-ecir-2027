@@ -127,3 +127,9 @@ def test_thinking_is_limited_to_topics(engine, monkeypatch):
     engine.generate([(prompt("x"), "q")], answer_tokens=9)
     thinking = [b["chat_template_kwargs"]["enable_thinking"] for b in sent]
     assert thinking == [True, False] and sent[0]["max_tokens"] == 99
+
+
+def test_thinking_switch_can_be_omitted(engine):
+    assert "chat_template_kwargs" in engine.body(prompt("x"), 9)
+    engine.cfg["thinking_switch"] = False
+    assert "chat_template_kwargs" not in engine.body(prompt("x"), 9)

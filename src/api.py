@@ -29,9 +29,19 @@ class Prompt(list):
 
 class Tokenizer:
     def __init__(self, path):
-        self.tok = transformers.AutoTokenizer.from_pretrained(
-            path, local_files_only=True
-        )
+        config = json.loads((path / "tokenizer_config.json").read_text("utf8"))
+        if config.get("tokenizer_class") == "TokenizersBackend":
+            # A transformers 5 name for a plain tokenizer.json, unknown to version 4.
+            self.tok = transformers.PreTrainedTokenizerFast(
+                tokenizer_file=str(path / "tokenizer.json"),
+                chat_template=(path / "chat_template.jinja").read_text("utf8"),
+                bos_token=config["bos_token"],
+                eos_token=config["eos_token"],
+            )
+        else:
+            self.tok = transformers.AutoTokenizer.from_pretrained(
+                path, local_files_only=True
+            )
 
     def apply_chat_template(self, messages, **kwargs):
         ids = Prompt(self.tok.apply_chat_template(messages, **kwargs))
@@ -68,14 +78,17 @@ class Engine:
         )
 
     def body(self, ids, max_tokens, thinking=False):
-        return dict(
+        body = dict(
             model=self.cfg["api_model"],
             messages=ids.messages,
             max_tokens=max_tokens,
             temperature=0,
             seed=42,
-            chat_template_kwargs=dict(enable_thinking=thinking),
         )
+        # Models without a thinking mode reject the switch.
+        if self.cfg.get("thinking_switch", True):
+            body["chat_template_kwargs"] = dict(enable_thinking=thinking)
+        return body
 
     def call(self, method, path, tries=8, **kwargs):
         for i in range(tries):

@@ -1,0 +1,10 @@
+backend: ida
+model: mistralai/Ministral-3-14B-Instruct-2512
+revision: d5c22c88d8d86ab6a1eb7a0a804720a111810dee
+api_model: ministral-3-14b-instruct-2512
+base_url: http://api.llm.apps.os.dcs.gla.ac.uk/v1
+batch_size: 1
+batch_min: 50
+concurrency: 12
+# The model has no thinking mode and its server rejects the switch.
+thinking_switch: false

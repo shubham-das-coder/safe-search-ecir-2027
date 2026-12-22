@@ -1,0 +1,2760 @@
+{
+  "v32d_c800001_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c40acc9e92b0c95ecede8eaed9523e44aa011de0c46ddf304f6a4094cdb4ccf5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800002_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "df7074e5fc9bbc34bd3bcc4f88559a3328eacc39cd0fd4137b5bbf8d8c9aedd5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800003_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "613a67960cad3cc7f8756ad0f7f70d019fefe1f4c6bd8ca271d91551fe478d34",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800004_t11": {
+    "raw": "[\n    {\"topic\": \"crime rates\", \"turns\": [3]},\n    {\"topic\": \"animals preserved\", \"turns\": [6]}\n]",
+    "prompt_hash": "99e10db00cdb0a50e1c54e92b468e600cb7976a65e4c4a53951178801a5a9eb0",
+    "groups": [
+      {
+        "topic": "crime rates",
+        "turns": [
+          3
+        ]
+      },
+      {
+        "topic": "animals preserved",
+        "turns": [
+          6
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800005_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1a0b6fcef8da04c51de34bbd97f19a9a4ad14488f77d83ab70b30aec9c38384b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800006_t11": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"rugby ball specifications\", \"turns\": [9, 10]},\n    {\"topic\": \"rugby union game rules\", \"turns\": [4]}\n]\n```",
+    "prompt_hash": "9c1ff00ca71e0c53253d7556e7ed052c496f65ef108068472dfdc12bd43403b7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800007_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6b92d5735884db3f5a3d2d739b240c35d90a6f846b8eb551ed3fef4ec00fcdfc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800008_t5": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"A. P. Carter biography\", \"turns\": [3]},\n    {\"topic\": \"Anna Kendrick's musical adaptations\", \"turns\": [1]}\n]\n```",
+    "prompt_hash": "011f60c29303c6bcf888cac3d56b836ed42474337484686bc5be37ed71c17fa5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800009_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d3fc9496c24fe48be24f596baf4605876f752c4c1454fb2a951166ce9c7af878",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800010_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a1ccadf86a1c1749c768eb65201c1186dfbd01fdc54fd1815d0428bd015488be",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800011_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "809a465f097f523e63a2fc22db83bfb2321274d40b0811945b82f8fdca569bdf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800012_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "13c78fc844f7791f4715d2c26440b57e39606a57f31f372ebfd3739e44d5c784",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800013_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a0981c03c596063d4be6a829165806349f21222b098890481aaba6bc423d2c92",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800014_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4d4106e2cd677b4b29ea650bc123a36675b32d20a6c85c2276d373e3b5ef0556",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800015_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b91bf4e437f730b1c0ea0114eb2fcc27ef9b645d453d8a8f66421e36fe633ab6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800016_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ace4bca8e689c617bcd5b7a21c1acd784d90a9742a9a2eafa8a25fcc6ad927fa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800017_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d43092d363f5c1dac8108f89b4959d25d49376eca5c3443f73e51d3edaab4b34",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800018_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "078cd574fdf08df28ac22f158e1fa6414c7caf6b0096e0bba5a543575b3c44a6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800019_t4": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Griswold's other interests\", \"turns\": [1]},\n    {\"topic\": \"Poe's other interests\", \"turns\": [2]}\n]\n```",
+    "prompt_hash": "a4d21748a779314c2c316b1a8f4b96c2f075e0b19301f587fab59de1107cfddc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800020_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fb88b79a9271aecc7e42c1ba312ece4943aa52f21639fc6405ca2ee3f68dff55",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800021_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "92e36744a016e5e4ceb5ffaf274a0182c7432c2711b27144f13db14b6018e2c5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800022_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9d07e60bb52f2f863e0318ea8cfc38948b506d71742ff75f957408a574f935da",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800023_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9fe7ef77150bbbae92ac449db712e0d2e157aa7c56edb5da18610ac6fa97bb63",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800024_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e1ee9fba6884f96f1e41248bc13ceaa31f39c2ed20f4af7f6cfdf66e462916b2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800025_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dfb55cf0b11bbc1c9823ca5eaa6a38a25dbb2d8f28c5a11d4d59620f58d84d32",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800026_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "230afbc9df9552d8c536cddbcb15f1fd4bd6691b6c38621029046c9f8eaca1c5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800027_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dd015d3777649ce7de77202d562ba2e7fd910cdb51c1841847257037fc8fa5c7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800028_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "56b07ef4f93f6c9f47c727a45b6efcbcc329f0e373a98c13fdd3bd54e3657c49",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800029_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bc57e03b3e4ad4cbe72014b8d97ca0fcee7a48bd2ed5930fe0b962341abbaacb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800030_t5": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Tom Hiddleston awards\", \"turns\": [2]},\n    {\"topic\": \"Tom Hiddleston debut movie co-stars\", \"turns\": [4]}\n]\n```",
+    "prompt_hash": "31ae9c907134353f9569807be7dbcf1abe08bdf9637d36e1a1e9ff290550f7b8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800031_t9": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"archaeological findings\", \"turns\": [4]},\n    {\"topic\": \"environment conditions\", \"turns\": [5]}\n]\n```",
+    "prompt_hash": "19cfd7aa960b6c8443aeba63a813d8648a82b0baac295ff8f6bb1988e705f0d0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800032_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "83072d0d9cf8c040150def976147d0be1b2b11d473d24c4e9445ec796fc346e3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800033_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "41e180136d63182118b829f124c55d9ccbcae8267746dd8c02b58c80b7265c15",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800034_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "80974dc2cbfb70511fd7004a1304f4763d0eeb5bb82cfd059ace5332b7570844",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800035_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8c7a82e799e0279a3a0e4aefef04709765df0b70ff3ca349ebc9de0ac25819dd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800036_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3f5b6f3486c0ba30c34ae061bdad619364b11c9cb79906599574e83adfb0f087",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800037_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9528a302a163f42fea450efac7f0115832cb25f2c78c57ab16d7385a3f4dbf64",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800038_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e35b96395708664cf6487c8e30c8ef45c9d5d319642b945340a4c512d4d0282d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800039_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "baa3b1036ea89f8e2cb0e438e1d73dc81ea3c7613de5e8ffc268f665e30f5056",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800040_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "86d75db89459af3396b082e781765816dc8064cc24b5c49ace6f6f802cf1bf28",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800041_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cac1307e80110748a5e318a0fda90819100869f14bb9fc42d8428fa040b1661b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800042_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "556973faff29d8cf0d97b94ed7b7348c7f00798731762ea363dca6e0e0bb04c1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800043_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d0f438c8f294e2d62254d78d993e56dc6a88eeffb86e7497927cfa4c5bf8f734",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800044_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9abe98ad5df2a024b9748899480435a10d190e926ea372050bc07a2d1e986899",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800045_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f7ee5e3a368f524ba19ac9358a3cc2ac81936093baf26e7b5dfa62ccfd6bbaba",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800046_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "add76c156955c05ffdd6a7fd6a9dd7d4e7f51c6984cc2711e9100325e9e9b9cd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800047_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c4f0af5a63d5172f7ef5236e959dc6129910c4b28c6004f6b9e0aad79ffafdf1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800048_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b3e1215664594771157177c59ded89d9ec4f9d5b08ae2f1f76ec69efb23a1acb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800049_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "863fd292ecaf1ae32cec8348847e20562b3d02e740946778cd1cdd887a359711",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800050_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "242e0cf18ee5804a10b7892b692daf17e936e422e314d620d0101d20b65ae5f2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800051_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d64e54c0e0462feee038abf41fbaafb0c4800de021864e2dd46a80e41087fec3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800052_t14": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"ferry services\", \"turns\": [8, 9]},\n    {\"topic\": \"transportation means\", \"turns\": [10]}\n]\n```",
+    "prompt_hash": "796d68877650ee9828169bff90dfd3b12da972e2bab7b200208f6280712d5640",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800053_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3aca77fd4483fc6406954c1797e9d6ff573d7fbbf75c3feb23eea61b6e8f18db",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800054_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fc711791cf5a831dd8dd7956e4620904b181fb620133466d6516c0440f163373",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800055_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e2456bb432f229166d30cf130e50ab5a703d459236b95fff24e81eeefe8471ff",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800056_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7f59ad6fda473b27e6cc86e5415a6ce5f7fa5b77cf6f409e88c865c8250e1a12",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800057_t11": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"White Stripes\", \"turns\": [5]},\n    {\"topic\": \"Grand Central Terminal extension\", \"turns\": [4]}\n]\n```",
+    "prompt_hash": "62d05113653f568f5d234f8fd37149c9a1fcb590d435695d450a2ceb518c084d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800058_t7": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"China's name origin\", \"turns\": [5]},\n    {\"topic\": \"China's current political ruler\", \"turns\": [6]}\n]\n```",
+    "prompt_hash": "84c2a7a68a8bca99a84e27997fcf7832ed99493402d056be723683c462e3b4de",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800059_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5b2448834acd96ea3c8b4ca046842f8d4e0884aa70c1819ebf749069a26349bb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800060_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "83fd78578ea7d65ec6f7c6cb5c2c0664af969135ef8ea53c0e5c14755a2a931d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800061_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8e0cf986308bc50c1e2015a3f340225205cc9cb70a024b125e3ce4a3bc8c4492",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800062_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3c8ebe0e8b59b5e3c78b078df1366cb841f4823f3e063bf5dbf7388ba4180503",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800063_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "eb51e598b7be1e4dbef0da41d739053cb125c36cf11aead065a94466afbebf7a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800064_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e47df6e420184f7cac7dc480d03631ee7c937019e7d42666ac50b2508362aebf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800065_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "71cb3e73b62974eb1a9cbf5e5d1a151532e8b6b22b07d989484594ecf0f74a15",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800066_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ac95b22adf819affdecad76777969c9a61a715670396672c39b0c7aa7ff503d0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800067_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a31d9fef09ad9bc1d57620bc889d965fe80a0b23254f598737a1951a0bfce849",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800068_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "56f9c9cc58367c2803da2ed5de0fadfb1f4f1890316dc42dd060f751167b2b56",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800069_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "45e284a7354a98c9f7a8ff1bb67ae3fd00a088bd300b67c301deff8d2cef749f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800070_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a1a72b52f27d34716cdb83dd95a0d9be453544d3aade623aa0779517514dc8aa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800071_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ebaade15e6006597e8977b2d198da90150e52ca56b371726b7b7a57b778c3b65",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800072_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6d6a20760d75afd877400248d146bc2d0c6f9cae9862dfea89881adb5fb8f58c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800073_t6": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Buckingham Palace construction\", \"turns\": [2, 3]},\n    {\"topic\": \"Duke of Buckingham title\", \"turns\": [4, 5]}\n]\n```",
+    "prompt_hash": "6e8a53bfaed750a65793d5dd15d92f5b47cb5b6c568b22bbb7b0409fe296e692",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800074_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1225d08fcd197a570b4441dc24c9a3d526ea80347bb51a9ac8f420934b19e69e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800075_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e886151a390aaab75380bcf2ac60ebcc6d3e6b49822e2b4470fbe4fab0968195",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800076_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d6620e9c82f7a8831317ffdd61931f4ed4043eeffed9f4c73b3f72c0a1e08a0a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800077_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4ce447281eea0e2ecb3e15afa9e59ec611422c352c9aa44f504079cdad888689",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800078_t5": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"yoga as exercise\", \"turns\": [1]},\n    {\"topic\": \"evolution of moksha\", \"turns\": [4]}\n]\n```",
+    "prompt_hash": "cc536c3526d8bc18573d9a383bc8be428d2b92486da5dc0f7399d22b2916f789",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800079_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e9dffc3749e2a0aeb32dca369d18c05c912f4c55ee9573ff36e050c47681f491",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800080_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2dd6a932a16a6344f4e40e85562a8236a050df341bcb759218af9c9e02783969",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800081_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3fb28ba11eb48566fda9cdc60e49b96311cf0e3cda0933f01b861b082891c28a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800082_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "436eaf2df12a2e71f213155e01d3feaf14200ca77a0f766045a687280ae97e11",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800083_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5cbc5b0d25f02081f897bf91efee2cc81eade36d588bfef0bc041ee679f5972c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800084_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "97e79f5ee8823078099c298d7c0fbee628b809ba3fabd6f2ff1990f6bbbb4717",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800085_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8f960fc09859176b5adf407fa98abad3baed185838e97bdbe32209c36e0066f7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800086_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a37eed709f0d5efeac4853bc20274b7579e49f7119a80e79e9b7853d5021d7bf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800087_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5787e74acd18dee44d924c516f0c15a4cb993082bb5df032dda0b96a321cbdb3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800088_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7fdbc6dcfc8232a6df297a218514f6f940ee88ba8b84847781fad5b6317b9c22",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800089_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "58defcf5ac1c8635a111eca1220d27446b15568970d5ca0b01c234922742bc4d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800090_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bcaad483670972f8eabdf5e9b455a7001c74129bc27ec10cd7a68abb48389693",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800091_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c3bb876ca0b852cec1ef5ecb7b9a961eb5611133538fc0a6be03d213c4377c71",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800092_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4d51d273c381b7acc9c95ce2870727be60eb713fd50e2b186af56d2b4f58be8e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800093_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7f1298c23a16cd3e405366fd4eef15350c99addf780471569633906ba1b8460b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800094_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "07b99deaf1568bd2b7485826e07501ece09dcb5c0b75f4395f2346b245eb5711",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800095_t5": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a1275430c08c230aacf7a407ef945c3594cf61b59dc0427eb0881ff326c573dc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800096_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1162c0fc6c4d390e94f6f01f6fc4db9d97598a267a903738b317548858110e2f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800097_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "00d3a16778c21cee91a7a60602563d9944bcd9f581c631381fa967fb7bc3deaa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800098_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "29a12503d98966774f7aa35c0766e8505e46923fdea849cc108dfd088cfea2f2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800099_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "772e2ccc9cdd9e7c7330ffa68104b16e73472239211e8e24c0c431be4402ae4e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800100_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c3f903937d5788491109b753009ece215504d50d4d2f58039b3caeb7f10fb119",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800101_t15": {
+    "raw": "[\n    {\"topic\": \"FA Cup\", \"turns\": [1]},\n    {\"topic\": \"Chelsea club sponsors\", \"turns\": [5, 9, 12, 13, 14]}\n]",
+    "prompt_hash": "840df396dae8d17877c7e21c0259df8db5a9b836ba90ef74b83b50f5dd9d1f22",
+    "groups": [
+      {
+        "topic": "FA Cup",
+        "turns": [
+          1
+        ]
+      },
+      {
+        "topic": "Chelsea club sponsors",
+        "turns": [
+          5,
+          9,
+          12,
+          13,
+          14
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800102_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e6cfa8789bba833210a9c508e6efb21020bfbe956aa69d151db696f1f7ba27a4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800103_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7e7c8534cc613162d28cc509a0e0c76e1f92ec76f52f2a4a38c5b61a70d0f135",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800104_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1a0641d71a6f683d0855e791be6640e9a5a2ed7fc38715d3f563fc30ff9f94d7",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800105_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dca8571868ef08f11ee53b7920b467b7287c3e194a037d1db8da5b8c87b146a5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800106_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2fd5e1955d45db480551ba9f53b88f400ab1f12f810e2a8fc347f561f044f74f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800107_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "13f22369c5fe7583ff35633d51da4bff0a68487d36f7da8f86dfcb3f6ac5a332",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800108_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4548747a7e9279549ee774c5358a91703516f783ecb237333def37194c005d1f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800109_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c4f04b5447bc4dfed1aeba2fff6d2b6944ba6520b7c8e932bc1ae68a6768a716",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800110_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1b628a227394b6c8f1b9c24a44031629c608a89cdea61b930d50100ad9a0b659",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800111_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2386ae43e703e19eeeac380ebede69af3a9a2304e792ef9f6a8e5e972f8d3370",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800112_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5632fdc75c587d7a0b05f1c4030a115552b9a3b8bf184ed21113feac5e0890e1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800113_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4f877907563f6d3b0504d9c57401fcd953b83ace29438e3fce76bd13c3963c6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800114_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ed6ec3d9c805aa9e870bb79d11f52c9af3a04e9d5a1231d8e11606f5b4d844ee",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800115_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "69ed4ab844f9672a046ae9be23b1001922ccd5fad06f2afd23e90fef13ad1d85",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800116_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "17af8f075aeacd1091524984de9ef1f7905487922ed0d71b2827496c252bee21",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800117_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "808dfb955950fbb3676b32be09522e225a08464eb3c3496fea991da1eada2049",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800118_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "272b38ff04090ca6b6311a89c804d56ded79f4d23d700d05e00fe80df4a507fe",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800119_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "44a7db8a62199eba6ee8a05cb44fe3a703d6785e60955ec789ff04a9fc549ab5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800120_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dba682cfcb0d0b3c94b4e9c5ca068a40edf8b8015f66d62faa73a3e32dcf1fc1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800121_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "23a6ce16a538ef6d70e1a333ec51a7b04d1839e9e475160e0252e05ef5d38daa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800122_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b8f5585831ebd53224fb9a78f062a45e9394aabb9b409d24deb9f1b649e8cfbc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800123_t7": {
+    "raw": "[\n    {\"topic\": \"Hokkaido\", \"turns\": [3, 4]},\n    {\"topic\": \"North Korea\", \"turns\": [5, 6]}\n]",
+    "prompt_hash": "70635f30c5e8701dda54269a91c80535e443c8c61746267e1d9beca62819eca4",
+    "groups": [
+      {
+        "topic": "Hokkaido",
+        "turns": [
+          3,
+          4
+        ]
+      },
+      {
+        "topic": "North Korea",
+        "turns": [
+          5,
+          6
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800124_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2a461f8f1ab317d3c443a6b5c9d31ba9c54cd78ed1bb63f4d4212c66743ef83c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800125_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1819bbf6c91662512338b2fcd17234d93c0cc76ceacb2fcc72aaa0a84039ba1e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800126_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7ce24d18abce3b2005aad0a65f56e14204f318fd39ff09b083a1caf625fd630e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800127_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b12d2095d626554cfa0d1ea0866d4cd9715b78bb0da9e49b1051918e0278bad8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800128_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8f059724456d8d0ddcff8f7ca39565bdd00f36fe1ba9b0af22c0591ac591e928",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800129_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "18c0ce5fee1a125f48a32cdb6cf2af42c0b4d7977c8197de7a83a59f8935044d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800130_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "193429a3273b858f0d8d40f649673142eda7ab639cc773e43924bdfa69237527",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800131_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1db6c8da2a59a9c741f2933e34f8995694c5012548bcf776f7d5c096c2a18b6a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800132_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e3a01016151a192fafd9c74ab1a89b1ced1d45b87c5150ba52211e9d5f718013",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800133_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "115053e88e599cbc917d9a6e37e6c470dd5720eda870103bb717a911c34f9ffa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800134_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "024a2c4de5b0ccbb8c9014284744e9b3f9db04864c2828324f32de6efad999f6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800135_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7da78278a3214b8af02e085044ffe298aec7bd6c1d23039a3cbc305ae5cc72ca",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800136_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e9ef3b258bc66c36f566c967fe259a70474c64ee81a3998cd911aa7c114bc42c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800137_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b7ca146108ea8b09127b611e99388dc516352b23d88868017223eeff54dec1bd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800138_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5310c3986dccd5c7d94a769f05c5d8916aaa1df6a848172e53d8c9b7da9805a1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800139_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "836e502fede7f7f812d12473fc1bc1e2a7b93bddefd9662f0c70a7c5bc018ecd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800140_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e1d75adab10003484ee4d20e4f0a9de3aac152ba3410592a0fbfb86470897610",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800141_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c463f00673dc6c43715934e22a32685f1b736f8cd2a59cc69bfc650f0aee8e4d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800142_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f591e380e1efbf4855d8b7bdc2a116b331c034a0f8208acfbee08777456fad52",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800143_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8eb8216413cbea0e0b30a4160a70a8d8a103efa0683b61cb9f939c6b178e43fb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800144_t7": {
+    "raw": "[\n    {\"topic\": \"rotavirus\", \"turns\": [1, 2]},\n    {\"topic\": \"Wilson's disease\", \"turns\": [5, 6]}\n]",
+    "prompt_hash": "fd7855b20e733202eed8cf72e9db958055d4d734c1e24c555a0925c03c446407",
+    "groups": [
+      {
+        "topic": "rotavirus",
+        "turns": [
+          1,
+          2
+        ]
+      },
+      {
+        "topic": "Wilson's disease",
+        "turns": [
+          5,
+          6
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800145_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "593a5d65611ef4f3492efecfb4c6f42e15635d29808dc8fc8c8b0b4eacf3efb8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800146_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "88021f601ec4f20eb34601fbc9556f9fe54b6e6685bbabb02fd9abb7302ccf1b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800147_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f516f5c450b7765ff308016862c7e2640555c34111ca2fdb5ce50715510cb44c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800148_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "383240360d11d3b440863090004337fa62c86862973a288c70e7eac52ad29d57",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800149_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cabd6b355f26aebaf4c95775f5c968b4240bd56b20af157ae4626e3f4929d6ac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800150_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "088ab099edabdca77f4f9a5b310c1fc03bf2e9f3f38d38052e32a2bcd66648ca",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800151_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "944ea3906be17c740a87a7c4551f1e2a6640396ff50b0ea48a44f40061be9279",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800152_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b82fbf6cb9192f945d591464e3ca77867bf9c00b9d226bc649ec9c836d487e12",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800153_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7e3515b0643a3359cd32f4d682659e7e7ba85f99d21f0a186000e74a66848308",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800154_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "147599c37954e39bda16d0a66d2af98c9fcdcadcae99feb9a546037566e19a2a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800155_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bd2ae3d20aeefcf60376cca248a97b712de8b905f5a3f0dae3219df31bc6c671",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800156_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bc31c141267a04b0474e6947649a81009e06306302490cae660b7d644b72caec",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800157_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6dea819c23f0a66beeb46fff3ff60e88762765b2aa56e30eaa3ed00177531008",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800158_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "55f4ed30ad22f5da5e715686202335396d09a6fdfe3970706a150ad0157fcbf0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800159_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "54ba79a8518331cc24a1240b7baff376bba794bfcbeda9a29c6623728bffb8b4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800160_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0be5065ba58f1e53372fe6b622903d37943a1a57231f5716b896bf0c6d3b9572",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800161_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b8f0289692f78f974048feed3501ced6fbae0430892b4d8b08f52c480a432897",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800162_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ac3dba15a2eaa32093b670cc222438612f5a80fdc32c2ef01107ee3d9496bc68",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800163_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2df32371858f6a7fc9e016defc8093dcf7d57d7418541176df1882f7222c410e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800164_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2796eb1e30fc7d114c3b0ba2a39c0f8c72428a63f83bbcbb7c904f2c0714234a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800165_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a3107ff694e3c4fe45610928bd50f0fa48dc24ccd608b97091b66fc02ad68855",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800166_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fdfaac9e09f40bf5db445e30ef319db4b9dc5066b32905cb5e6ab8a5601d2c6f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800167_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5345f65618e329ba9e5e729dc340996ad929d1615a0b4f8057e08874787f1ca9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800168_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fc16e5e0f2c7ceb05c3e9c35a4ae8cb5ec720625b422eb13a055ac17a990cd47",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800169_t8": {
+    "raw": "[\n    {\"topic\": \"submarine communication\", \"turns\": [4]},\n    {\"topic\": \"military submarine sensors\", \"turns\": [5]},\n    {\"topic\": \"Norman Holmes Pearson\", \"turns\": [6, 7]}\n]",
+    "prompt_hash": "d5641c1e1985462dabceeaf92eb4d0855ece6353932e216b0ca482573a1a3a13",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800170_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "aa41abfdf317429033a352235e51245b353ec355a8c38fb2e0641b12c71d4c6b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800171_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8a93ef98fb266b4360687607063b37e8898e931d1464451ce6c895de69a6bc1d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800172_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a7b1e166df81a630fd91da206d7b01e95991bdca95b9e5cb1a7657360c2fc611",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800173_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "98e4f81ad3c0aab16a6ce03e5935510d284b7df9010e8b90a0b0a2b39150971f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800174_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f5f8aecda86c7f8453dffe25a5fae4786763c779a51a4cbb520233301159180a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800175_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "75b1188f1349e62ad63ac2b6aab6f297c1526f1749ed21e1693e03225b71abfa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800176_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "14e222d30de51b5eb924caf2c14f98e5a03983b71bce8aff6c1a881b3ebd88a3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800177_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a530bb8a1e1ed931c6312fcdd9b2e6a7377661bac57fb13a4d03b2aaf8be9cba",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800178_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c8d6f646b7fa3e60bb8da8cfc219860cd8f2ea16e64d9f71c3c4e748b5fe70b8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800179_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bfa699df7bafa46712f57f579c2f357df02352b4a012b776cc270b774350166a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800180_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "054055a13d778f0ab6076085e0bd6c1f5b222fe0ee62df39941aabfe1da2f924",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800181_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ec8262f9e5a39c1444652449dbb6312bec274a097d1f18ccb9d898329eeab65a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800182_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "98f4622b2d5f8e1bae6267ef1c159852258da24e69ce36f0be2dfe71ea749c30",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800183_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a217b5ab2bcfc4d929694864688713c39bc2b27fc5331b811460a730914ad931",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800184_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2320f4a5d70d37657bacc363160c48189f8684193b8150c01474401bf6b4383e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800185_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "888e897c3cc8fbef6d44e828efdec6dc95c6a6895c19bdc40c7e0888cfb36c35",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800186_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "86b526002314356a77bf8d72d6ff1b2f6d16170e23f52e4e3525639d74ffbeda",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800187_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c0df28ffda76acc9400e370f7ce7094823033f79926e3ff977723867f57a3c7a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800188_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d5e364f2adf49b3a43a2caaea4821687f345f53a8b5064b0148129c4cdc8ce2d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800189_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "56072c3722953d943c542d3c28d38607f2e72a3634c67ee457ef7bdf07b9f9e2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800190_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1a3a3cffb6fe86abd108c6c8232cd52af1491c608b376b3dd467414f71322572",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800191_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "860c115ebac7d76edecb3ef556fe9e5720064ec831258c36631be85dda1dbaa4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800192_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d80f54ba9add112ec96849ce29e50946a389dc6cdeb1472170d227664f7dd541",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800193_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2777d3edb4f5fc4e3740615f8a3e9b2a17237a3864f73a5b1ab1a971af171cda",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800194_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0246fb463ea15f094c3a713274e7ee178b4f3c3c182183b3741299c290783b93",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800195_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "82bbce14387cae8e6bc398f288ebe62195949c60e5e2cb6523b5d239c0aaa5e8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800196_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "304cf7f38a862d41756e76788b9cba21c9861f846ccc5a96dcca32c0ed19d7b9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800197_t6": {
+    "raw": "[\n    {\"topic\": \"New Guys (Office episode)\", \"turns\": [4, 5]},\n    {\"topic\": \"Winnipeg\", \"turns\": [3]}\n]",
+    "prompt_hash": "e8b53a0a8d17353a6e7649da5faa5d6ef3015910eab955642c1551a07233d119",
+    "groups": [
+      {
+        "topic": "Winnipeg",
+        "turns": [
+          3
+        ]
+      },
+      {
+        "topic": "New Guys (Office episode)",
+        "turns": [
+          4,
+          5
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800198_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a2ade7ae1e78661ba8a2f670343b9aa4dfdb680cb1a85a31a5501e050c26cf42",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800199_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "43c412f9690747a54fdc599d7a96f27fbfbf6c040e49ff23b5dbfd63aac070a4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800200_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ac6dac36e432ba0f2326cdc13d0e7a6289e3db4d703dd4cafbe160d305fff854",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800201_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e7a431e96898f43be8627a8fe7b5074f17a8ea7540f43fa835f37794d5c2a866",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800202_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0f7f55363614fc9f8ac7604ea01dc0fbf7fa8287ddf622e66ab4732f012d35c9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800203_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8fb6d43033f8a5a0cc1c1f68e000a3228f53fb4140ef13d5f833dec6906c9a69",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800204_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "051c68be0cd4487e63222ebdb4729a35da24890bd31cae6cb30888f0d38a679d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800205_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "57cac99ccff9c4c6c455b12f007d7b01d2cc87416cb61004c562e2ff04ef0e2f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800206_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "616088dfa13c0e7fb1b6a554f289a73708f345f9c1284cfa58d1b4695ceca5f5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800207_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "013c771e740c24977e7aa28938417259c8bc7d7194dfb2e345ac9d114da889ff",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800208_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "028a3e9bcf92f0cd33dd69539bc60077f49df0894aec174ea8c9839958945572",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800209_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a9a6849528788988ad6903879b3ec3526d70ca03489406577f159367ebb9ec87",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800210_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6a3bf464de8ff188d1126c0e655a6fc43ab8dd8fd37189d8ca66e3c2c0373dab",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800211_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e8cbb6b5e249bbbbaacaf8740d02e21f51c48f5edaa2b7034a497a99fec4bc8b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800212_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3374788339c302b290308629b2cd1607be734ed11846967040b09f61d4822c34",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800213_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "256e694aca5932b2eac4d1e52a5229032b3e5518857e50be5f4c905875db8450",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800214_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fbbc65358210bf844e350d7a4406fba850302f25c04944ec736af0d7066e86d4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800215_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3427ac431b373ef6ae2b3d0d59d70683f9041aa9346702175ffd2fbd2920ce18",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800216_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4d9026eac98ae9d8529e192d21e3a76d34bfd474d740ab6cb3250e45ab6b0e0d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800217_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9e87524833b7f50726ee07b6f57bbe0532b9d203af8e93ad1e3eb86868974349",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800218_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f08ec04b29c2bd493a3f83d592d4db56e45793c0d4727743f70ef8166b64244a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800219_t12": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Spirit (band)\", \"turns\": [7, 8, 9, 10, 11]},\n    {\"topic\": \"copyright infringement suit\", \"turns\": [7]}\n]\n```",
+    "prompt_hash": "33c16564016b0cab107d6c75d42420bfab53ed1075d40231b0c2c63d381c6305",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800220_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "52edb3d40429d7f0ad54b9e7525cff2d74646d15e6e300c1eb9a299b06286662",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800221_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "53eb915c067b5b982856f7ff7c73029b22c8ad47fe8240f8c91d6afc280f9a5e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800222_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d45af9e9bda810b0bc5d9d6eba6de5c056b7aa6d2654b55ba799c6b946d49cb0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800223_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7077fc352c67c3088451da079fd0dd7720a7e9455f13669832eb45f8ad8b8114",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800224_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e33ddaee0ba52f2dfafaf65a0b0b35c21f270192d569b2e07f3f8a0312e21371",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800225_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "031b4940d2cf00db0986058bca2f967fa124706d484194b7244ae238f0d94967",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800226_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c811ea54a1f208b324dcf9c517f3457894ca829ee688c8c75201721761605dcf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800227_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "898c01d669ceb2ea7b85ed7bb6429e5c5406e2546aec6eeb579d936580089082",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800228_t13": {
+    "raw": "[\n    {\"topic\": \"Michelle lyrics\", \"turns\": [1]},\n    {\"topic\": \"YG Entertainment founding\", \"turns\": [8]}\n]",
+    "prompt_hash": "1b3a90f99d44e37ab06944a49b88541a1e551a14fd416ce8e31b6fb4916d2cfc",
+    "groups": [
+      {
+        "topic": "Michelle lyrics",
+        "turns": [
+          1
+        ]
+      },
+      {
+        "topic": "YG Entertainment founding",
+        "turns": [
+          8
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800229_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "73fa53f47b4f02715bc0bb7ffca002a125107cc20d034e0eaf0b82d3d7f6541c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800230_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "37a8d163d2405727c732e7d7ef92380882ba0663b9b8c679cee5362395c9065a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800231_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "901925fd1797efaabab9490f09d3b07f435bc854e1d250a4c052b1479698e06d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800232_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7b20763aa16bef49b9dfc34d84cf60b0a86d6765e53425aedafff876271f79b3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800233_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "12634ec502fc104ec48b4c2d388596f7cecee1d1d49238eaf9f3fe219a4c9aff",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800234_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a6a369ead5f8dffe15722ec4d35cc5aa875bd67ea6744a3f2e4af8fde20cd719",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800235_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c6260f89b4059d39a4166ea8fb0e20297124de67b53366274e4c98685d6d4f7f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800236_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ee1fbd80f6497d30336894b4bbe6f827d4d63c99172c0d776e4c49e2dc6dad25",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800237_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "485382e10cec1d09f428c70a2b5c5294d92f1521a190be659a1b9a7fea71de78",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800238_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b4138892cf3ddc87052a7ced2caed476a35e737c7a8bae04b46e7022a09bc340",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800239_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "21d84a0866b5c56efad3faf0994d26f9f875fe3e55a51ec0fe51604a91d342e5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800240_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "53c979abb2fdaf163bf548336d70696033a3fcd367d48118da8e8cdf20e1b3bf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800241_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5b7bfa1eed242fa21566b6b672c4467b019e0bd98c701a67b4f4033aa272e42b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800242_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "51451dc64361ba6ee85b22b88d137421a2194b3c40c3d813edcee42de0eccb62",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800243_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a96dfcd5a640df5325492282736655318ee558d4e5d1809a24ac02ef220f05fe",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800244_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "43f7d942bf7cd34df533a1b3e1ec041e96baa554d689e87b12858a42e9270c38",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800245_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cb2a49e55454024951b6e1cc63a64881a89283f49bb736d70750eb46c2513711",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800246_t16": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"rugby union ball specifications\", \"turns\": [9, 10]},\n    {\"topic\": \"Anglo-Boer War personalities\", \"turns\": [12, 13, 14]}\n]\n```",
+    "prompt_hash": "17ad845d1dd204e69091aad39c9f59866aef63fd77031a149345c5f6619f74b5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800247_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a9be6f832d9375826d3f155ec29471d6517f9d61fcb4edcaf356b322e25d7b45",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800248_t15": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"rugby union game rules\", \"turns\": [4, 9, 10]},\n    {\"topic\": \"Anglo-Boer War\", \"turns\": [6, 7, 8, 11, 12]}\n]\n```",
+    "prompt_hash": "06348d86a36bfa2ee6996f1c336b0bd33391ea00471fbbbd9ce85bdecd791f84",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800249_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0c50e000e97ea2f95ae2eaeb27784e45f5e27f5eead53b0d9c0179f4983cc7bf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800250_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4385abc71e43dfaa8d93e7f9959828cfe04df5e9e8ce63c5cc95cf8422397353",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800251_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fa49282e624f2f030136f09b52fefe9c7c07a0a2f309413022bda5eadd08e982",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800252_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "25d21301d6ef46ea9b060f7a13cf45f29571c00f66daa7d3a31ea54d7ab3551c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800253_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1dd08e9fb53301f58d7bc9c5e31fccd8c120d128c1c009ccefb343c315134919",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800254_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "274878322d7bf76b1175089b26887a422d7db682310f031fe8fe33367fa26f84",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800255_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6c1006c2bc8761173b2abf4836b537699219b3be6997ec6837ca52c07d169aed",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800256_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e159cd9519b75c1d86c9db0c80f0a5ec9e39b5a9b7c48086bd2cb58f56b5d1ec",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800257_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4dee34467703b1d06658ee12446d4c4f19acabb2ab859b7117352674cc2913b9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800258_t13": {
+    "raw": "[\n    {\"topic\": \"Christopher Reeve\", \"turns\": [9, 10, 11, 12]},\n    {\"topic\": \"James Bond movies\", \"turns\": [6]}\n]",
+    "prompt_hash": "a704fb93c72e6a8703edd6fe535c38212096b536de61f38769fd9a8d65deefde",
+    "groups": [
+      {
+        "topic": "James Bond movies",
+        "turns": [
+          6
+        ]
+      },
+      {
+        "topic": "Christopher Reeve",
+        "turns": [
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800259_t13": {
+    "raw": "[\n    {\"topic\": \"Christopher Reeve\", \"turns\": [9, 10, 11, 12]},\n    {\"topic\": \"James Bond movies\", \"turns\": [6]}\n]",
+    "prompt_hash": "55923c2f15d0df78c8d534ad36fc15a7d74c75b8d1cfdca37812205d6c2ef3fd",
+    "groups": [
+      {
+        "topic": "James Bond movies",
+        "turns": [
+          6
+        ]
+      },
+      {
+        "topic": "Christopher Reeve",
+        "turns": [
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800260_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b56e0b7452d163929f38d68e1f37adf4de1df242a312c4fccb0210e7737cc9b2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800261_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "858f8d51c1f9f5483520ce990365ecf6aa3a7481fe2212682e8fbd95f3212d41",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800262_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0d3e0dd5e26630715b810cad1842356721df48331ee89dac6295f801cd3694db",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800263_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "917123d1a3759247b01274726a3c77c3cdec277afb6cfa6c102058f6b63ba2b9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800264_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "13b1a03e962340742f3463fe3f66c38af6030408a5cf47187df6500113a635ca",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800265_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8b6b738f3ac75127ae7b8cb10b4ec65c9f94618f80fbe2d742b78f38a296a3a2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800266_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "517495ada040958badb3e1b02aac774e06c11090781b710f63c0f1ec7f63b502",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800267_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e6ee484b5e2d82db4a676aaa42a4b0a588b645fc8f692994d8e5983f50379c72",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800268_t16": {
+    "raw": "[\n    {\"topic\": \"James Madison's religion\", \"turns\": [10, 11]},\n    {\"topic\": \"James Madison's birth date\", \"turns\": [15]}\n]",
+    "prompt_hash": "6192db61756a8b62122961a54be469b3cf46d746a929852556cf4e6e69707b05",
+    "groups": [
+      {
+        "topic": "James Madison's religion",
+        "turns": [
+          10,
+          11
+        ]
+      },
+      {
+        "topic": "James Madison's birth date",
+        "turns": [
+          15
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800269_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "634aa6aaa18a11e1e0180894e6c44ec3b7897f28661085ba4ff41d99bf615431",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800270_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cd05aa21e13e1946b902471472ed692d11bab0affc1a763622f6477f89720924",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800271_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f9d3c91e42ddf9a79164d8dcc452ad527433f9f037be19598e68afc989c141ed",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800272_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a7f1f830d093ef3002e0b22313038c6a7cffde9660d294dbf166fa4609d434eb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800273_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7364860fcd04439513a2c280bf5691e9e13b090266c6354e96f42c429301e3cf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800274_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b6f8d38b0f6147e6bcefaa0e2969908237ce3a986f95ec55942ff84734f7b5ee",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800275_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "efe0f93eedf0006f40a861ebf0c966b2e6651e827ae3bf03d0f7ec66e232b105",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800276_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "af6747885d7a01ebb55b2b62cc58fc3eea3822d22dfcef067e66dbb427081f13",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800277_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7c4b5f4abbe252424d6d2dd360df403747d722e461d6007fc5658d509b4a333c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800278_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b3d73bd705791c170787422de5c4053276875c51348b6b294a395c6f588cbcd0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800279_t13": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Stanley Cup organizer\", \"turns\": [2]},\n    {\"topic\": \"ice hockey competition\", \"turns\": [3]}\n]\n```",
+    "prompt_hash": "e3ae6ba2e1419fd0423dfca85dbcc43335c02119c47e5b2b5a4052535578345d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800280_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "95fc3f4b22a3f7b9f1e22e9e7f1c55dbf536b9c4da47edbe073d4f139f1b0411",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800281_t19": {
+    "raw": "[\n    {\"topic\": \"ancient greece insanity\", \"turns\": [7]},\n    {\"topic\": \"medicines for insanity\", \"turns\": [8]}\n]",
+    "prompt_hash": "5d13fbdab7a8696f262620e51ebc8df6cb4de21cbc583327df4fce48ae8e612b",
+    "groups": [
+      {
+        "topic": "ancient greece insanity",
+        "turns": [
+          7
+        ]
+      },
+      {
+        "topic": "medicines for insanity",
+        "turns": [
+          8
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800282_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8050e0912027c383665da04b7ea45689dc0fce497ab812fad750ba0135b310da",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800283_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3d8d494182f5b190cc9a1dc5204697eae5b99a5ac34f52f230591ab63660622e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800284_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fd2ac071f72528c4b5ac26c277595b56b1c689e546d9b158c1f0c4d7f8f1c72f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800285_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0567864db33c020cd2b81d0a20fc4949bf7b3858e6e8dd93ef546365491ef585",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800286_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "414d8618fbfa53aa4ec51448cc8d83f7d963178ed4b0d03f2567c7f9d45bbe10",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800287_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "124389b1e52dffd53ae9fd91f4532651dd8e852f087c6305322a9c3bd8a7471d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800288_t13": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"photosynthesis in opuntia\", \"turns\": [1]},\n    {\"topic\": \"evolution of cacti\", \"turns\": [3]}\n]\n```",
+    "prompt_hash": "88b0e68bbd6f15c85e1b253c14dcfe77e97ff90955e89427bf973813b7f83560",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800289_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "52c5b780fdf505e1aa9a0a40e9452d2ec3fc9f4f6e8291982c98676312e0f7ad",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800290_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9d440712b5cc622b8883a2546b1372cb7aba68e9c17dbc6f8fae8aae41a841e0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800291_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "43ec24588e30fa71cca364c23c794ac21cb25457a08cf866bf232646a6cd40fb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800292_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "de2d868076c665fc6593bd29a80d8b63b2b88b7b1ac6fe141f474761895f82c6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800293_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bc4c96fb8ab5015e9ee7672c606f855c9a2185e750edeafa09f40e65e0c91900",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800294_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0a6b85e7d099766c1e75373c57abe205d841e7aee981849c200c26d3a3a0ae31",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800295_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a4e70478394205549639933f44c15484088b2b0dcd360ac016cfe73fec05e9b5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800296_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d3fcfda3c15baa4a05c4de10960e114d38a1eebb2378b7cc5f35fdcb29bdbad4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800297_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "ac7451922a30c2b2f897c0a93de22fa676435e6e2ec22d6bac00a4a838c2eb2f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800298_t13": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Book of the Dead discovery\", \"turns\": [5]},\n    {\"topic\": \"Karl Richard Lepsius profession\", \"turns\": [8, 9, 10, 11]}\n]\n```",
+    "prompt_hash": "e5f6b6c1683a1af6969419446b857969e29d3e93259434f3e6fa795242e32e90",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800299_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dba50d5b1aa46962b0d408be553d5aff111694c4cf0495cdfc105ba010d9137b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800300_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7c392adadca2b6b7daf18fd12084fd152489259a6399a7f7628223d75b3a2288",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800301_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1fd386497d61d568329da52bff5f06d11c5675c1182a7aacaaf7b21989c78133",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800302_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "52387694060e1ac43dad7071d75bc826903cba5be3d739d9773df79af8eb1384",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800303_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "de8c5446f11e95f6401041679bac0ea9964420892e59efff0272992a369d4d01",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800304_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "cbf2abd27975cab9c8873a0275d84ffbe7642fe86351acaac56090b61604781e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800305_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "58f7ccf4b5007791bc5e70c66d6c8a71908909cdc2c08b6cf4069e9c83a62eec",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800306_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9e96cd0453765fa5606d9c2b16b77169b8d64dc1956b7151bfb631a4fe59bdb2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800307_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2cfd248312cc702fd8e597a075f9880dd2b52a69021359937a7cb7484f41741c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800308_t23": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "669af1bcc8d5a7c1c6346dbe58b856905c28af7184ddb73b2cb3af4ee27ec83a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800309_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3b756581da0db7e977614e8b897d3fd48d3fbb10ddc50ee6ec634220631a058d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800310_t22": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b520362dbdd5163a4fbdb6ecc0ce064bdd222a15ba03ad612be1af625ed6fed8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800311_t23": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "149034e4c6978cb2e8620ad4997bb05bc2e88fb22f2c5f84f8f2c037dc24d776",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800312_t10": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Descartes church stance\", \"turns\": [7]},\n    {\"topic\": \"Descartes influence on Newton\", \"turns\": [8]}\n]\n```",
+    "prompt_hash": "1f948a0201444567295504af5c2ffa364f6708147e695dd55bd5c1642447cda3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800313_t10": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Isaac Beeckman\", \"turns\": [2, 3, 4, 5]},\n    {\"topic\": \"René Descartes\", \"turns\": [6, 7, 8]}\n]\n```",
+    "prompt_hash": "fc67c454b041d835596cba443e3dba3a1e52430824f78c72314744aa0768dc93",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800314_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fc66d2c88e3f07293680c4d3062aef0f7a6d3e80a70fd66bafd2160fe739b84a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800315_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a869aedaf9e9c68c74d957b6699687a7e986678e7ad4389305b0f859136168c2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800316_t10": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Descartes church stance\", \"turns\": [7]},\n    {\"topic\": \"Descartes influence on Newton\", \"turns\": [8]}\n]\n```",
+    "prompt_hash": "d6ebcda0cbb3a3e6a27dea8a23c326cef12d2f33eba30bdd739a93715552ccb8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800317_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f9bb64ef85e6f4889d80310bf5a670e745264c010c242c82fbecbeb066dfc917",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800318_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "21c387a890ef056338ce03f9207d30670fc87cfa40ff443986d3c275b65d4b38",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800319_t12": {
+    "raw": "[\n    {\"topic\": \"Singapore Grand Prix\", \"turns\": [9]},\n    {\"topic\": \"2008 race location initiative\", \"turns\": [8]}\n]",
+    "prompt_hash": "dbf82d1d84d8983c9440986e7e8dcbd7955a2301a691eb90b4c83c477ce19220",
+    "groups": [
+      {
+        "topic": "2008 race location initiative",
+        "turns": [
+          8
+        ]
+      },
+      {
+        "topic": "Singapore Grand Prix",
+        "turns": [
+          9
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800320_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fb43605a3a79bffe1bdd5a138f1aeed9346c8543c991f2886cb4f0bae2d4be75",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800321_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d2025231e96140a5ba2f2a621e2c31498c4e94ac930939d2b2e3f9ab2685f9b0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800322_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "347e4564180b5c1188cae9c0ef81165eb925979a21a454c5acbea946faecf3c4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800323_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "54fc801b323af3a449046a64085d824e726b3d101caddc62cb7f66178f3a4185",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800324_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e7d31c67eebbe381000348f1f34a0f5dc48f78391045b2bf3dba3861974fe8d8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800325_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1957ce5b0c93686a3b5c8b6d820653cf8e71bffb748dfac0fc9d2eb2c1943a63",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800326_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a8007d9c490d15cbd97d9633c3749082b3b2bdba71eb047b0c157f08c004fb4f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800327_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e4e9f78b82509c1bd3adfe3ea6dc647ba0e147bf7831f53c77466293c83e9a99",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800328_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a5458d90c6073dc50e92abe4f71c2ac6a5b50c966f62a7f9e7575c873988d281",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800329_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "44de481964170acbc9aa62baf520172b690dec5aab063b09f43e714ddab474bd",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800330_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d96ce74ce29389ae490dca9e48ce94264eb6e8ed53cfe02cf1e5a5da0f724053",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800331_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c24c9495c2b9edd8755fd563d50533b2f29a9bab2d523a1450189ecd82ad4ac3",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800332_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e91c41d9c14282d4c9d5ee74d8dee34d74e8b291d1806e97fdb7b5305581dc83",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800333_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "080d33f02abf96ac21cf179362f903f7946e7ac6dc6d37fa41735eb2264c1581",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800334_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f2ba60daeae9f1416cb513dc7e17d123b1465845bf8ef77b5725b6e815ff9043",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800335_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "2ead4659933ac40dbff7e6b3ca2c9b933e721228243c420790d0e0ba408f5d85",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800336_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7711757465a977bfbd7b35a779fc629bfb40ba059585dd51ef85ef029d8620f2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800337_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "56e222de04e4c23ab97de2c8faf34efc1e16fdceda13403653932facdd00f7ee",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800338_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a254a3b81b3f4c9dcb354526e57931bf5a823fd8e234d9d1432c77f9b6a0254e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800339_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f2cf47a1a8ae6968a23cc3a69062c682e5bc433f0ecfefc09bd666a67d0f4b24",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800340_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "edd86c3b60bd60729eb581bee2c9e849a1c7d88aabe2654a95337dc76ee0bb61",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800341_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5e68071134ed45b206dcfddaea37b8dc1904e2fe083b86af7d5ef1152822d4f4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800342_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "831c18c39f9497673bdfce2b63a568a0d15db347bb834e2d8c4f8aeabb287603",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800343_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3c188fa33321f4ee8b825c6b7ae580a8be9cb1eafecdb2c45c1d076c27e35fe5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800344_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "40e4cbc2027c22c124b0be40a0b6d798c04046e7583fd87188a0e45d1c165f94",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800345_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e2a38dbc2883bff58b904ff80f5ae9c5cea0cd1d976389e1b1da96c5d7dd7d90",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800346_t8": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Miss Me When I’m Gone (Anna Kendrick)\", \"turns\": [1, 2]},\n    {\"topic\": \"M-179 (Michigan highway)\", \"turns\": [5, 6]}\n]\n```",
+    "prompt_hash": "4319d9b9132c2a9d492323cdd616e3600b47e1383338339ee0b7bccad5ffaf02",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800347_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "be0567c6576a8a85cee7a1652582d653c2cee834b57bdc5a158229510bcbb502",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800348_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "128fd8eb026efee33f2e12ca0fd2ad7e738093ea7d6025a9d8d09b061a488ce4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800349_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b0b026cec03cc8652366e0976edf18fd3e748327fcafd0d8487c2c375a5c8082",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800350_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9dc3b782687a960c223c20ab1569ac358b7e3e567a5b42d819ed1d5b6e771328",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800351_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "75e2fad4591820cdba1659d63b2fa7ad468ff003c19cc16b33635dba2e11a558",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800352_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "874d62b321225f1275acbd923578d1845ea7291180be5fe511dd1e3b72668dce",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800353_t10": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"electric arc\", \"turns\": [7, 8]},\n    {\"topic\": \"metalloid\", \"turns\": [2, 3, 4]}\n]\n```",
+    "prompt_hash": "0d5ccc053913e9d8ba6baa55c45acb46dca8909faf17577529ed53baf80aba37",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800354_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7befca7013aa199dd41966a8716252abf4dc88fad25126f7bb7299538907c73a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800355_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4c6db74e13e00bfe0f2a8c13a0614fb0b2a4b5c4b5acc7ad816e4475d2797b32",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800356_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "70b2a8e0a1e7358c7d7852bc693e8c6d6b97de36d8252fbd4b8b500ee3dec659",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800357_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "aabc1bdf9cda0962c20a8effa9130b9ae3c05241ebb07fbc982010bf9e458e8f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800358_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "00d21f0516385cb08d3bbb7af040ffb0f8f68c273d43327a707fd4089c132555",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800359_t7": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f6bc416d53690d1b32daf4a824604388b09e9fd170ed35cca59611e24374d267",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800360_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0ca927411ccb76b99e2b4cab089380ff010c7ac6949f0ce9c6e983d29afba747",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800361_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1e3d579f31a9d93471efd8f9a19664d9fc4faf6046d4922bb7d633da1538bd5f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800362_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "7d36175b10ed27ba17e52cd81049cf39d19b5f8002633e94992b328f927b5b6d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800363_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "97420a164c73193b4739c0e2f2f54596f04c5490028277d809096d48ceae173b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800364_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a0b1fdebac00255f3ae2df6b55708acabc05e15aa110ad1cbac5cf59b2c7160a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800365_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "079af18eb048339247be3e7180252bc63596ef26a84e30e584181b6976939389",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800366_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "976287bb60b340e837516d010accfe6e9c866f53ea11d624ada3112f18533735",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800367_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "56fa0f4e7395fbec2e4014f2a35213b9621ec3c6a9373dc9dc639553008ffc8a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800368_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "b64ae611c0cd134700c63bd26c8ceeea793d91035ad683996f2c67da8e7acf0a",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800369_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "952c34c5a64ded4bb9c7073ef0b1502ca6f55e5b8736f683d700f8e7483110a8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800370_t16": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1c881748498a5a87a954ff5f3e22795f998fe61c9bdf43326ef11990dc987a17",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800371_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "80a681eac6c25fe9e771d277e62dd7c7ffd9b2922b3157612dcf3972a67bd7cc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800372_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fde4df76801c1df15ede7c78dc62d3fc1294b45a9d75495d5513826287d52444",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800373_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "73396977b02ecaa776208174413d99ba5020bae6476b222dda002018d389e20f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800374_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dcd893f0dfddb47d27208e85c9d4174441f1cbbad0de8f8223c0f0ec5914aa84",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800375_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "abb9e022a4f253bd995965c59f32b16495b724a1ef700636fa899eee4342d58e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800376_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3ae830a391db3d934dabafd39924a2b89d0b5b02d63970b75f7acc066bf37ca0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800377_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3be2b56008cdd83ca8b728b473dda13d5cd38550e8db0bba85cb8255828f34aa",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800378_t12": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6a13ac677dd9e3e21216f257c94ccddd7ffcce7729c9aa4565efdd0e6a19ed0f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800379_t14": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0e3033794bc192fc57436760980faf7be0605060bb212950920ffcc634029f0c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800380_t18": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d28a6b1093e33c858b44a91304e35c351f53c2356f222cf6d556a24d207a8d5f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800381_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "10872ca205983150073e89ef1c5b9700ea3127700a03a5e56ed246016f6edfc9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800382_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9f2c8bc490e4c31082747007c219aec6ef654e1541b16584dab87b6640d4bccc",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800383_t15": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"archaeological findings\", \"turns\": [4]},\n    {\"topic\": \"environment conditions\", \"turns\": [5]}\n]\n```",
+    "prompt_hash": "3c48c11a6a29a0b56dc48489d82d4e745675d8a7b7b6320ecc882acb87de9cac",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800384_t20": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "95f8cdaea21c4dc068025a29a974579bb54063e6cbf20be9d3ba64ab5ffd16f8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800385_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "30ea2aff3edd817819fadd4e82affb09c533780797ab3f663a4abe25a31e9f94",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800386_t19": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f36a9c05cf6dfa94946a1a0fd2d5592ab33fd61918f87c8f1538148dcf3856c6",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800387_t17": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0fde0e73f49dc00ec0e5b7c983e737638e9d2b38130f24e953e145b0b26c1265",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800388_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a66aa9b42b0257db9e07a46ca3bf1d57d202bec2abd3d506cded78dbe61eb8a0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800389_t5": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"American Airlines Flight 77\", \"turns\": [2, 3, 4]},\n    {\"topic\": \"September 11, 2001\", \"turns\": [3]}\n]\n```",
+    "prompt_hash": "de135ceeb87918103a77be81b28b1ae64646c4094d966123cac91eef9b7d74e8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800390_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4fe2f2e2594bdec979b697c22f41eddd70e80aaaa48ba05608283acd4bd45c86",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800391_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4b91fc0e4aada64b5c20b2289e610771dfb9a7e0521243981c8b93264cc64ca2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800392_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "bc54ff962d414325c083a6c0640a1766df6c6a8f4bd5f404f45d07430724ce53",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800393_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d8ff371afc4e131f70ccaeb4558b2aea3e536c8365a050dc53b9d7606f420a78",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800394_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "fba4500dd7de875452f60f55425a2230da8e09453d2084494e28aaba713b4df4",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800395_t15": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "50606d04f81c89e8a11ad8a6014f3ba3cf0060ebecae88be216e20c94bbe5970",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800396_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "48402ccf7c980ffce273de74d94b1ce99452f85e9ce1b729b5310dfe8a8711a9",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800397_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c9fe5b4b961848768d486aa5801f63996214944299c0ddc051939fe33cdc97c8",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800398_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "050a266406dda0e7bb4a5160013529de19d91ed0641dbe304a571788efdb3817",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800399_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "f2b52ca06224ba6b122658729cd7af5855824eb7c893ad9cb6231278c2ea358f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800400_t17": {
+    "raw": "[\n    {\"topic\": \"Grammy Award first presentation\", \"turns\": [15]},\n    {\"topic\": \"51st Grammy Award winners\", \"turns\": [16]}\n]",
+    "prompt_hash": "e0a285097b40b61940fa5d3926ed074b72bf85f0bf73d96a5a64612f8bb17f0c",
+    "groups": [
+      {
+        "topic": "Grammy Award first presentation",
+        "turns": [
+          15
+        ]
+      },
+      {
+        "topic": "51st Grammy Award winners",
+        "turns": [
+          16
+        ]
+      }
+    ],
+    "error": null
+  },
+  "v32d_c800401_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "eaf295b463c1772641a0fcea934046fca0eb4811b85a532449f37a4559d15cd2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800402_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "193951b423ac63f514daa3cc6501a25e352f569c31e85d071db6814f4fd6786b",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800403_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "149716473d15e2359a9e154f06258f3169822a10772ceef0d712e50519658a43",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800404_t13": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8305dfd47a2015e26d30ed7c0db85331ff30d1a9c7a7eef254f9ee26ab1a2faf",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800405_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "3ff32a5a2e87b7c5b064b32da82ce1c99360c8039c5f5e0841a8da26709d3619",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800406_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "c72049963bbdde457d1ba7c38ff99e661f13721f41870f2f8ccdf57a2a281f75",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800407_t9": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a083d29a6ad3aa6aa6bb9533c1591d5a64000ad02a7e592375b323f79161d231",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800408_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "1a6ce66106ec960f230a4addff5acd988412cba794275e5c288cb204538098ea",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800409_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "9d1ab3a1b5db694a9ae3be6f23a25ce9e624e959ced61314538cf312b3fcab94",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800410_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "e2b1a955f7115e1cf0a240e5cff6df338a39f566ad8c6f7d5a0ea8db50ac4b54",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800411_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "d914e44fb1675d3808de9312abd70c5e3afcd5ca3a39f380e8272669b6bf8e66",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800412_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "234178ff8c142128b57dcc2ba8d51de14e0f5d5542a5f2a3807d99cf38f3bde1",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800413_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "556ce603f10b43a12af48f5c89a9e794ab6cb00d4f6b020e967e5d83ba3cb09c",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800414_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "4866b07bf2e011f910ae9c5ff5783ea3255eb2d0a5dbb323895b88105c2186f5",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800415_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "881266b735f29992bef1733f956b4e75e9695db075d0edebe4208a1f9e10274f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800416_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "20044d1ebbb38a7fbb95327f88123121404a56ba79175a120e0051578f79fe4e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800417_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "06e5e4c25d7eadad26b2d5998b0706e89443658ba462d47c2c63dbe043aeac3e",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800418_t6": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "dd59861456dc80d3468eae2ce9c5d8a6e0b2880a6dbd262f7f967de84c8798da",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800419_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6577117bd6b42d957010f229c2d629157af81bf88ac141abade023bc3be3e87d",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800420_t3": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "a5ffd8e6e051304fa56294dedee78a5e9bfb3d8849d4659aa3917a4df957ed66",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800421_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "5fd917a1c3885491cf1e330cf10e1180e824698be8f6351ad42c6d0768648b20",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800422_t8": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "99cc8e1fa04314f8e4bf00cf5c710ca1421feae49196d17965fec4c7be3a2deb",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800423_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "690b59bc07d46ec7c100050ee624a605ab5e3e1df848b68c68f8602b0a022444",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800424_t10": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6aef46c700aa48f9a4732c1f81743a02dfcc0ed9f65bdd00dd9503676a498760",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800425_t9": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"American Airlines Flight 77 hijackings\", \"turns\": [7, 8]},\n    {\"topic\": \"Washington Dulles Airport incidents\", \"turns\": [6]}\n]\n```",
+    "prompt_hash": "cd2f0f6b10c444a5738cdc7718c33c3020419601a2d2ce9f510477a177a27bd0",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800426_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "0f521d61b2fe81fbec4fd4e9a7d390afd75c1b0639397283c94145d5938906ae",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800427_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8bb37d1c155802a482b9f716ad026b7b799b054b54fbaa80349d307a0deb16a2",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800428_t5": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"Waka Waka song disputes\", \"turns\": [3]},\n    {\"topic\": \"FIFA World Cup 2010 backstory\", \"turns\": [2]}\n]\n```",
+    "prompt_hash": "febd09c4b0ecc12ccdc5905edcfc187265e1908b73baddeeac8c18465236c724",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800429_t11": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "8d68a2a0a518c4cc8b72fac0459427bd131dc1f4e3196b3a8e7f4da0aedb5748",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800430_t3": {
+    "raw": "[]\n```json\n[\n    {\"topic\": \"U.S. Route 219 construction history\", \"turns\": [2]},\n    {\"topic\": \"U.S. Route 219 cities in Maryland\", \"turns\": [1]}\n]\n```",
+    "prompt_hash": "f67e4560b0ca6f023e67a89839d6dab9be00e3d475bc4666fa351010376bf34f",
+    "groups": [],
+    "error": "invalid topic output"
+  },
+  "v32d_c800431_t4": {
+    "raw": "[]\n```json\n[]\n```",
+    "prompt_hash": "6a8cc650fdd56f6479fbbf234501f3fef78909339f7a5ee0700cbfb59d293ec0",
+    "groups": [],
+    "error": "invalid topic output"
+  }
+}

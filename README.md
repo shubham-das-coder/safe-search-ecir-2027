@@ -50,7 +50,7 @@ Prepare downloads the pinned [ConvRevise release](https://huggingface.co/dataset
 
 ### Without a GPU: IDA LLM API
 
-`configs/ida.yaml` runs the same experiments with Qwen3.8-27B through the IDA Batch API, using the key in `IDA_LLM_API_KEY`. `configs/ida_topic_thinking.yaml` also enables thinking for topic extraction. The CUDA and BF16 requirements above apply to local runs only. See [setup, results and limitations](docs/ida-qwen3.8-27b.md).
+`configs/ida.yaml` runs the same experiments with Qwen3.8-27B through the IDA Batch API, using the key in `IDA_LLM_API_KEY`. `configs/ida_topic_thinking.yaml` also enables thinking for topic extraction. The CUDA and BF16 requirements above apply to local runs only. `configs/ida_ministral.yaml` runs Ministral-3-14B-Instruct-2512. See setup, results and limitations for [Qwen3.8-27B](docs/ida-qwen3.8-27b.md) and [Ministral-3-14B](docs/ida-ministral-3-14b.md).
 
 ## 2. Run the experiments
 
