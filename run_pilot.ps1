@@ -1,4 +1,4 @@
-param([string]$Config = "configs/base.yaml")
+param([string]$Config = "configs/gpu.yaml")
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 foreach ($cmd in 'doctor','prepare','validate','analyze-data','build-index','smoke','pilot') {
@@ -6,6 +6,8 @@ foreach ($cmd in 'doctor','prepare','validate','analyze-data','build-index','smo
         .\.venv\Scripts\python.exe -m pytest -q
         if ($LASTEXITCODE) { exit $LASTEXITCODE }
     }
-    .\.venv\Scripts\python.exe -m src.main $cmd --config $Config
+    $flags = @()
+    if ($cmd -in "smoke","pilot") { $flags += "--counterfactual" }
+    .\.venv\Scripts\python.exe -m src.main $cmd --config $Config @flags
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
 }

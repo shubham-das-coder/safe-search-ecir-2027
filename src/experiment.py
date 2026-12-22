@@ -3,6 +3,7 @@ import json
 import shutil
 import sqlite3
 
+from .controls import CONDITIONS, identify, intervene, compare
 from .analysis import analyze
 from .answers import answer_stage
 from .common import METHODS, ROOT, TIERS, C, R, digest, read, save
@@ -27,7 +28,11 @@ def plan(mode, cfg, methods, limit=None):
     from .common import D, rows
 
     selected = (
-        list(rows(D / "dev.jsonl"))[:limit]
+        [
+            r
+            for r in rows(D / "dev.jsonl")
+            if not cfg.get("tier") or r["tier"] == cfg["tier"]
+        ][:limit]
         if mode == "run"
         else select(mode, set(read(p / "ids.json")))
     )
@@ -74,7 +79,7 @@ def freeze(cfg, pilot, reviewed):
         raise ValueError("supply --reviewed and --run completed pilot")
     old = read(pilot / "manifest.json")
     if old["mode"] != "pilot" or old["methods"] != METHODS:
-        raise ValueError("review a four-method development pilot")
+        raise ValueError("review a five-method development pilot")
     m, _, _ = plan("full", cfg, METHODS)
     for k in (
         "model",
@@ -135,14 +140,64 @@ def execute(args, cfg):
             print(stamp(), msg, file=f)
 
     log(str(run))
+    idx = Index(p)
+    engine = Engine(m["model"])
+    masks = {}
+    if cfg.get("counterfactual") or "contrastive" in methods:
+        masks = topics(run, selected, engine)
+    for name in ("original", *(CONDITIONS if cfg.get("counterfactual") else ())):
+        path = run if name == "original" else run / name
+        if (path / "STAGE_COMPLETE").exists():
+            continue
+        path.mkdir(exist_ok=True)
+        log(name)
+        if name == "original":
+            cohort = selected
+            groups = masks
+        else:
+            cohort = [
+                intervene(r, masks[r["query_id"]]["groups"], name) for r in selected
+            ]
+            save(path / "manifest.json", dict(m, condition=name))
+            # Recompute negatives from only the remaining dialogue.
+            groups = topics(path, cohort, engine) if "contrastive" in methods else {}
+        save(path / "inputs.jsonl", cohort, True)
+        run_condition(path, cfg, methods, cohort, idx, engine, groups, log)
+        (path / "STAGE_COMPLETE").touch()
+    if cfg.get("counterfactual"):
+        compare(run, run)
+    log("complete")
+    (run / "COMPLETE").touch(exist_ok=False)
+
+
+def topics(path, selected, engine):
+    result = {}
+    with sqlite3.connect(path / "checkpoint.sqlite") as db:
+        db.execute("CREATE TABLE IF NOT EXISTS topics(q TEXT PRIMARY KEY, result TEXT)")
+        for row in selected:
+            q = row["query_id"]
+            found = db.execute("SELECT result FROM topics WHERE q=?", (q,)).fetchone()
+            if found:
+                result[q] = json.loads(found[0])
+            else:
+                result[q] = identify(row, engine)
+                db.execute(
+                    "INSERT INTO topics VALUES (?,?)", (q, json.dumps(result[q]))
+                )
+                db.commit()
+    db.close()
+    save(path / "topics.json", result)
+    return result
+
+
+def run_condition(run, cfg, methods, selected, idx, engine, groups, log):
     cache = sqlite3.connect(C / "rewrite.sqlite")
     state = sqlite3.connect(run / "checkpoint.sqlite")
     cache.execute("CREATE TABLE IF NOT EXISTS cache (k TEXT PRIMARY KEY,value TEXT)")
     state.execute(
         "CREATE TABLE IF NOT EXISTS done (method TEXT,q TEXT,g TEXT,h TEXT,PRIMARY KEY(method,q))"
     )
-    idx = Index(p)
-    engine = None
+
     for method in methods:
         pending = []
 
@@ -161,7 +216,13 @@ def execute(args, cfg):
             pending.clear()
 
         def finish(meta, v):
-            hits = idx.search(v["query"])
+            if method == "contrastive":
+                info = groups[meta["query_id"]]
+                negatives = [g["topic"] for g in info["groups"]]
+                meta.update(negatives=negatives, negative_error=info["error"])
+                hits = idx.search(v["query"], negatives, cfg["penalty"])
+            else:
+                hits = idx.search(v["query"])
             g = dict(**meta, **v)
             with state:
                 state.execute(
@@ -176,7 +237,7 @@ def execute(args, cfg):
                     ),
                 )
 
-        # Group similar lengths to limit the cost of left padding on CPU.
+        # Group similar lengths to limit the cost of left padding.
         for row in sorted(
             selected,
             key=lambda r: len(
@@ -195,14 +256,17 @@ def execute(args, cfg):
             if method == "raw_query":
                 finish(meta, dict(query=question, fallback=None))
                 continue
-            if engine is None:
-                engine = Engine(m["model"])
+
             try:
-                ids, n = prompts(row, method, engine.tokenizer)
+                ids, n = prompts(
+                    row,
+                    "correction_aware" if method == "contrastive" else method,
+                    engine.tokenizer,
+                )
             except ValueError as exc:
                 finish(meta, dict(query=question, fallback=str(exc)))
                 continue
-            key = cache_key(m["model"], ids)
+            key = cache_key(engine.cfg, ids)
             meta.update(prompt_hash=digest(ids), retained=n, input_tokens=len(ids))
             found = cache.execute(
                 "SELECT value FROM cache WHERE k=?", (key,)
@@ -225,10 +289,7 @@ def execute(args, cfg):
             True,
         )
     cache.close()
-    if engine is None:
-        engine = Engine(m["model"])
+
     answer_stage(run, state, selected, engine, log)
     state.close()
     analyze(run, run)
-    log("complete")
-    (run / "COMPLETE").touch(exist_ok=False)

@@ -89,7 +89,7 @@ class Index:
         self.k = cfg["k1"]
         self.norm = self.k * (1 - cfg["b"] + cfg["b"] * dl / dl.mean())
 
-    def search(self, q):
+    def scores(self, q):
         n = len(self.ids)
         score = np.zeros(n)
         for word in tokens(q):
@@ -105,6 +105,19 @@ class Index:
                 * (1 + self.k)
                 / (tf + self.norm[docs])
             )
+        return score
+
+    def search(self, q, negatives=(), penalty=0.5):
+        n = len(self.ids)
+        score = self.scores(q)
+        if negatives and penalty:
+            high = score.max()
+            down = np.zeros_like(score)
+            for term in negatives:
+                other = self.scores(term)
+                if other.max() > 0:
+                    np.maximum(down, other / other.max(), out=down)
+            score = np.maximum(score - penalty * high * down, 0)
         cut = np.partition(score, -min(n, 10))[-min(n, 10)]
         high = np.flatnonzero(score > cut)
         best = np.r_[
@@ -114,6 +127,7 @@ class Index:
         return [
             dict(doc_id=self.ids[i], score=float(score[i]), rank=j)
             for j, i in enumerate(best, 1)
+            if not (negatives and penalty) or score[i] > 0
         ]
 
 

@@ -25,6 +25,7 @@ def test_resume_and_no_overwrite(tmp_path, monkeypatch):
     class Model:
         def __init__(self, cfg):
             self.tokenizer = None
+            self.cfg = cfg
 
         def generate(self, batch):
             calls.extend(q for _, q in batch)

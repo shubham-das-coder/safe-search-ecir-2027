@@ -35,7 +35,7 @@ def test_prompt(question):
         stale_ids=["HIDDEN"],
         correction="HIDDEN",
     )
-    f, recent, a = [prompts(r, m, Tokenizer()) for m in METHODS[1:]]
+    f, recent, a = [prompts(r, m, Tokenizer()) for m in METHODS[1:4]]
     assert f[1] == a[1] < 14 and recent[1] == 2
     assert f[0].split("|")[1] == a[0].split("|")[1]
     assert EXTRA in a[0] and EXTRA not in f[0] and EXTRA not in recent[0]

@@ -38,6 +38,8 @@ def analyze(run, out):
 
     m = read(run / "manifest.json")
     data = {r["query_id"]: r for r in rows(D / (m["split"] + ".jsonl"))}
+    if (run / "inputs.jsonl").exists():
+        data = {r["query_id"]: r for r in rows(run / "inputs.jsonl")}
     methods = m["methods"]
     gen = {
         (r["method"], r["query_id"]): r for r in rows(run / "generated_queries.jsonl")
@@ -46,6 +48,7 @@ def analyze(run, out):
         (r["method"], r["query_id"]): r["hits"]
         for r in rows(run / "retrieval_results.jsonl")
     }
+    target = "contrastive" if "contrastive" in methods else "correction_aware"
     scores = {}
     for method in methods:
         for q in m["selected"]:
@@ -95,16 +98,16 @@ def analyze(run, out):
                             value=scale(k) * sum(v) / len(v) if v else None,
                         )
                     )
-        if METHODS[-1] not in methods:
+        if target not in methods:
             continue
-        for ref in METHODS[1:3] + METHODS[:1]:
+        for ref in [j for j in METHODS if j != target]:
             if ref not in methods:
                 continue
             if tier == "pilot_screen" and ref != "full_history":
                 continue
             counts = Counter()
             for q in qs:
-                b, a = scores[ref, q], scores[METHODS[-1], q]
+                b, a = scores[ref, q], scores[target, q]
                 for category, flag in events(b, a, tier).items():
                     counts[category] += int(flag)
                     group = tier, ref, category
@@ -121,7 +124,7 @@ def analyze(run, out):
                                         hits=hits[j, q],
                                         metrics=scores[j, q],
                                     )
-                                    for j in (ref, METHODS[-1])
+                                    for j in (ref, target)
                                 },
                             )
                         )
@@ -143,9 +146,7 @@ def analyze(run, out):
                 pairs = [
                     (
                         data[q]["conversation_id"],
-                        scale(k)
-                        * sign
-                        * (scores[METHODS[-1], q][k] - scores[ref, q][k]),
+                        scale(k) * sign * (scores[target, q][k] - scores[ref, q][k]),
                     )
                     for q in qs
                     if scores[ref, q][k] is not None
@@ -208,7 +209,7 @@ def analyze(run, out):
         "",
         f"{len(m['selected'])} questions. {sum(bool(g['fallback']) for g in gen.values())} generation fallbacks.",
         "",
-        "Positive paired improvements favor correction awareness. Intervals use 2,000 paired conversation bootstrap samples. MRR uses reciprocal ranks. Other differences use percentage points. Missing judgments are excluded per metric. Return misses are candidates for manual review, since retrieval alone cannot establish intent recognition.",
+        f"Positive paired improvements favor {target}. Intervals use 2,000 paired conversation bootstrap samples. MRR uses reciprocal ranks. Other differences use percentage points. Missing judgments are excluded per metric. Return misses are candidates for manual review, since retrieval alone cannot establish intent recognition.",
         "",
         f"Pilot screen passed = {verdict['passed']} (None means inapplicable).",
         "",

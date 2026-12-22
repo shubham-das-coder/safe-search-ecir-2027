@@ -1,185 +1,134 @@
-﻿# After the Correction: Can a Training-Free Rewriter Reduce Stale Evidence in Conversational Search?
+# After the Correction ? conversational search and evidence suppression
 
-SAFE-SEARCH at ECIR 2027 · Conversational retrieval and answer generation with ConvRevise TopiOCQA. The [incoming README](docs/incoming-README.md) is archived verbatim. Its older protocol and commands are superseded.
+SAFE-SEARCH at ECIR 2027. The study compares five retrieval methods. A sixth experiment changes the history and measures each method against itself. Every condition includes retrieval, local answer generation and evaluation. The tracked results from earlier four-method runs predate these changes. Do not pool those numbers with new BF16 runs.
 
-## Run conversational RAG
+## 1. Clone and set up a CUDA machine
 
-After setup and model download, try two questions on the local GPU, then omit the limit for all 431 development questions across all six tiers.
-
-```powershell
-.\.venv\Scripts\python.exe -m src.main run --config configs/gpu.yaml --rows 2
-.\.venv\Scripts\python.exe -m src.main run --config configs/gpu.yaml
-```
-
-Without --config, run uses configs/rag.yaml (Qwen3-0.6B, automatic GPU or CPU). Other commands retain configs/base.yaml. To force CPU use configs/small.yaml. On Linux use .venv/bin/python. The positive --rows limit selects the first N questions in file order, shared by all methods. A prefix is a functionality check and can be unrepresentative. Use --method correction_aware for one method. The named smoke, pilot, dev200 and reviewed full experiments retain their predefined cohorts. All now generate answers, including raw_query, which skips rewriting only. Keep the test split separate and follow the freeze procedure below.
-
-The same local model answers the original question for every method. The reader sees recent history and up to --top-k 5 positive-score BM25 passages (range 1?10). It never receives the rewrite or relevance labels. History drops oldest exchanges first at a 1024-token prompt budget. Passage excerpts start at 1500 characters each and shrink together to fit 3072 input tokens. Greedy answer decoding uses --answer-tokens 128 by default (range 1?1024). These options do not change the ten stored retrieval ranks. Repeat options for pilot, freeze and full.
-
-Each timestamped results directory includes
-
-- **answers.csv** for comparing questions, search queries, answers, status and passage IDs by method.
-- **answers.jsonl** for the exact history and evidence excerpts supplied to the reader, ranks, scores, token counts, prompt hashes and answer text. Join to per_query_metrics.csv by method and query_id.
-- **answer_summary.json** for per-method counts. Generated text can be wrong. An explicit UNANSWERABLE is marked abstained. With no positive hits the reader is skipped and status is no_evidence. Empty and truncated outputs are flagged separately. The dataset has passage judgments without current-turn reference answers, so these counts do not measure correctness or faithfulness.
-- **checkpoint.sqlite** for progress. Repeat the command with identical options and --resume followed by the interrupted directory. Each completed answer is committed individually. COMPLETE appears after analysis and exports succeed. Old retrieval-only runs remain readable with evaluate. Rerun generation to obtain answers.
-
-## Reproduce development
-
-Run from the repository root with 64-bit CPython 3.12. Use the venv interpreter explicitly. The package checks both prefix and executable path. Setup scripts automate venv creation and installation. Windows uses the exact local lock. Linux resolves platform-specific dependencies from requirements.txt. Allow several GB of disk and RAM for the small model. The project keeps weights under .cache/models and requires an explicit download before inference.
-
-### Linux
-
-```bash
-bash setup.sh
-.venv/bin/python -m src.download configs/gpu.yaml
-bash run_pilot.sh configs/gpu.yaml
-```
+Use Git, 64-bit Python 3.12, a recent NVIDIA driver and an NVIDIA GPU supporting **native BF16**. The GTX 1650 does not qualify. The first visible device must support BF16 and fit the model plus inference buffers. All model calls use CUDA BF16, without quantization or lower-precision fallback. Indexing, NumPy BM25 and reporting use the host processor. Internet access is needed for installation and initial downloads.
 
 ### Windows PowerShell
 
 ```powershell
+git clone https://github.com/shubham-das-coder/safe-search-ecir-2027.git
+Set-Location safe-search-ecir-2027
+nvidia-smi
 .\setup.ps1
-.\.venv\Scripts\python.exe -m src.download configs/gpu.yaml
-.\run_pilot.ps1 -Config configs/gpu.yaml
+$py = ".\.venv\Scripts\python.exe"
+$cfg = "configs/gpu.yaml"
+& $py -m src.main doctor --config $cfg
+& $py -m src.download $cfg
+& $py -m src.main prepare
+& $py -m src.main validate
+& $py -m src.main analyze-data
+& $py -m src.main build-index
+& $py -m pytest -q
 ```
 
-The last command performs all data stages, tests and both development runs including evaluation, plots and tables. Stop here for review. The explicit GPU configuration uses Qwen3-0.6B with FP16 on cuda:0 and batch size one. It fails if CUDA is unavailable. For CPU use configs/small.yaml instead, with four threads and batches of five. No run changes device or model mid-experiment. The default configs/base.yaml selects Qwen3-4B-Instruct-2507 with automatic device selection and batch size one. To choose it, explicitly download with the alternate command below and pass configs/base.yaml in place of configs/gpu.yaml throughout. Allow at least 8 GB for FP16 weights alone and about twice that for FP32. On a GTX 1650 with a recent driver, setup requests the CUDA 12.6 PyTorch wheel (2.9 GB on Windows). Run setup.ps1 with -CpuOnly to skip CUDA selection on fresh Windows installations. The lock file records the portable torch version and setup selects the local CUDA build. With CUDA-enabled PyTorch 2.8.0, auto selects cuda:0. Use device cpu to force CPU. Optional CUDA quantization requires compatible accelerate and bitsandbytes packages and quantization set to 4 or 8. Check free memory before use. Other compatible chat models need a pinned Hub commit, local safetensors, a compatible chat template and the same YAML keys.
-
-## Manual installation and stages
-
-These are alternatives to the scripts for the GTX 1650 configuration. Run the final 4B download line only when choosing that model.
-
-### Linux
+### Linux Bash
 
 ```bash
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt torch==2.8.0+cu126 --extra-index-url https://download.pytorch.org/whl/cu126
-.venv/bin/python -m pip check
-.venv/bin/python -m src.main doctor
-.venv/bin/python -m src.main prepare
-.venv/bin/python -m src.main validate
-.venv/bin/python -m src.main analyze-data
-.venv/bin/python -m src.main build-index
-.venv/bin/python -m pytest -q
-.venv/bin/python -m src.download configs/gpu.yaml
-.venv/bin/python -m src.main smoke --config configs/gpu.yaml
-.venv/bin/python -m src.main pilot --config configs/gpu.yaml
-.venv/bin/python -m src.download configs/base.yaml
+git clone https://github.com/shubham-das-coder/safe-search-ecir-2027.git
+cd safe-search-ecir-2027
+nvidia-smi
+bash setup.sh
+py=.venv/bin/python
+cfg=configs/gpu.yaml
+"$py" -m src.main doctor --config "$cfg"
+"$py" -m src.download "$cfg"
+"$py" -m src.main prepare
+"$py" -m src.main validate
+"$py" -m src.main analyze-data
+"$py" -m src.main build-index
+"$py" -m pytest -q
 ```
 
-### Windows PowerShell
+Both installers request PyTorch 2.8.0 with CUDA 12.8. For CUDA 12.6 use `.\setup.ps1 -Cuda cu126` or `bash setup.sh cu126`. Stop if setup or doctor fails. Check that cuda_available and native_bf16 are true. Run every command from the project root. Keep the shell variables above for later commands.
+
+The default configs/gpu.yaml pins Qwen3-0.6B. The small and rag YAML files are equivalent GPU configurations. To repeat with Qwen3-4B-Instruct-2507, set the config variable to configs/base.yaml before doctor and download, then repeat the experiments separately. The 4B model needs about 8 GB for weights alone. Never change configuration on resume.
+
+Prepare downloads the pinned [ConvRevise release](https://huggingface.co/datasets/mohammed933/ConvRevise/tree/6ab17a1775d47e34ab11477e135756485ba37c5f), checks file hashes and keeps the TopiOCQA subset. Expect 839 train, 431 development and 3,500 test records plus 434,179 passages. Keep dataset/ with results/dataset_manifest.json. Model snapshots and rewrite cache live under .cache/. The [incoming dataset notes](docs/incoming-README.md) are historical.
+
+## 2. Run the experiments
+
+Start with five explicit corrections. The second command runs all 431 development questions across all six tiers. With five methods and five conditions this produces 10,775 answer records. Omit --counterfactual for original history alone. No test conversations are included in development.
+
+**PowerShell**
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt torch==2.8.0+cu126 --extra-index-url https://download.pytorch.org/whl/cu126
-.\.venv\Scripts\python.exe -m pip check
-.\.venv\Scripts\python.exe -m src.main doctor
-.\.venv\Scripts\python.exe -m src.main prepare
-.\.venv\Scripts\python.exe -m src.main validate
-.\.venv\Scripts\python.exe -m src.main analyze-data
-.\.venv\Scripts\python.exe -m src.main build-index
-.\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe -m src.download configs/gpu.yaml
-.\.venv\Scripts\python.exe -m src.main smoke --config configs/gpu.yaml
-.\.venv\Scripts\python.exe -m src.main pilot --config configs/gpu.yaml
-.\.venv\Scripts\python.exe -m src.download configs/base.yaml
+& $py -m src.main run --config $cfg --tier Correction --rows 5 --counterfactual
+& $py -m src.main run --config $cfg --counterfactual
 ```
 
-## Repeat the 200-query development experiment
-
-After setup and the development pipeline above, run the following command for your platform. The sample contains 69 Follow-up, 87 Correction, 22 Return-1 and 22 Return-2+ queries, all jointly judged. This includes earlier pilot queries. The run uses all four methods and the complete corpus. It keeps the dataset unchanged. Only the standard 50-query pilot can be used for freezing.
+**Bash**
 
 ```bash
-.venv/bin/python -m src.main dev200 --config configs/gpu.yaml
+"$py" -m src.main run --config "$cfg" --tier Correction --rows 5 --counterfactual
+"$py" -m src.main run --config "$cfg" --counterfactual
 ```
+
+| Option | Effect |
+|---|---|
+| --rows N | Positive limit per method, applied after tier filtering in file order. Only for run. Omitting selects all matching rows. |
+| --tier Correction | Optional run filter. Other choices are Follow-up, Self-repair, "Value revision", Return-1 and Return-2+. The first 50 unfiltered rows have no stale labels. |
+| --method contrastive | Select one of the five names below. Omit for all methods. |
+| --penalty 0.5 | Suppression weight between 0 and 1. Use 0 to check that contrastive reproduces correction_aware. |
+| --top-k 5 | Number of positive-score passages supplied to the reader, from 1 to 10. Retrieval metrics remain fixed. |
+| --answer-tokens 128 | Answer generation limit from 1 to 1024. |
+| --counterfactual | Add four history variants for every selected method. |
+
+### What changes between methods
+
+1. **raw_query** searches the current question verbatim.
+2. **full_history** uses a standalone rewrite from the full conversation.
+3. **recent_history** uses only the latest two exchanges for rewriting.
+4. **correction_aware** prompts the rewriter to preserve the latest correction and restore earlier topics when requested.
+5. **contrastive** reuses the exact correction-aware positive rewrite. A separate call identifies up to two rejected topics and their one-based turn positions. BM25 scores the positive query and each rejected topic over the whole corpus. Each document loses the strongest normalized negative match multiplied by the penalty and the maximum positive score. Scores are floored at zero. Missing or invalid negative output leaves the positive ranking unchanged. The model never sees gold or stale IDs.
+
+For example, a subway question rejecting Ancient Egypt and One World Trade Center may penalize both rejected topics. A mistaken positive rewrite can still miss the subway. Use generated_queries.jsonl and topics.json to audit this. The comparison with correction_aware isolates the effect of suppression.
+
+Rewrites use 2,048 input tokens, dropping oldest complete exchanges, with 64 generated tokens and a raw-question fallback on invalid format or truncation. Topic extraction uses 2,048 input and 128 output tokens. All generation is greedy with thinking disabled. The common reader sees the original question, history from the current condition and ranked excerpts. It drops older turns at a 1,024-token history prompt budget and shortens excerpts from 1,500 characters each to fit 3,072 input tokens. It skips generation when there is no positive evidence. The raw method skips rewriting only.
+
+### Sixth experiment ? change the history
+
+Keep the current question and labels fixed. Use the same original predicted groups for all methods. Remove the earliest rejected topic (drop_first), the second (drop_second), both available groups (drop_both), or every exchange (empty). Each group can span multiple turns. Recompute negative queries from each modified history. The reader also gets the modified history, so answer changes reflect both retrieval and reader context. Raw retrieval should stay constant.
+
+An absent group produces an unchanged control. The detailed file retains every pair. The summary excludes unchanged histories and missing judgments. With one group, drop_both duplicates drop_first. Do not pool conditions. Predictions can remove useful context, and deleting history can make a question ambiguous. Interpret these as sensitivity tests.
+
+## 3. Reproduce the predefined cohorts and held-out evaluation
+
+Smoke uses ten development rows. Pilot uses up to 50 jointly judged Follow-up then Correction rows. Dev200 uses 69 Follow-up, 87 Correction and 22 each from Return-1 and Return-2+. Sampling uses seed 42. Run the following commands as separate steps. Save the pilot directory printed in the log. Inspect pilot_decision.json, retrieval scores, extraction errors and fallbacks before freezing. The pilot screen is descriptive. Use the exact paths printed by the commands in place of PILOT_DIR and FREEZE_FILE.
+
+**PowerShell**
 
 ```powershell
-.\.venv\Scripts\python.exe -m src.main dev200 --config configs/gpu.yaml
+& $py -m src.main smoke --config $cfg --counterfactual
+& $py -m src.main pilot --config $cfg --counterfactual
+& $py -m src.main dev200 --config $cfg --counterfactual
+& $py -m src.main freeze --config $cfg --counterfactual --reviewed --run PILOT_DIR
+& $py -m src.main full --config $cfg --counterfactual --frozen FREEZE_FILE
 ```
 
-## Individual methods, recovery and reports
-
-Each invocation creates a timestamped directory under results. Replace RUN with a completed run path and INTERRUPTED with an unfinished four-method pilot path. To resume a single method also repeat its --method flag. Reanalysis commands each regenerate scores, paired analysis, tables and figures in a new sibling directory from the saved retrieval rankings. They do not load model weights.
-
-### Linux
+**Bash**
 
 ```bash
-.venv/bin/python -m src.main pilot --config configs/gpu.yaml --method correction_aware
-.venv/bin/python -m src.main pilot --config configs/gpu.yaml --resume INTERRUPTED
-.venv/bin/python -m src.main evaluate --run RUN
-.venv/bin/python -m src.main analyze --run RUN
-.venv/bin/python -m src.main report --run RUN
+"$py" -m src.main smoke --config "$cfg" --counterfactual
+"$py" -m src.main pilot --config "$cfg" --counterfactual
+"$py" -m src.main dev200 --config "$cfg" --counterfactual
+"$py" -m src.main freeze --config "$cfg" --counterfactual --reviewed --run PILOT_DIR
+"$py" -m src.main full --config "$cfg" --counterfactual --frozen FREEZE_FILE
 ```
 
-### Windows PowerShell
+Alternatively, after setup and model download, `.\run_pilot.ps1 -Config $cfg` or `bash run_pilot.sh "$cfg"` runs preparation, checks, smoke and pilot. Do not repeat those stages unnecessarily. Freeze requires a completed five-method pilot. Repeat the same model and experimental options at pilot, freeze and full. The held-out protocol retains the original four target tiers, 2,659 eligible test questions outside development conversations. Select settings on development only.
 
-```powershell
-.\.venv\Scripts\python.exe -m src.main pilot --config configs/gpu.yaml --method correction_aware
-.\.venv\Scripts\python.exe -m src.main pilot --config configs/gpu.yaml --resume INTERRUPTED
-.\.venv\Scripts\python.exe -m src.main evaluate --run RUN
-.\.venv\Scripts\python.exe -m src.main analyze --run RUN
-.\.venv\Scripts\python.exe -m src.main report --run RUN
-```
+## 4. Inspect, resume and reproduce
 
-## Review gate
+Each run prints its timestamped directory under results/. The original condition is at the root. Each variant has a separate subdirectory. A root COMPLETE file marks the entire run. STAGE_COMPLETE marks one condition only.
 
-Review a completed four-method pilot, including fallbacks and mappings. Replace PILOT with that directory and FROZEN with the exact JSON path printed by freeze. Only issue these commands after review. Full rejects drift in the selected IDs, dataset, model files, runtime settings, code or retrieval specification. Resume full by adding --resume INTERRUPTED to the same full command. Do not use test results to tune the protocol.
-
-### Linux
-
-```bash
-.venv/bin/python -m src.main freeze --config configs/gpu.yaml --run PILOT --reviewed
-.venv/bin/python -m src.main full --config configs/gpu.yaml --frozen FROZEN
-```
-
-### Windows PowerShell
-
-```powershell
-.\.venv\Scripts\python.exe -m src.main freeze --config configs/gpu.yaml --run PILOT --reviewed
-.\.venv\Scripts\python.exe -m src.main full --config configs/gpu.yaml --frozen FROZEN
-```
-
-## Second model and complete evaluation
-
-Use the preceding review gate for Qwen3-0.6B. For Qwen3-4B-Instruct-2507 use the same environment and dataset on a machine with sufficient memory. The default 4B configuration will exceed the GTX 1650's 4 GB of VRAM. Each full run evaluates all four methods on all 2,659 eligible test queries across the four chosen tiers. The remaining 841 test queries belong to other tiers. Review both models' development results and freeze both configurations before viewing held-out results. Use each model's own pilot directory and freeze file. Rerun the pilot if source code has changed.
-
-### Linux
-
-```bash
-.venv/bin/python -m src.download configs/base.yaml
-bash run_pilot.sh configs/base.yaml
-.venv/bin/python -m src.main dev200 --config configs/base.yaml
-# After review, replace PILOT4B and FROZEN4B with the corresponding paths.
-.venv/bin/python -m src.main freeze --config configs/base.yaml --run PILOT4B --reviewed
-.venv/bin/python -m src.main full --config configs/base.yaml --frozen FROZEN4B
-```
-
-### Windows PowerShell
-
-```powershell
-.\.venv\Scripts\python.exe -m src.download configs/base.yaml
-.\run_pilot.ps1 -Config configs/base.yaml
-.\.venv\Scripts\python.exe -m src.main dev200 --config configs/base.yaml
-# After review, replace PILOT4B and FROZEN4B with the corresponding paths.
-.\.venv\Scripts\python.exe -m src.main freeze --config configs/base.yaml --run PILOT4B --reviewed
-.\.venv\Scripts\python.exe -m src.main full --config configs/base.yaml --frozen FROZEN4B
-```
-
-Windows GPU development runs were verified with Qwen3-0.6B. Linux execution, 4B inference and complete held-out runs remain unverified.
-
-## Data and design
-
-[ConvRevise release](https://huggingface.co/datasets/mohammed933/ConvRevise/tree/6ab17a1775d47e34ab11477e135756485ba37c5f) supplies the benchmark train, dev and test files and corpus/topiocqa.jsonl. The downloader checks Hub Git or LFS hashes before conversion. Only source topiocqa with eval_set equal to the split plus _topiocqa is retained. Shared benchmark downloads are transient. The four UTF-8 files in dataset contain 839, 431, 3500 and 434179 records respectively. Source IDs, labels, questions, historical answers and passage content are preserved. See results/dataset_manifest.json, validation_report.json and dataset_statistics.json. Conversation length includes the current question. Word counts use whitespace. Validation reports problems without editing records and blocks runs on integrity errors.
-
-Sampling starts from sorted IDs with seed 42. Smoke takes ten dev queries across the four target tiers. Pilot draws up to 50 jointly judged Follow-up queries, filling from Correction. Smoke may overlap pilot. Full includes every mapped, judged query in each target tier outside development conversations. Follow-up tests persistence, Correction immediate revision, Return-1 a return to the prior topic and Return-2+ a return after multiple changes. Return misses require manual diagnosis.
-
-The four methods are raw_query, full_history (primary reference), recent_history (last two exchanges) and correction_aware. See src/prompting.py for exact instructions. Only historical question and answer text and the current question enter the JSON payload. Both long contexts lose the same oldest complete pairs until both rendered prompts fit 2048 tokens. Greedy decoding uses up to 64 new tokens, one call per uncached rewrite, with thinking disabled. Structural failures fall back to the original question and remain scored. These checks cannot establish semantic validity.
-
-The memory-mapped BM25 index uses title, section and text, Unicode lowercase word tokens, repeated query terms, log(1 + (N − df + 0.5)/(df + 0.5)), k1 = 1.2 and b = 0.75. Ties include zero-score passages and use ascending official IDs. The index key includes code, parameters and corpus hash. SQLite stores rewrites by model settings and rendered input IDs, with a separate transactional run checkpoint. Only uncommitted work can require repeating inference.
-
-## Reading results
-
-The manifest records selection, revisions, preprocessing and hashes. Inspect generated_queries.jsonl, retrieval_results.jsonl, per_query_metrics.csv, summary.csv, paired_deltas.csv, transition_analysis.csv, examples.jsonl, pilot_decision.json, analysis.md, execution.log, results.tex and the PNG/PDF figures. COMPLETE marks successful output. Keep the dataset and provenance file together.
-
-First gold and stale ranks g and s are infinite on misses (null in per-query exports). StaleHit@5 uses s ≤ 5 on stale-judged records. GoldHit@5 uses g ≤ 5 on all gold-judged records and separately on jointly judged records. MRR@10 averages 1/g over gold judgments with zero on misses. StaleBeforeGold@5 requires s ≤ 5 and s < g. SafeGold@5 requires g ≤ 5 and s > 5. Both require joint judgments. Missing scores are excluded, with counts by metric. Hit rates are percentages. Positive paired improvements favor correction_aware, in percentage points or native MRR units. Within each tier and metric, 2000 seed-42 draws resample eligible conversations with replacement, recomputing the query-weighted paired mean. Intervals use percentile endpoints 2.5 and 97.5. Small cluster counts can produce uninformative intervals.
-
-The 50-query feasibility screen requires at least five full_history stale hits, three net stale removals and at most one net gold loss. Smaller pilots have no pass criterion. This descriptive screen does not establish effectiveness or equivalence. Unlabelled stale evidence may remain. Answer generation outcomes are reported separately from retrieval metrics.
+- inputs.jsonl and topics.json record the exact dialogue, removed turns for variants, extracted groups and errors. Topic extraction runs when required.
+- generated_queries.jsonl and retrieval_results.jsonl contain rewrites, fallbacks and BM25 rankings. answers.csv and answers.jsonl contain answers and evidence IDs, with exact excerpts and history in JSONL. Join by method and query_id within a condition.
+- answer_summary.json counts generated, abstained, truncated, empty or no_evidence outcomes. These do not establish correctness. Passage labels are not reference answers.
+- summary.csv, per_query_metrics.csv, paired_deltas.csv, transition_analysis.csv, examples.jsonl, analysis.md, results.tex and figures cover retrieval. GoldHit@5 and StaleHit@5 measure labeled hits. SafeGold@5 requires gold without labeled stale evidence. StaleBeforeGold@5 checks whether stale appears first within five. MRR@10 measures reciprocal gold rank. Unjudged cases are excluded per metric.
+- Positive paired improvements favor contrastive in five-method runs. The historical four-method comparison favors correction_aware. Intervals use 2,000 paired conversation bootstrap samples with seed 42.
+- counterfactual.csv gives variant minus original changes with eligible counts and intervals. Rates are percentage points, MRR is unscaled. A positive stale-hit change means more stale hits. The answered measure counts only finished generated answers. counterfactual_pairs.csv includes removed indices and exact answer-text changes.
+- manifest.json, hardware.json, execution.log and checkpoint.sqlite record provenance and progress. To resume, repeat the original command with exactly the same options plus `--resume INTERRUPTED_DIR` pointing to the root. Changed source, data or model settings require a new run.
+- To regenerate reports from a completed run, use `& $py -m src.main evaluate --run RUN_DIR` in PowerShell or `"$py" -m src.main evaluate --run RUN_DIR` in Bash. The analyze and report commands are aliases. These reuse saved rankings and answers, without new inference.

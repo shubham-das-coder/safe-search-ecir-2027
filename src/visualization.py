@@ -16,7 +16,7 @@ plt.rcParams.update(
         "axes.axisbelow": True,
     }
 )
-COLORS = ["#536579", "#C45719", "#4276AD", "#007961"]
+COLORS = ["#536579", "#C45719", "#4276AD", "#007961", "#886633"]
 
 
 def export(fig, p):
@@ -103,7 +103,7 @@ def plots(out, s, d, t):
             ncol=len(names),
         )
         fig.suptitle(
-            "Correction-aware improvement over each baseline · 95% intervals"
+            "Paired improvement over each baseline · 95% intervals"
             if paired
             else "Retrieval by tier and method"
         )

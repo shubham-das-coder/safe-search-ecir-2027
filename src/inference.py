@@ -26,6 +26,8 @@ def doctor():
         torch=torch.__version__,
         cuda=torch.version.cuda,
         cuda_available=torch.cuda.is_available(),
+        native_bf16=torch.cuda.is_available()
+        and torch.cuda.is_bf16_supported(including_emulation=False),
         gpu=gpu,
         ram_GiB=psutil.virtual_memory().total / 2**30,
         available_GiB=psutil.virtual_memory().available / 2**30,
@@ -36,7 +38,23 @@ def model_path(cfg):
     return C / "models" / cfg["model"] / cfg["revision"]
 
 
+def require_gpu(cfg):
+    if (
+        cfg.get("dtype") != "bfloat16"
+        or cfg.get("device") != "cuda:0"
+        or cfg.get("quantization") is not None
+    ):
+        raise ValueError("Use cuda:0, bfloat16 and no quantization")
+    if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported(
+        including_emulation=False
+    ):
+        raise RuntimeError(
+            "Native BF16 CUDA GPU required. No CPU, emulation or FP16 fallback."
+        )
+
+
 def settings(cfg):
+    require_gpu(cfg)
     path = model_path(cfg)
     if (
         not list(path.glob("*.safetensors"))
@@ -46,13 +64,9 @@ def settings(cfg):
         raise FileNotFoundError(
             "Missing local snapshot. Run src.download explicitly for " + str(path)
         )
-    device = cfg["device"]
-    if device == "auto":
-        device = "cuda:0" if torch.cuda.is_available() else "cpu"
     return dict(
         **cfg,
-        resolved=device,
-        dtype="float32" if device == "cpu" else "float16",
+        resolved="cuda:0",
         files={p.name: sha(p) for p in path.iterdir() if p.is_file()},
         torch=str(torch.__version__),
         transformers=transformers.__version__,
@@ -93,79 +107,69 @@ class Engine:
         )
         if self.tokenizer.pad_token is None:
             self.tokenizer.pad_token = self.tokenizer.eos_token
-        device = cfg["resolved"]
-        kwargs = {}
-        if cfg["quantization"]:
-            if device == "cpu" or cfg["quantization"] not in (4, 8):
-                raise ValueError("Use CUDA and 4 or 8 bits")
-            kwargs.update(
-                device_map={"": device},
-                quantization_config=transformers.BitsAndBytesConfig(
-                    load_in_4bit=cfg["quantization"] == 4,
-                    load_in_8bit=cfg["quantization"] == 8,
-                ),
+        require_gpu(cfg)
+        self.model = (
+            transformers.AutoModelForCausalLM.from_pretrained(
+                path,
+                local_files_only=True,
+                use_safetensors=True,
+                dtype=torch.bfloat16,
             )
-        self.model = transformers.AutoModelForCausalLM.from_pretrained(
-            path,
-            local_files_only=True,
-            use_safetensors=True,
-            dtype=getattr(torch, cfg["dtype"]),
-            **kwargs,
-        ).eval()
-        if not kwargs:
-            self.model.to(device)
+            .eval()
+            .to("cuda:0")
+        )
+        if any(
+            p.device.type != "cuda" or p.dtype != torch.bfloat16
+            for p in self.model.parameters()
+        ):
+            raise RuntimeError("Expected CUDA BF16 model parameters")
         self.cfg = cfg
 
     @torch.inference_mode()
     def generate(self, batch, *, answer_tokens=None):
         tok = self.tokenizer
-        try:
-            inputs = tok.pad(
-                [dict(input_ids=item[0]) for item in batch],
-                return_tensors="pt",
-                return_attention_mask=True,
-            ).to(self.model.device)
-            width = inputs.input_ids.shape[1]
-            eos = self.model.generation_config.eos_token_id
-            config = transformers.GenerationConfig(
-                do_sample=False,
-                num_beams=1,
-                max_new_tokens=answer_tokens or 64,
-                pad_token_id=tok.pad_token_id,
-                eos_token_id=eos,
+        inputs = tok.pad(
+            [dict(input_ids=item[0]) for item in batch],
+            return_tensors="pt",
+            return_attention_mask=True,
+        ).to(self.model.device)
+        width = inputs.input_ids.shape[1]
+        eos = self.model.generation_config.eos_token_id
+        config = transformers.GenerationConfig(
+            do_sample=False,
+            num_beams=1,
+            max_new_tokens=answer_tokens or 64,
+            pad_token_id=tok.pad_token_id,
+            eos_token_id=eos,
+        )
+        outputs = self.model.generate(
+            **inputs,
+            generation_config=config,
+            use_model_defaults=False,
+            do_sample=False,
+            num_beams=1,
+        )[:, width:].tolist()
+        stops = eos if isinstance(eos, list) else [eos]
+        if answer_tokens:
+            out = outputs[0]
+            text = tok.decode(out, skip_special_tokens=True).strip()
+            status = (
+                "truncated"
+                if not set(out).intersection(stops)
+                else (
+                    "empty"
+                    if not text
+                    else "abstained"
+                    if text.upper().rstrip(".") == "UNANSWERABLE"
+                    else "generated"
+                )
             )
-            outputs = self.model.generate(
-                **inputs,
-                generation_config=config,
-                use_model_defaults=False,
-                do_sample=False,
-                num_beams=1,
-            )[:, width:].tolist()
-            stops = eos if isinstance(eos, list) else [eos]
-            if answer_tokens:
-                out = outputs[0]
-                text = tok.decode(out, skip_special_tokens=True).strip()
-                status = (
-                    "truncated"
-                    if not set(out).intersection(stops)
-                    else (
-                        "empty"
-                        if not text
-                        else "abstained"
-                        if text.upper().rstrip(".") == "UNANSWERABLE"
-                        else "generated"
-                    )
-                )
-                return dict(answer=text, status=status, output_tokens=len(out))
-            return [
-                checked(
-                    q,
-                    tok.decode(out, skip_special_tokens=True),
-                    None if set(out).intersection(stops) else "length limit",
-                )
-                for (_, q), out in zip(batch, outputs)
-            ]
-        except Exception as exc:
-            if answer_tokens:
-                raise
-            return [checked(q, "", repr(exc)) for _, q in batch]
+            return dict(answer=text, status=status, output_tokens=len(out))
+        return [
+            checked(
+                q,
+                tok.decode(out, skip_special_tokens=True),
+                None if set(out).intersection(stops) else "length limit",
+            )
+            for (_, q), out in zip(batch, outputs)
+        ]

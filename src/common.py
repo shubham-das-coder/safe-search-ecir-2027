@@ -10,7 +10,13 @@ C = ROOT / ".cache"
 R.mkdir(exist_ok=True)
 C.mkdir(exist_ok=True)
 TIERS = ["Follow-up", "Correction", "Return-1", "Return-2+"]
-METHODS = ["raw_query", "full_history", "recent_history", "correction_aware"]
+METHODS = [
+    "raw_query",
+    "full_history",
+    "recent_history",
+    "correction_aware",
+    "contrastive",
+]
 
 
 def digest(obj):
