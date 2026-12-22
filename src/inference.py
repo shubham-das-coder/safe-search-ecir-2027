@@ -54,6 +54,23 @@ def require_gpu(cfg):
 
 
 def settings(cfg):
+    if cfg.get("backend") == "ida":
+        path = model_path(cfg)
+        if not (path / "tokenizer_config.json").exists():
+            raise FileNotFoundError("Missing tokenizer. Run src.download for " + str(path))
+        return dict(
+            **cfg,
+            files={p.name: sha(p) for p in path.iterdir() if p.is_file()},
+            transformers=transformers.__version__,
+            seed=42,
+            max_input=2048,
+            max_new=64,
+            greedy=True,
+            thinking=False,
+            shared=digest(SHARED),
+            extra=digest(EXTRA),
+            code={f: sha(ROOT / "src" / f) for f in ("prompting.py", "api.py")},
+        )
     require_gpu(cfg)
     path = model_path(cfg)
     if (

@@ -48,6 +48,10 @@ The default configs/gpu.yaml pins Qwen3-0.6B. The small and rag YAML files are e
 
 Prepare downloads the pinned [ConvRevise release](https://huggingface.co/datasets/mohammed933/ConvRevise/tree/6ab17a1775d47e34ab11477e135756485ba37c5f), checks file hashes and keeps the TopiOCQA subset. Expect 839 train, 431 development and 3,500 test records plus 434,179 passages. Keep dataset/ with results/dataset_manifest.json. Model snapshots and rewrite cache live under .cache/. The [incoming dataset notes](docs/incoming-README.md) are historical.
 
+### Without a GPU: IDA LLM API
+
+`configs/ida.yaml` runs the same experiments with Qwen3.8-27B through the IDA Batch API, using the key in `IDA_LLM_API_KEY`. `configs/ida_topic_thinking.yaml` also enables thinking for topic extraction. The CUDA and BF16 requirements above apply to local runs only. See [setup, results and limitations](docs/ida-qwen3.8-27b.md).
+
 ## 2. Run the experiments
 
 Start with five explicit corrections. The second command runs all 431 development questions across all six tiers. With five methods and five conditions this produces 10,775 answer records. Omit --counterfactual for original history alone. No test conversations are included in development.

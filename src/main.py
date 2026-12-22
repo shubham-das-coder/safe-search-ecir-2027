@@ -70,7 +70,8 @@ def main():
     cmd = args.command
     if cmd == "doctor":
         print(json.dumps(doctor(), indent=2))
-        require_gpu(cfg)
+        if cfg.get("backend") != "ida":
+            require_gpu(cfg)
     elif cmd == "prepare":
         prepare()
     elif cmd in ("validate", "analyze-data"):
@@ -101,7 +102,8 @@ def main():
                 analyze(args.run / name, out / name)
             compare(args.run, out)
     else:
-        require_gpu(cfg)
+        if cfg.get("backend") != "ida":
+            require_gpu(cfg)
         execute(args, cfg)
 
 

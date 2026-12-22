@@ -1,0 +1,5 @@
+tier,baseline,n,baseline_stale,stale_removed,stale_introduced,gold_gained,gold_lost,removed_preserved,removed_both,return_miss,net_removed,net_gold
+Correction,raw_query,5,0,0,0,0,0,0,0,0,0,0
+Correction,full_history,5,0,0,0,0,0,0,0,0,0,0
+Correction,recent_history,5,0,0,0,0,0,0,0,0,0,0
+Correction,correction_aware,5,0,0,0,0,0,0,0,0,0,0

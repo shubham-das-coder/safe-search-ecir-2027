@@ -1,3 +1,4 @@
+import contextlib
 import datetime
 import json
 import shutil
@@ -5,7 +6,7 @@ import sqlite3
 
 from .controls import CONDITIONS, identify, intervene, compare
 from .analysis import analyze
-from .answers import answer_stage
+from .answers import answer_inputs, answer_stage, create_answers
 from .common import METHODS, ROOT, TIERS, C, R, digest, read, save
 from .data import PROOF
 from .download import sha
@@ -120,7 +121,7 @@ def execute(args, cfg):
     run = (
         args.resume
         or R
-        / f"convrevise_{m['split']}_{mode}_bm25_{cfg['model'].split('/')[-1]}_seed42_{stamp()}"
+        / f"convrevise_{m['split']}_{mode}_bm25_{cfg['model'].split('/')[-1]}{cfg.get('label', '')}_seed42_{stamp()}"
     )
     if args.resume:
         if (run / "COMPLETE").exists() or read(run / "manifest.json") != m:
@@ -141,10 +142,29 @@ def execute(args, cfg):
 
     log(str(run))
     idx = Index(p)
-    engine = Engine(m["model"])
+    api = cfg.get("backend") == "ida"
+    if api:
+        from .api import Engine as ApiEngine
+
+        engine = ApiEngine(m["model"])
+    else:
+        engine = Engine(m["model"])
     masks = {}
-    if cfg.get("counterfactual") or "contrastive" in methods:
+    extract = cfg.get("counterfactual") or "contrastive" in methods
+    if api:
+        want = rewrite_requests(engine, methods, [selected], extract)
+        engine.prefetch(want, "original_rewrites", log)
+    if extract:
         masks = topics(run, selected, engine)
+    if api and cfg.get("counterfactual"):
+        variants = [
+            [intervene(r, masks[r["query_id"]]["groups"], name) for r in selected]
+            for name in CONDITIONS
+        ]
+        want = rewrite_requests(engine, methods, variants, "contrastive" in methods)
+        engine.prefetch(want, "variant_rewrites", log)
+    # Retrieve for every condition first, so that all answers fit in one API batch.
+    stages = []
     for name in ("original", *(CONDITIONS if cfg.get("counterfactual") else ())):
         path = run if name == "original" else run / name
         if (path / "STAGE_COMPLETE").exists():
@@ -162,12 +182,50 @@ def execute(args, cfg):
             # Recompute negatives from only the remaining dialogue.
             groups = topics(path, cohort, engine) if "contrastive" in methods else {}
         save(path / "inputs.jsonl", cohort, True)
-        run_condition(path, cfg, methods, cohort, idx, engine, groups, log)
+        retrieve_condition(path, cfg, methods, cohort, idx, engine, groups, log)
+        stages.append((name, path, cohort))
+    if api:
+        want = answer_requests(engine, stages)
+        engine.prefetch(want, "answers", log)
+    for name, path, cohort in stages:
+        log(name + " answers")
+        answer_condition(path, cohort, engine, log)
         (path / "STAGE_COMPLETE").touch()
     if cfg.get("counterfactual"):
         compare(run, run)
     log("complete")
     (run / "COMPLETE").touch(exist_ok=False)
+
+
+def rewrite_requests(engine, methods, cohorts, extract):
+    """Topic extraction and rewriting requests of these cohorts, without sending them."""
+    from .api import Collector
+
+    out = Collector(engine)
+    names = {"correction_aware" if m == "contrastive" else m for m in methods}
+    for row in (r for cohort in cohorts for r in cohort):
+        if extract:
+            identify(row, out)
+        for method in sorted(names - {"raw_query"}):
+            try:
+                ids, _ = prompts(row, method, engine.tokenizer)
+            except ValueError:
+                continue
+            out.generate([(ids, "")])
+    return out.wanted
+
+
+def answer_requests(engine, stages):
+    wanted = []
+    for _, path, cohort in stages:
+        with contextlib.closing(sqlite3.connect(path / "checkpoint.sqlite")) as state:
+            create_answers(state)
+            wanted += [
+                (ids, engine.cfg["answer_tokens"])
+                for *_, hits, ids, _, _ in answer_inputs(path, state, cohort, engine)
+                if hits
+            ]
+    return wanted
 
 
 def topics(path, selected, engine):
@@ -190,7 +248,7 @@ def topics(path, selected, engine):
     return result
 
 
-def run_condition(run, cfg, methods, selected, idx, engine, groups, log):
+def retrieve_condition(run, cfg, methods, selected, idx, engine, groups, log):
     cache = sqlite3.connect(C / "rewrite.sqlite")
     state = sqlite3.connect(run / "checkpoint.sqlite")
     cache.execute("CREATE TABLE IF NOT EXISTS cache (k TEXT PRIMARY KEY,value TEXT)")
@@ -289,7 +347,11 @@ def run_condition(run, cfg, methods, selected, idx, engine, groups, log):
             True,
         )
     cache.close()
+    state.close()
 
+
+def answer_condition(run, selected, engine, log):
+    state = sqlite3.connect(run / "checkpoint.sqlite")
     answer_stage(run, state, selected, engine, log)
     state.close()
     analyze(run, run)

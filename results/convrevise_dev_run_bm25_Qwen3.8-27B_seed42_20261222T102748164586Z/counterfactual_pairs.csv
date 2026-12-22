@@ -1,0 +1,101 @@
+condition,method,query_id,removed,answer_changed,StaleHit@5,GoldHit@5,GoldHit@5_joint,StaleBeforeGold@5,MRR@10,SafeGold@5,answered
+drop_first,raw_query,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,raw_query,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,raw_query,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,raw_query,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,raw_query,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,full_history,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,full_history,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,full_history,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,full_history,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,full_history,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,recent_history,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,recent_history,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,recent_history,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,recent_history,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,recent_history,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,correction_aware,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,correction_aware,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,correction_aware,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,correction_aware,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,correction_aware,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,contrastive,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,contrastive,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,contrastive,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,contrastive,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_first,contrastive,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,raw_query,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,raw_query,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,raw_query,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,raw_query,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,raw_query,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,full_history,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,full_history,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,full_history,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,full_history,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,full_history,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,recent_history,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,recent_history,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,recent_history,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,recent_history,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,recent_history,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,correction_aware,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,correction_aware,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,correction_aware,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,correction_aware,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,correction_aware,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,contrastive,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,contrastive,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,contrastive,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,contrastive,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_second,contrastive,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,raw_query,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,raw_query,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,raw_query,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,raw_query,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,raw_query,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,full_history,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,full_history,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,full_history,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,full_history,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,full_history,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,recent_history,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,recent_history,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,recent_history,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,recent_history,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,recent_history,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,correction_aware,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,correction_aware,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,correction_aware,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,correction_aware,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,correction_aware,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,contrastive,v32d_c800104_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,contrastive,v32d_c800107_t7,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,contrastive,v32d_c800110_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,contrastive,v32d_c800113_t8,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_both,contrastive,v32d_c800116_t6,[],False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,raw_query,v32d_c800104_t7,"[1, 2, 3, 4, 5, 6]",True,0.0,0.0,0.0,0.0,0.0,0.0,-100.0
+empty,raw_query,v32d_c800107_t7,"[1, 2, 3, 4, 5, 6]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,raw_query,v32d_c800110_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,raw_query,v32d_c800113_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,raw_query,v32d_c800116_t6,"[1, 2, 3, 4, 5]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,full_history,v32d_c800104_t7,"[1, 2, 3, 4, 5, 6]",True,0.0,-100.0,-100.0,0.0,-1.0,-100.0,0.0
+empty,full_history,v32d_c800107_t7,"[1, 2, 3, 4, 5, 6]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,full_history,v32d_c800110_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,-100.0,-100.0,0.0,-0.25,-100.0,0.0
+empty,full_history,v32d_c800113_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,full_history,v32d_c800116_t6,"[1, 2, 3, 4, 5]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,recent_history,v32d_c800104_t7,"[1, 2, 3, 4, 5, 6]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,recent_history,v32d_c800107_t7,"[1, 2, 3, 4, 5, 6]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,recent_history,v32d_c800110_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,recent_history,v32d_c800113_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,recent_history,v32d_c800116_t6,"[1, 2, 3, 4, 5]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,correction_aware,v32d_c800104_t7,"[1, 2, 3, 4, 5, 6]",True,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+empty,correction_aware,v32d_c800107_t7,"[1, 2, 3, 4, 5, 6]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,correction_aware,v32d_c800110_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,-100.0,-100.0,0.0,-0.25,-100.0,0.0
+empty,correction_aware,v32d_c800113_t8,"[1, 2, 3, 4, 5, 6, 7]",True,0.0,0.0,0.0,0.0,0.0,0.0,-100.0
+empty,correction_aware,v32d_c800116_t6,"[1, 2, 3, 4, 5]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,contrastive,v32d_c800104_t7,"[1, 2, 3, 4, 5, 6]",True,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+empty,contrastive,v32d_c800107_t7,"[1, 2, 3, 4, 5, 6]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+empty,contrastive,v32d_c800110_t8,"[1, 2, 3, 4, 5, 6, 7]",False,0.0,-100.0,-100.0,0.0,-0.25,-100.0,0.0
+empty,contrastive,v32d_c800113_t8,"[1, 2, 3, 4, 5, 6, 7]",True,0.0,0.0,0.0,0.0,0.0,0.0,-100.0
+empty,contrastive,v32d_c800116_t6,"[1, 2, 3, 4, 5]",False,0.0,0.0,0.0,0.0,0.0,0.0,0.0

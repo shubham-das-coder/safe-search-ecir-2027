@@ -40,12 +40,16 @@ def answer_prompt(row, passages, tok, limit=3072):
     raise ValueError("Cannot fit evidence")
 
 
-def answer_stage(run, state, selected, engine, log):
-    cfg = engine.cfg
-    k = cfg["top_k"]
+def create_answers(state):
     state.execute(
         "CREATE TABLE IF NOT EXISTS answers(method TEXT,q TEXT,result TEXT,PRIMARY KEY(method,q))"
     )
+
+
+def answer_inputs(run, state, selected, engine):
+    """Yield the reader input of every method/question pair without a saved answer."""
+    cfg = engine.cfg
+    k = cfg["top_k"]
     needed = {
         h["doc_id"]
         for r in rows(run / "retrieval_results.jsonl")
@@ -58,7 +62,6 @@ def answer_stage(run, state, selected, engine, log):
         if d["doc_id"] in needed
     }
     data = {r["query_id"]: r for r in selected}
-    log("Answering questions")
     for i, (method, q, g, h) in enumerate(
         state.execute("SELECT method,q,g,h FROM done ORDER BY rowid"), 1
     ):
@@ -71,6 +74,16 @@ def answer_stage(run, state, selected, engine, log):
         ids, history, texts = answer_prompt(
             row, [docs[x["doc_id"]] for x in hits], engine.tokenizer
         )
+        yield i, method, q, g, row, hits, ids, history, texts
+
+
+def answer_stage(run, state, selected, engine, log):
+    cfg = engine.cfg
+    create_answers(state)
+    log("Answering questions")
+    for i, method, q, g, row, hits, ids, history, texts in answer_inputs(
+        run, state, selected, engine
+    ):
         result = (
             engine.generate(
                 [(ids, row["current_question"])], answer_tokens=cfg["answer_tokens"]
@@ -93,7 +106,7 @@ def answer_stage(run, state, selected, engine, log):
             state.execute(
                 "INSERT INTO answers VALUES (?,?,?)", (method, q, json.dumps(record))
             )
-        if i % 10 == 0:
+        if i % (500 if cfg.get("backend") == "ida" else 10) == 0:
             log(f"Answered {i} method/question pairs")
     save(
         run / "answers.jsonl",

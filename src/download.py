@@ -107,5 +107,7 @@ if __name__ == "__main__":
                 and x["rfilename"].endswith(
                     (".json", ".safetensors", ".txt", ".model", ".jinja")
                 )
+                # The API holds the weights. Only the tokenizer is needed here.
+                and not (cfg.get("backend") == "ida" and "safetensors" in x["rfilename"])
             ]
         fetch(repo, rev, names, ROOT / ".cache/models" / repo / rev)

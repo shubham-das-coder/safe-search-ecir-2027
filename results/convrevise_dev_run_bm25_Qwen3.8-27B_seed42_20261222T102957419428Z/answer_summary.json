@@ -1,0 +1,22 @@
+{
+  "raw_query": {
+    "abstained": 378,
+    "generated": 53
+  },
+  "full_history": {
+    "abstained": 269,
+    "generated": 162
+  },
+  "recent_history": {
+    "generated": 112,
+    "abstained": 319
+  },
+  "correction_aware": {
+    "abstained": 271,
+    "generated": 160
+  },
+  "contrastive": {
+    "abstained": 271,
+    "generated": 160
+  }
+}

@@ -38,7 +38,12 @@ def identify(row, engine):
         if not history:
             return dict(groups=[], error="input too long")
         history.pop(0)
-    response = engine.generate([(ids, "")], answer_tokens=128)
+    if engine.cfg.get("topic_thinking"):
+        response = engine.generate(
+            [(ids, "")], answer_tokens=engine.cfg["topic_tokens"], thinking=True
+        )
+    else:
+        response = engine.generate([(ids, "")], answer_tokens=128)
     raw = response["answer"]
     audit = dict(raw=raw, prompt_hash=digest(ids))
     try:
