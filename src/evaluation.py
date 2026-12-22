@@ -1,4 +1,6 @@
-from math import inf
+import torch
+
+from .gpu import vector
 
 METRICS = [
     "StaleHit@5",
@@ -11,20 +13,34 @@ METRICS = [
 
 
 def score(row, hits):
-    def rank(labels):
-        return next((i for i, d in enumerate(hits[:10], 1) if d in labels), inf)
-
+    # Resolve string labels on the host. Compute ranks and metrics on CUDA.
     gold, stale = row["gold_ids"], row["stale_ids"]
-    g, s = rank(gold), rank(stale)
+    matches = vector(
+        [[d in labels for d in hits[:10]] + [True] for labels in (gold, stale)]
+    )
+    ranks = matches.argmax(dim=1) + 1
+    g, s = torch.where(ranks == matches.shape[1], 11, ranks).unbind()
+    reciprocal = torch.where(g <= 10, 1.0 / g.double(), 0.0)
+    values = torch.stack(
+        (
+            g,
+            s,
+            s <= 5,
+            g <= 5,
+            g <= 5,
+            (s <= 5) & (s < g),
+            reciprocal,
+            (g <= 5) & (s > 5),
+        )
+    ).tolist()
     joint = bool(gold and stale)
-    values = [s <= 5, g <= 5, g <= 5, s <= 5 and s < g, 1 / g, g <= 5 and s > 5]
     return dict(
-        g=None if g == inf else g,
-        s=None if s == inf else s,
+        g=int(values[0]) if values[0] <= 10 else None,
+        s=int(values[1]) if values[1] <= 10 else None,
         **{
-            k: float(v) if ok else None
+            k: v if ok else None
             for k, v, ok in zip(
-                METRICS, values, [stale, gold, joint, joint, gold, joint]
+                METRICS, values[2:], [stale, gold, joint, joint, gold, joint]
             )
         },
     )

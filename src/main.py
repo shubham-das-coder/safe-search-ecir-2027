@@ -1,10 +1,12 @@
 import argparse
 import json
 import math
+import os
 from pathlib import Path
 
 import yaml
 
+from .gpu import require_cuda
 from .analysis import analyze
 from .common import METHODS, ROOT, R, read
 from .data import hashes, prepare
@@ -25,6 +27,11 @@ def main():
     for flag in ("run", "frozen", "resume"):
         parser.add_argument("--" + flag, type=Path)
     parser.add_argument("--reviewed", action="store_true")
+    parser.add_argument(
+        "--all-test-tiers",
+        action="store_true",
+        help="Include all six test tiers in the pilot/freeze/full protocol",
+    )
     parser.add_argument(
         "--rows",
         type=int,
@@ -50,6 +57,8 @@ def main():
         ],
     )
     args = parser.parse_args()
+    if args.all_test_tiers and args.command not in ("pilot", "freeze", "full"):
+        parser.error("--all-test-tiers requires pilot, freeze or full")
     if args.tier and args.command != "run":
         parser.error("--tier requires run")
     if not math.isfinite(args.penalty) or not 0 <= args.penalty <= 1:
@@ -60,6 +69,8 @@ def main():
         parser.error("--answer-tokens must be between 1 and 1024")
     default = "gpu.yaml"
     cfg = yaml.safe_load((args.config or ROOT / "configs" / default).read_text())
+    if args.all_test_tiers:
+        cfg["all_test_tiers"] = True
     cfg.update(
         counterfactual=args.counterfactual,
         penalty=args.penalty,
@@ -68,10 +79,15 @@ def main():
         answer_tokens=args.answer_tokens,
     )
     cmd = args.command
+    if cmd not in ("doctor", "prepare"):
+        require_cuda()
     if cmd == "doctor":
-        print(json.dumps(doctor(), indent=2))
-        if cfg.get("backend") != "ida":
-            require_gpu(cfg)
+        info = doctor()
+        info["backend"] = cfg.get("backend", "local")
+        if info["backend"] == "ida":
+            info["ida_key_present"] = bool(os.environ.get("IDA_LLM_API_KEY"))
+        print(json.dumps(info, indent=2))
+        require_gpu(cfg)
     elif cmd == "prepare":
         prepare()
     elif cmd in ("validate", "analyze-data"):
@@ -102,8 +118,9 @@ def main():
                 analyze(args.run / name, out / name)
             compare(args.run, out)
     else:
-        if cfg.get("backend") != "ida":
-            require_gpu(cfg)
+        require_gpu(cfg)
+        if cfg.get("backend") == "ida" and not os.environ.get("IDA_LLM_API_KEY"):
+            parser.error("Set IDA_LLM_API_KEY before starting IDA inference")
         execute(args, cfg)
 
 

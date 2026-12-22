@@ -10,4 +10,4 @@ cuda="${1:-cu128}"
 torch_options=("torch==2.8.0+$cuda" --extra-index-url "https://download.pytorch.org/whl/$cuda")
 .venv/bin/python -m pip install -r requirements.txt "${torch_options[@]}"
 .venv/bin/python -m pip check
-.venv/bin/python -m src.main doctor
+.venv/bin/python -m src.main doctor --config "${2:-configs/gpu.yaml}"

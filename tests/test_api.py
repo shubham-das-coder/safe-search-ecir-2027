@@ -133,3 +133,13 @@ def test_thinking_switch_can_be_omitted(engine):
     assert "chat_template_kwargs" in engine.body(prompt("x"), 9)
     engine.cfg["thinking_switch"] = False
     assert "chat_template_kwargs" not in engine.body(prompt("x"), 9)
+
+
+def test_ida_http_transport(engine, monkeypatch):
+    def request(method, url, headers, **kwargs):
+        assert method == "GET" and url == "http://test/v1/models"
+        assert headers["Authorization"] == "Bearer test"
+        return type("Response", (), {"status_code": 200, "ok": True})()
+
+    monkeypatch.setattr(api.requests, "request", request)
+    assert engine.call("GET", "/models").ok

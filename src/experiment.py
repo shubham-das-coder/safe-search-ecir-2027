@@ -35,7 +35,7 @@ def plan(mode, cfg, methods, limit=None):
             if not cfg.get("tier") or r["tier"] == cfg["tier"]
         ][:limit]
         if mode == "run"
-        else select(mode, set(read(p / "ids.json")))
+        else select(mode, set(read(p / "ids.json")), cfg.get("all_test_tiers", False))
     )
     split = "test" if mode == "full" else "dev"
     if not selected:
@@ -68,6 +68,10 @@ def plan(mode, cfg, methods, limit=None):
     }
     if mode == "run":
         m["sampling"] = "Development file order, all tiers, optional prefix"
+    if cfg.get("all_test_tiers") and mode in ("pilot", "full"):
+        m["tiers"] = sorted(all_counts)
+    if mode == "full" and cfg.get("all_test_tiers"):
+        m["sampling"] = "All test questions across all tiers, sorted by query ID"
     if mode == "dev200":
         m["sampling"] = (
             "Sorted IDs shuffled with seed 42, jointly judged dev queries only, 69 Follow-up, 87 Correction, 22 Return-1 and 22 Return-2+"

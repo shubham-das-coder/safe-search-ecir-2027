@@ -1,21 +1,22 @@
-from collections import defaultdict
+import torch
 
-import numpy as np
+from .gpu import DEVICE, vector
 
 
 def bootstrap(pairs):
     if not pairs:
         return None, None, None
-    groups = defaultdict(list)
-    for conversation, d in pairs:
-        groups[conversation].append(d)
-    sums, counts = np.array([(sum(a), len(a)) for a in groups.values()]).T
-    rng = np.random.default_rng(42)
-    samples = []
-    for _ in range(20):
-        draws = rng.integers(len(groups), size=(100, len(groups)))
-        samples.extend(sums[draws].sum(1) / counts[draws].sum(1))
-    return (
-        float(sums.sum() / counts.sum()),
-        *np.percentile(samples, [2.5, 97.5]).tolist(),
+    groups = {}
+    indices = [groups.setdefault(c, len(groups)) for c, _ in pairs]
+    values = vector([d for _, d in pairs])
+    ix = torch.tensor(indices, device=DEVICE)
+    # Stable segmented reductions avoid nondeterministic floating atomic adds.
+    order = ix.argsort(stable=True)
+    counts = torch.unique_consecutive(ix[order], return_counts=True)[1]
+    sums = torch.segment_reduce(values[order], "sum", lengths=counts)
+    rng = torch.Generator(device=DEVICE).manual_seed(42)
+    draws = torch.randint(
+        len(groups), (2000, len(groups)), generator=rng, device=DEVICE
     )
+    samples = sums[draws].sum(1) / counts[draws].sum(1)
+    return (values.mean().item(), *samples.quantile(vector([0.025, 0.975])).tolist())

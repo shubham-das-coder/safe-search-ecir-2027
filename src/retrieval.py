@@ -4,6 +4,9 @@ from collections import Counter
 from pathlib import Path
 
 import numpy as np
+import torch
+
+from .gpu import DEVICE, require_cuda, top_indices, vector
 
 from .common import ROOT, D, digest, read, rows, save
 from .download import REV, sha
@@ -27,6 +30,7 @@ def spec():
 
 
 def build():
+    require_cuda()
     cfg = spec()
     p = ROOT / "indexes" / digest(cfg)
     p.mkdir(parents=True, exist_ok=True)
@@ -60,38 +64,47 @@ def build():
             freq.append(n)
     if len(set(ids)) != len(ids):
         raise ValueError("duplicate documents")
-    order = np.argsort(ids)
+    # Lexical document identifiers and token dictionaries are host metadata.
+    order = sorted(range(len(ids)), key=ids.__getitem__)
     save(p / "ids.json", [ids[i] for i in order])
     save(p / "terms.json", vocab)
-    t = np.frombuffer(terms, np.uint32)
-    ix = np.argsort(t, kind="stable")
-    starts = np.r_[0, np.bincount(t).cumsum()]
-    np.save(p / "offset.npy", starts)
-    np.save(
-        p / "docs.npy",
-        np.argsort(order).astype("int32")[np.frombuffer(docs, np.uint32)[ix]],
-    )
-    np.save(p / "tf.npy", np.frombuffer(freq, np.uint32)[ix])
-    np.save(p / "length.npy", np.array(lengths)[order])
+    def tensor(values):
+        return torch.as_tensor(np.asarray(values, dtype=np.int32), device=DEVICE)
+    def store(name, values):
+        np.save(p / name, values.cpu().numpy())
+    t = tensor(terms)
+    ix = torch.argsort(t, stable=True)
+    boundaries = torch.arange(len(vocab) + 1, device=DEVICE, dtype=t.dtype)
+    store("offset.npy", torch.searchsorted(t[ix], boundaries))
+    perm = tensor(order)
+    inverse = torch.argsort(perm).int()
+    store("docs.npy", inverse[tensor(docs)[ix]])
+    store("tf.npy", tensor(freq)[ix])
+    store("length.npy", tensor(lengths)[perm])
     save(p / "index.json", cfg)
     return p
 
 
 class Index:
     def __init__(self, p):
+        require_cuda()
         cfg = read(p / "index.json")
         self.ids = read(p / "ids.json")
         self.vocab = read(p / "terms.json")
-        self.offset, self.docs, self.tf, dl = [
-            np.load(p / (k + ".npy"), mmap_mode="r")
-            for k in ("offset", "docs", "tf", "length")
-        ]
+        # Offsets are slice addresses. The posting lists stay on the GPU.
+        self.offset = np.load(p / "offset.npy").tolist()
+        def load(name):
+            return torch.as_tensor(np.load(p / name), device=DEVICE)
+        self.docs = load("docs.npy")
+        self.tf = load("tf.npy").double()
+        dl = load("length.npy").double()
         self.k = cfg["k1"]
         self.norm = self.k * (1 - cfg["b"] + cfg["b"] * dl / dl.mean())
+        counts = torch.diff(vector(self.offset))
+        self.idf = torch.log1p((len(self.ids) - counts + 0.5) / (counts + 0.5))
 
     def scores(self, q):
-        n = len(self.ids)
-        score = np.zeros(n)
+        score = torch.zeros(len(self.ids), device=DEVICE, dtype=torch.float64)
         for word in tokens(q):
             j = self.vocab.get(word)
             if j is None:
@@ -99,35 +112,22 @@ class Index:
             a, b = self.offset[j : j + 2]
             docs = self.docs[a:b]
             tf = self.tf[a:b]
-            score[docs] += (
-                np.log1p((n - (b - a) + 0.5) / (b - a + 0.5))
-                * tf
-                * (1 + self.k)
-                / (tf + self.norm[docs])
-            )
+            score[docs] += self.idf[j] * tf * (1 + self.k) / (tf + self.norm[docs])
         return score
 
     def search(self, q, negatives=(), penalty=0.5):
-        n = len(self.ids)
         score = self.scores(q)
-        if negatives and penalty:
-            high = score.max()
-            down = np.zeros_like(score)
+        active = bool(negatives and penalty)
+        if active:
+            down = torch.zeros_like(score)
             for term in negatives:
                 other = self.scores(term)
-                if other.max() > 0:
-                    np.maximum(down, other / other.max(), out=down)
-            score = np.maximum(score - penalty * high * down, 0)
-        cut = np.partition(score, -min(n, 10))[-min(n, 10)]
-        high = np.flatnonzero(score > cut)
-        best = np.r_[
-            high[np.argsort(-score[high], kind="stable")],
-            np.flatnonzero(score == cut)[: 10 - len(high)],
-        ]
+                down = torch.maximum(down, other / other.max().clamp_min(1e-300))
+            score = (score - penalty * score.max() * down).clamp_min(0)
+        best = top_indices(score, active)
         return [
-            dict(doc_id=self.ids[i], score=float(score[i]), rank=j)
-            for j, i in enumerate(best, 1)
-            if not (negatives and penalty) or score[i] > 0
+            dict(doc_id=self.ids[i], score=value, rank=j)
+            for j, (i, value) in enumerate(zip(best.tolist(), score[best].tolist()), 1)
         ]
 
 

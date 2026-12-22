@@ -1,10 +1,24 @@
 # After the Correction ? conversational search and evidence suppression
 
-SAFE-SEARCH at ECIR 2027. The study compares five retrieval methods. A sixth experiment changes the history and measures each method against itself. Every condition includes retrieval, local answer generation and evaluation. The tracked results from earlier four-method runs predate these changes. Do not pool those numbers with new BF16 runs.
+SAFE-SEARCH at ECIR 2027. The study compares five retrieval methods. A sixth experiment changes the history and measures each method against itself. Every condition includes retrieval, answer generation via the selected backend and evaluation. The tracked results from earlier four-method runs predate these changes. Do not pool those numbers with new BF16 runs.
 
 ## 1. Clone and set up a CUDA machine
 
-Use Git, 64-bit Python 3.12, a recent NVIDIA driver and an NVIDIA GPU supporting **native BF16**. The GTX 1650 does not qualify. The first visible device must support BF16 and fit the model plus inference buffers. All model calls use CUDA BF16, without quantization or lower-precision fallback. Indexing, NumPy BM25 and reporting use the host processor. Internet access is needed for installation and initial downloads.
+Use Git, 64-bit Python 3.12, a recent NVIDIA driver and CUDA-enabled PyTorch.
+Choose the inference configuration before setup. Keep it unchanged through
+pilot, freeze and full evaluation.
+
+| Mode | Configuration | E1-E6 model calls | E7-E9 replay |
+|---|---|---|---|
+| Local (default) | `configs/gpu.yaml` or `configs/base.yaml` | First visible GPU, native BF16, no quantization | Local CUDA |
+| IDA | `configs/ida.yaml`, `configs/ida_topic_thinking.yaml` or `configs/ida_ministral.yaml` | Remote IDA API, server controls hardware and precision | Local CUDA |
+
+Local mode needs enough memory for the index, model and inference buffers.
+IDA needs only the tokenizer and index locally. A GTX 1650 supports IDA mode
+and replay but lacks native BF16 for local generation. Both modes keep
+numerical indexing, BM25, suppression, ranking, retrieval metrics and bootstrap
+sampling on CUDA without CPU fallback. The host handles text, metadata, file
+access and orchestration. Bootstrap intervals can differ from historical runs.
 
 ### Windows PowerShell
 
@@ -12,9 +26,9 @@ Use Git, 64-bit Python 3.12, a recent NVIDIA driver and an NVIDIA GPU supporting
 git clone https://github.com/shubham-das-coder/safe-search-ecir-2027.git
 Set-Location safe-search-ecir-2027
 nvidia-smi
-.\setup.ps1
+$cfg = "configs/gpu.yaml"  # or configs/ida_topic_thinking.yaml
+.\setup.ps1 -Config $cfg
 $py = ".\.venv\Scripts\python.exe"
-$cfg = "configs/gpu.yaml"
 & $py -m src.main doctor --config $cfg
 & $py -m src.download $cfg
 & $py -m src.main prepare
@@ -30,9 +44,9 @@ $cfg = "configs/gpu.yaml"
 git clone https://github.com/shubham-das-coder/safe-search-ecir-2027.git
 cd safe-search-ecir-2027
 nvidia-smi
-bash setup.sh
+cfg=configs/gpu.yaml  # or configs/ida_topic_thinking.yaml
+bash setup.sh cu128 "$cfg"
 py=.venv/bin/python
-cfg=configs/gpu.yaml
 "$py" -m src.main doctor --config "$cfg"
 "$py" -m src.download "$cfg"
 "$py" -m src.main prepare
@@ -42,15 +56,37 @@ cfg=configs/gpu.yaml
 "$py" -m pytest -q
 ```
 
-Both installers request PyTorch 2.8.0 with CUDA 12.8. For CUDA 12.6 use `.\setup.ps1 -Cuda cu126` or `bash setup.sh cu126`. Stop if setup or doctor fails. Check that cuda_available and native_bf16 are true. Run every command from the project root. Keep the shell variables above for later commands.
+Both installers request PyTorch 2.8.0 with CUDA 12.8. For CUDA 12.6 use `.\setup.ps1 -Cuda cu126 -Config $cfg` or `bash setup.sh cu126 "$cfg"`. Stop if setup or doctor fails. Check cuda_available in both modes and native_bf16 for local inference. Run every command from the project root. Keep the shell variables above for later commands.
 
 The default configs/gpu.yaml pins Qwen3-0.6B. The small and rag YAML files are equivalent GPU configurations. To repeat with Qwen3-4B-Instruct-2507, set the config variable to configs/base.yaml before doctor and download, then repeat the experiments separately. The 4B model needs about 8 GB for weights alone. Never change configuration on resume.
 
 Prepare downloads the pinned [ConvRevise release](https://huggingface.co/datasets/mohammed933/ConvRevise/tree/6ab17a1775d47e34ab11477e135756485ba37c5f), checks file hashes and keeps the TopiOCQA subset. Expect 839 train, 431 development and 3,500 test records plus 434,179 passages. Keep dataset/ with results/dataset_manifest.json. Model snapshots and rewrite cache live under .cache/. The [incoming dataset notes](docs/incoming-README.md) are historical.
 
-### Without a GPU: IDA LLM API
+### IDA inference
 
-`configs/ida.yaml` runs the same experiments with Qwen3.8-27B through the IDA Batch API, using the key in `IDA_LLM_API_KEY`. `configs/ida_topic_thinking.yaml` also enables thinking for topic extraction. The CUDA and BF16 requirements above apply to local runs only. `configs/ida_ministral.yaml` runs Ministral-3-14B-Instruct-2512. See setup, results and limitations for [Qwen3.8-27B](docs/ida-qwen3.8-27b.md) and [Ministral-3-14B](docs/ida-ministral-3-14b.md).
+Set `IDA_LLM_API_KEY` in the environment before starting inference. The
+doctor command checks CUDA and reports key presence without contacting IDA.
+The supplied URLs use HTTP. Use them only over a trusted protected connection
+or configure the approved HTTPS endpoint before sending prompts or credentials.
+IDA mode sends model prompts and evidence to the configured service.
+There is no automatic switch between local and remote generation.
+
+Choose `configs/ida.yaml` for Qwen, `configs/ida_topic_thinking.yaml` for Qwen
+with thinking during topic extraction, or `configs/ida_ministral.yaml` for
+Ministral. See [Qwen results](docs/ida-qwen3.8-27b.md) and
+[Ministral results](docs/ida-ministral-3-14b.md).
+
+## Complete six-tier test evaluation
+
+For all 3,500 TopiOCQA test questions, add `--all-test-tiers --counterfactual`
+to each of the pilot, freeze and full commands below, using the same config
+throughout. Use either inference mode. The pilot still uses development questions.
+Review it before freezing. The default four-tier test protocol covers 2,659
+questions. The expanded test also includes 608 Self-repair and 233 Value
+revision questions. Report these protocols separately.
+
+Expect 17,500 answer rows per history condition and 87,500 across the five
+conditions. Verify all test IDs are present once per method per condition.
 
 ## 2. Run the experiments
 
@@ -136,3 +172,66 @@ Each run prints its timestamped directory under results/. The original condition
 - counterfactual.csv gives variant minus original changes with eligible counts and intervals. Rates are percentage points, MRR is unscaled. A positive stale-hit change means more stale hits. The answered measure counts only finished generated answers. counterfactual_pairs.csv includes removed indices and exact answer-text changes.
 - manifest.json, hardware.json, execution.log and checkpoint.sqlite record provenance and progress. To resume, repeat the original command with exactly the same options plus `--resume INTERRUPTED_DIR` pointing to the root. Changed source, data or model settings require a new run.
 - To regenerate reports from a completed run, use `& $py -m src.main evaluate --run RUN_DIR` in PowerShell or `"$py" -m src.main evaluate --run RUN_DIR` in Bash. The analyze and report commands are aliases. These reuse saved rankings and answers, without new inference.
+
+## E7-E9 | Retrieval experiments using saved queries
+
+These CUDA experiments reuse the original-history contrastive rewrites and rejected
+topics from a completed E1-E6 run. They require the prepared corpus and project
+environment. They make no model calls and generate no new answers. Replay requires a CUDA-enabled PyTorch build and a visible GPU. Pass the completed local or IDA run directory to `--run`. No API key is needed for replay. Use a development selection from the same backend and model for test replay.
+
+### Run on development data
+
+Use the project Python interpreter from the repository root. In PowerShell:
+
+```powershell
+$py = ".venv/Scripts/python.exe"
+& $py -m src.suppression --run results/convrevise_dev_run_bm25_Qwen3.8-27B-topicthink_seed42_20261222T113703008688Z
+& $py -m src.suppression --run results/convrevise_dev_run_bm25_Ministral-3-14B-Instruct-2512_seed42_20261222T174743987067Z
+```
+
+In Bash, replace `& $py` with `.venv/bin/python`. Each invocation creates a
+new timestamped results directory and prints its path. Use all 431 development
+questions for selection. Keep each model's selection separate.
+
+### How the methods work
+
+- **E7 (fixed penalty sweep)** repeats E5 with penalties 0, 0.05, 0.1, 0.2,
+  0.3, 0.4, 0.5, 0.75 and 1. Only settings that maintain or improve overall
+  GoldHit@5 relative to zero are eligible. Maximize SafeGold@5, breaking ties
+  by higher GoldHit@5, lower StaleHit@5 and then smaller penalty.
+- **E8 (selective suppression)** uses the selected penalty. Only words unique
+  to the rejected topic contribute negative BM25 evidence. If the two queries
+  share words, a passage must contain at least one shared word to be penalized.
+  For "Apollo 12" versus "Apollo 13", neither "Apollo" alone nor an isolated
+  "13" qualifies. This is passage-level co-occurrence, not entity recognition.
+- **E9 (adaptive selective suppression)** multiplies E8's penalty per topic by
+  the fraction of its distinct tokens absent from the positive query. For
+  "Apollo 13" the factor is 1/2, so a base penalty of 0.5 becomes 0.25.
+  The overlap rule is a heuristic. It includes common words and numbers.
+
+Each negative score is divided by its corpus maximum after context filtering.
+Subtract the strongest weighted negative score times the maximum positive BM25
+score from each positive score, flooring at zero. Missing or fully shared
+topics contribute no selective penalty. A zero selection disables suppression.
+When the selection differs from 0.5, E8_reference and E9_reference also report
+the original E5 strength of 0.5 for comparison. Keep these separate from the
+selected results.
+
+### Frozen test replay
+
+After generating a completed test run with the same model and topic settings,
+use the corresponding development selection. Replace the two paths below.
+
+```powershell
+& $py -m src.suppression --run TEST_RUN_DIR --frozen DEV_REPLAY_DIR/selection.json
+```
+
+Test replay never searches the grid. It checks the development selection against
+the model, index and suppression code. It evaluates exactly the questions in
+the source run. Use a six-tier test run for all 3,500 questions.
+
+Read `summary.csv` for overall and per-tier rates and judged counts,
+`per_query_metrics.csv` for ranks and ordered document IDs, and `topics.jsonl`
+for the shared and rejected words, adaptation factors and selected penalties.
+`manifest.json` records provenance. Only development replay writes
+`selection.json`. Check for `COMPLETE` before using the output.

@@ -130,7 +130,7 @@ Each run folder holds `summary.csv` (retrieval scores), `answers.csv` and `answe
 
 ## Reproduce
 
-No GPU is needed. Install the README requirements in `.venv`, then:
+Current code requires local CUDA for retrieval and metrics. IDA handles model inference. Install the README requirements in `.venv`, then:
 
 ```bash
 export IDA_LLM_API_KEY=...

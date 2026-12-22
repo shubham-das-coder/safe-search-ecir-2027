@@ -10,6 +10,7 @@ import transformers
 
 from .common import ROOT, C, digest
 from .download import sha
+from .gpu import require_cuda
 from .prompting import EXTRA, SHARED
 
 
@@ -39,6 +40,12 @@ def model_path(cfg):
 
 
 def require_gpu(cfg):
+    backend = cfg.get("backend", "local")
+    if backend == "ida":
+        require_cuda()
+        return
+    if backend != "local":
+        raise ValueError("Expected local or ida inference backend")
     if (
         cfg.get("dtype") != "bfloat16"
         or cfg.get("device") != "cuda:0"
@@ -54,6 +61,7 @@ def require_gpu(cfg):
 
 
 def settings(cfg):
+    require_gpu(cfg)
     if cfg.get("backend") == "ida":
         path = model_path(cfg)
         if not (path / "tokenizer_config.json").exists():
@@ -71,7 +79,6 @@ def settings(cfg):
             extra=digest(EXTRA),
             code={f: sha(ROOT / "src" / f) for f in ("prompting.py", "api.py")},
         )
-    require_gpu(cfg)
     path = model_path(cfg)
     if (
         not list(path.glob("*.safetensors"))
@@ -116,6 +123,8 @@ def checked(query, text, reason=None):
 
 class Engine:
     def __init__(self, cfg):
+        if cfg.get("backend", "local") != "local":
+            raise ValueError("Local engine requires local configuration")
         torch.manual_seed(42)
         torch.set_num_threads(cfg["threads"])
         path = model_path(cfg)

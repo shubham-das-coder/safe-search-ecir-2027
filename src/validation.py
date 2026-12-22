@@ -1,7 +1,7 @@
 from collections import Counter, defaultdict
 from itertools import combinations
 
-import numpy as np
+from .gpu import vector
 
 from .common import D, R, read, save
 from .data import EXPECTED, PROOF, REV, hashes
@@ -11,12 +11,13 @@ def distribution(values):
     a = list(values)
     if not a:
         return {}
+    x = vector(a)
     return dict(
-        mean=float(np.mean(a)),
+        mean=x.mean().item(),
         **dict(
             zip(
                 ["min", "median", "p95", "max"],
-                np.percentile(a, [0, 50, 95, 100]).tolist(),
+                x.quantile(vector([0, .5, .95, 1])).tolist(),
             )
         ),
     )

@@ -114,6 +114,13 @@ def test_release():
     assert [x["doc_id"] for x in idx.search("")] == sorted(idx.ids)[:10]
     assert len(set(h["doc_id"] for h in idx.search("music"))) == 10
     assert len(select("pilot", set(idx.ids))) == 50
+    assert len(select("full", set(idx.ids))) == 2659
+    complete = select("full", set(idx.ids), all_test_tiers=True)
+    assert len(complete) == 3500
+    assert len({r["tier"] for r in complete}) == 6
+    assert {r["query_id"] for r in complete} == {
+        r["query_id"] for r in rows(D / "test.jsonl")
+    }
     for s in ("train", "dev", "test"):
         assert len(list(rows(D / (s + ".jsonl")))) == r["counts"][s]
 

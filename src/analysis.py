@@ -4,6 +4,7 @@ from collections import Counter
 from .common import METHODS, TIERS, D, read, rows, save
 from .evaluation import METRICS, events, scale, score
 from .statistics import bootstrap
+from .gpu import total
 
 
 def write(p, a):
@@ -94,8 +95,8 @@ def analyze(run, out):
                             metric=k,
                             n=len(v),
                             excluded=len(qs) - len(v),
-                            numerator=sum(v),
-                            value=scale(k) * sum(v) / len(v) if v else None,
+                            numerator=total(v),
+                            value=scale(k) * total(v) / len(v) if v else None,
                         )
                     )
         if target not in methods:

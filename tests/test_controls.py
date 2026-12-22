@@ -2,7 +2,7 @@ import csv
 import json
 from types import SimpleNamespace
 
-import numpy as np
+from src.gpu import vector
 import pytest
 
 from src import analysis, answers, experiment, inference, visualization
@@ -46,7 +46,18 @@ class FakeReader:
         return [dict(query="new", fallback=None) for _ in batch]
 
 
-def test_five_methods_and_controls(tmp_path, monkeypatch):
+@pytest.mark.parametrize("backend", ["local", "ida"])
+def test_five_methods_and_controls(tmp_path, monkeypatch, backend):
+    from src import api
+
+    batches = []
+
+    class Remote(FakeReader):
+        def prefetch(self, requests, stage, log):
+            assert requests
+            batches.append(stage)
+
+    monkeypatch.setattr(api, "Engine", Remote)
     for module in (analysis, answers):
         monkeypatch.setattr(module, "D", tmp_path)
     for name in ("R", "C"):
@@ -58,9 +69,7 @@ def test_five_methods_and_controls(tmp_path, monkeypatch):
     monkeypatch.setattr(experiment, "Engine", FakeReader)
     idx = Index.__new__(Index)
     idx.ids = ["secret-old", "secret-new", "other"]
-    idx.scores = lambda q: np.array(
-        [10.0, 8.0, 0.0] if q != "old" else [10.0, 0.0, 0.0]
-    )
+    idx.scores = lambda q: vector([10.0, 8.0, 0.0] if q != "old" else [10.0, 0.0, 0.0])
     assert idx.search("new", ["old"], 0) == idx.search("new")
     assert idx.search("new", ["old"])[0]["doc_id"] == "secret-new"
     monkeypatch.setattr(experiment, "Index", lambda _: idx)
@@ -82,6 +91,7 @@ def test_five_methods_and_controls(tmp_path, monkeypatch):
     cfg = dict(
         counterfactual=True,
         model="mock",
+        backend=backend,
         batch_size=1,
         penalty=0.5,
         top_k=2,
@@ -90,6 +100,9 @@ def test_five_methods_and_controls(tmp_path, monkeypatch):
     m = dict(mode="run", split="dev", model=cfg, methods=METHODS, selected=["q"])
     monkeypatch.setattr(experiment, "plan", lambda *a: (m, tmp_path, [row]))
     experiment.execute(SimpleNamespace(method=None, command="run", resume=None), cfg)
+    assert batches == (
+        ["original_rewrites", "variant_rewrites", "answers"] if backend == "ida" else []
+    )
     run = next(tmp_path.glob("convrevise*"))
     assert (run / "COMPLETE").exists()
     for name, n in zip(("", *CONDITIONS), (3, 2, 2, 1, 0)):

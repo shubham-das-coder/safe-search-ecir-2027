@@ -27,7 +27,7 @@ def sample(pool, mode):
     ][:50]
 
 
-def select(mode, docs):
+def select(mode, docs, all_test_tiers=False):
     split = "test" if mode == "full" else "dev"
     other = "dev" if split == "test" else "test"
     blocked = (
@@ -35,15 +35,20 @@ def select(mode, docs):
         if mode == "full"
         else set()
     )
-    return sample(
+    complete = mode == "full" and all_test_tiers
+    pool = list(rows(D / (split + ".jsonl")))
+    selected = sample(
         [
             r
-            for r in rows(D / (split + ".jsonl"))
+            for r in pool
             if r["conversation_id"] not in blocked
-            and r["tier"] in TIERS
+            and (complete or r["tier"] in TIERS)
             and (r["gold_ids"] or r["stale_ids"])
             and docs.issuperset(r["gold_ids"] + r["stale_ids"])
             and not set(r["gold_ids"]).intersection(r["stale_ids"])
         ],
         mode,
     )
+    if complete and len({r["query_id"] for r in selected}) != len(pool):
+        raise ValueError("Incomplete test coverage: check overlap, labels and duplicate IDs")
+    return selected
