@@ -1,8 +1,0 @@
-.venv/
-.cache/
-logs/
-results/
-dataset/
-indexes/
-__pycache__/
-.pytest_cache/

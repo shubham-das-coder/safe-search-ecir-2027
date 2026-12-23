@@ -1,7 +1,0 @@
-tier,baseline,n,baseline_stale,stale_removed,stale_introduced,gold_gained,gold_lost,removed_preserved,removed_both,return_miss,net_removed,net_gold
-Return-1,full_history,1,0,0,0,0,0,0,0,1,0,0
-Return-1,recent_history,1,0,0,0,0,0,0,0,1,0,0
-Return-1,raw_query,1,0,0,0,0,0,0,0,1,0,0
-Return-2+,full_history,1,0,0,0,0,0,0,0,1,0,0
-Return-2+,recent_history,1,0,0,0,0,0,0,0,1,0,0
-Return-2+,raw_query,1,0,0,0,0,0,0,0,1,0,0
