@@ -1,0 +1,13 @@
+system,metric,contrast,n,clusters,delta,relative,low,high,p,holm
+bm25,exposure10,explicit minus implicit,1,1,0.0,0.0,,,,
+bm25,mrr10,explicit minus implicit,1,1,0.0,0.0,,,,
+bm25,stale_hit10,explicit minus implicit,1,1,0.0,0.0,,,,
+e5,exposure10,explicit minus implicit,1,1,0.0,0.0,,,,
+e5,mrr10,explicit minus implicit,1,1,0.013888888888888895,0.12500000000000006,,,,
+e5,stale_hit10,explicit minus implicit,1,1,0.0,0.0,,,,
+bge,exposure10,explicit minus implicit,1,1,0.0,0.0,,,,
+bge,mrr10,explicit minus implicit,1,1,0.0,,,,,
+bge,stale_hit10,explicit minus implicit,1,1,0.0,0.0,,,,
+hybrid,exposure10,explicit minus implicit,1,1,0.0,0.0,,,,
+hybrid,mrr10,explicit minus implicit,1,1,0.0,0.0,,,,
+hybrid,stale_hit10,explicit minus implicit,1,1,0.0,0.0,,,,

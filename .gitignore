@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+.cache/
+data/
+models/
+indexes/
+results/
+__pycache__/
+*.tmp
+*.part
+*.log
+*.pyc

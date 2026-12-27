@@ -1,0 +1,86 @@
+{
+  "bm25/topiocqa/1": {
+    "questions": 5,
+    "rankings": 15
+  },
+  "bm25/topiocqa/2": {
+    "questions": 5,
+    "rankings": 20
+  },
+  "bm25/topiocqa/3": {
+    "questions": 4,
+    "rankings": 16
+  },
+  "bm25/topiocqa/4": {
+    "questions": 7,
+    "rankings": 9
+  },
+  "bm25/topiocqa/5": {
+    "questions": 35,
+    "rankings": 35
+  },
+  "bm25/topiocqa/7": {
+    "questions": 17,
+    "rankings": 119
+  },
+  "bm25/topiocqa/8": {
+    "questions": 36,
+    "rankings": 108
+  },
+  "bm25/orquac/1": {
+    "questions": 4,
+    "rankings": 12
+  },
+  "bm25/orquac/2": {
+    "questions": 4,
+    "rankings": 16
+  },
+  "bm25/orquac/3": {
+    "questions": 2,
+    "rankings": 8
+  },
+  "bm25/orquac/4": {
+    "questions": 0,
+    "rankings": 0
+  },
+  "bm25/orquac/5": {
+    "questions": 6,
+    "rankings": 6
+  },
+  "bm25/orquac/7": {
+    "questions": 5,
+    "rankings": 35
+  },
+  "bm25/orquac/8": {
+    "questions": 2,
+    "rankings": 6
+  },
+  "bm25/coral/1": {
+    "questions": 4,
+    "rankings": 12
+  },
+  "bm25/coral/2": {
+    "questions": 4,
+    "rankings": 16
+  },
+  "bm25/coral/3": {
+    "questions": 3,
+    "rankings": 12
+  },
+  "bm25/coral/4": {
+    "questions": 0,
+    "rankings": 0
+  },
+  "bm25/coral/5": {
+    "questions": 6,
+    "rankings": 6
+  },
+  "bm25/coral/7": {
+    "questions": 6,
+    "rankings": 42
+  },
+  "bm25/coral/8": {
+    "questions": 8,
+    "rankings": 24
+  }
+}

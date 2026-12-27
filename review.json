@@ -1,0 +1,20 @@
+{
+  "method": "Assistant review after ranking, using dialogue and corpus title or text. These are provisional judgments, not independent human ratings.",
+  "followup": {
+    "v32t_c801800_t14": "Wonder Showzen is identified as sketch comedy.",
+    "v32t_c802175_t18": "Ready Player One matches the virtual reality film.",
+    "v32t_c802832_t13": "Alfred Nobel matches the inventor of dynamite.",
+    "v32t_c802857_t19": "Ella Fitzgerald is explicitly called First Lady of Song.",
+    "v32t_c802973_t17": "Glee matches the musical show featuring Finn.",
+    "v32t_c803056_t8": "Both rejected names match the film and James Brown passage titles."
+  },
+  "return_verified": [],
+  "return_review": {
+    "v32t_c800182_t8": "DC is a factual destination alternative. Final focus is a character.",
+    "v32t_c800183_t13": "DC is a factual destination alternative. Final focus is the series cast.",
+    "v32t_c801409_t7": "Comparison of dates is not rejection of a film character.",
+    "v32t_c801410_t7": "Comparison of dates is not rejection of a film character.",
+    "v32tc_c800149_t7": "Roman substitutes are a factual comparison, not a conversational rejection.",
+    "v32tc_c800150_t7": "Bathroom tissue returns, but the earlier alternatives question did not reject this topic."
+  }
+}

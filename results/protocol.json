@@ -1,0 +1,20 @@
+{
+  "config.yaml": "413bd094b73fe6d1457d53b56213b61531bc907403eb44dd362470c70aac1644",
+  "assets.json": "def365cf8e87e178271500b03275166b5217bb719d02a10fd9ca55c7d2db0aed",
+  "research\\extraction.py": "d33096013d63099617208b01dd07cde4e8027b486bbd4d244799bf556e33be8f",
+  "research\\preprocessing.py": "fb8eddf84ae0f5f8562fb624e410cf7ad5919f075b626656597231099d735572",
+  "research\\retrieval.py": "a476feea0a9f1718ec7eed764d2431c7837c3f129d8b2383a18f697d8e90b9e8",
+  "research\\reranking.py": "90864c521f03560e0d7e2926fea8ca2d85e80a0a33993fb9a0734dec0d3668a0",
+  "research\\experiments.py": "8af3fa6d8c5ae5b5a531590054d64724003313d712fcd0a802eac9556ccaa89c",
+  "research\\exp01.py": "df4a903b2a9f40b1c041e2cea5c199ceb403fc8b74414f4f4dcc11032d4c26f5",
+  "research\\exp02.py": "d974a635c72ade7ddbea674d939f00c1180586f2c8b869dc59e9c04cac2c04cd",
+  "research\\exp03.py": "91d87dcf0df09da062f4842096a94ca39f8077a5aaa36ce5ae95a12b976fcd9d",
+  "research\\exp04.py": "4d2f6845926238860241d46bc1f3d1f16775972b5b5bd0a368a49d0a993291a7",
+  "research\\exp05.py": "42e27fd842c4854f058c29c15ff5466fe418ce6e79ea830b05538771d034d4d7",
+  "research\\exp06.py": "a2063d790829b15f9903840295d2173ccb36328a45d5fd8efb9c986cc49dc472",
+  "research\\exp07.py": "be6ef53867081526558c34deb0687f0c75a86e4871769c8f90384c41a64e8da9",
+  "research\\exp08.py": "3c11d2ee781c88e802edaeb3ea6a90c495e3cd1ba6e29bc8306d54780d1cbdd9",
+  "research\\evaluation.py": "86e682e0ed72d4ded52fb7f016b3771f944136630a91156b9e8f920f86b71a24",
+  "research\\indexing.py": "0237a979dd250fc9c928825b4048fc06de501d98061bf24e6e53aea3b70ef21a",
+  "research\\flat.py": "f1ecf14c1de6bd68e5acbe175948b571c65d8378389485c8368bf033a9d046e7"
+}

@@ -1,0 +1,18 @@
+{
+  "models/BAAI/bge-small-en-v1.5/config.json": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+  "models/BAAI/bge-small-en-v1.5/model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+  "models/BAAI/bge-small-en-v1.5/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+  "models/BAAI/bge-small-en-v1.5/tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+  "models/BAAI/bge-small-en-v1.5/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+  "models/intfloat/e5-small-v2/config.json": "5dfb0363cd0243be179c03bcaafd1542d0fbb95e8cbcf575fff3e229342adc2f",
+  "models/intfloat/e5-small-v2/model.safetensors": "45bfa60070649aae2244fbc9d508537779b93b6f353c17b0f95ceccb1c5116c1",
+  "models/intfloat/e5-small-v2/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+  "models/intfloat/e5-small-v2/tokenizer_config.json": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544",
+  "models/intfloat/e5-small-v2/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+  "data/benchmark/dev.jsonl": "e6db578123e4b86b34f50931c46ce46a96100d21099fd3bbf0affecd9b3fed06",
+  "data/benchmark/test.jsonl": "ffc12cc249bf895f89f1de6d4ae53e26fd1f975efc6b957a85a0cfaeb7a70b31",
+  "data/benchmark/train.jsonl": "44af1abd432c6a4b296145fcdb1b9db6c8dfbc41aea682b13292ca66913db2bd",
+  "data/corpus/coral.jsonl": "a0dfe66ac28bf8734826a72262e3a03be9fc65c21f8e0d099ad917d838896bf9",
+  "data/corpus/orquac.jsonl": "5dfcb8a788eea5db3796d763dd0faa79cf0d838521ea8030ee0c5d5f67c07f7a",
+  "data/corpus/topiocqa.jsonl": "684bef53ca704dc7f4e38cfb519caabac95de5ad0387fd1e13e49eae5df66a83"
+}

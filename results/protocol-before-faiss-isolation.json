@@ -1,0 +1,11 @@
+{
+  "config.yaml": "413bd094b73fe6d1457d53b56213b61531bc907403eb44dd362470c70aac1644",
+  "assets.json": "def365cf8e87e178271500b03275166b5217bb719d02a10fd9ca55c7d2db0aed",
+  "research\\extraction.py": "d33096013d63099617208b01dd07cde4e8027b486bbd4d244799bf556e33be8f",
+  "research\\preprocessing.py": "fb8eddf84ae0f5f8562fb624e410cf7ad5919f075b626656597231099d735572",
+  "research\\retrieval.py": "59ce04d6f7f7634eb8b77c7a4c571a6953ef6fa5a3a3c63dbd7f691333ad16a0",
+  "research\\reranking.py": "90864c521f03560e0d7e2926fea8ca2d85e80a0a33993fb9a0734dec0d3668a0",
+  "research\\experiments.py": "e626da4e96c06cad3e5900266c7ad86371a623af62d1d96d13c36b74737fc68f",
+  "research\\evaluation.py": "86e682e0ed72d4ded52fb7f016b3771f944136630a91156b9e8f920f86b71a24",
+  "research\\indexing.py": "0587c00436787ff9085deb8ee619e3084142b105f2545a78e401e2e29be1bd5a"
+}

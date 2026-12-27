@@ -1,0 +1,38 @@
+﻿SAFE-SEARCH | ECIR 2027 | Conversational search corrections
+
+Can search respect "New York, not Minneapolis", remember the change
+and restore Minneapolis on request without losing useful results?
+
+ConvRevise | 4,429 test questions | 670,821 documents | 3 source corpora
+BM25, E5, BGE and Hybrid search each question's source corpus.
+Measure stale results and relevant document ranks in the top 10.
+
+COMPLETED | Exploratory findings
+01  Remove rejection wording. Little clear effect with history.
+02  Remove history. Rejection increased stale results in isolation.
+03  Insert 0-3 prior mentions. No clear increase in stale results.
+04  Edit earlier corrections. Only six reviewed follow-ups matched.
+05  Compare revision types. Corrections showed the most stale results.
+06  Compare systems on 05. BGE minimized stale exposure. E5 led on rank.
+07  Penalize rejected topics. Fewer stale hits, worse Hybrid ranking.
+08  Test reversible penalties. No verified returns to rejected topics.
+
+RUNNING | 28 Dec 2026, 02:39 IST
+09  Test 1,239 corrections at turns 0, 1, 2, 3, 5 and 10.
+    Track recovery and relapse using synthetic same-request follow-ups.
+
+IMPLEMENTED | Full runs pending
+10  Optional RAG. Insert stale evidence at ranks 1, 3 or 5. Check wrong answers.
+11  Test topic restoration after 1-10 turns against ordinary returns.
+12  Isolate user or assistant history to locate stale information.
+13  Compare seven correction wordings for consistency.
+14  Group topics by similarity to identify difficult corrections.
+15  Repeat corrections 1, 2, 3 or 5 times against neutral controls.
+16  Compare selective suppression, restoration and clarification with
+    fixed penalties. Measure lost relevant hits and response time.
+
+Only 448 corrections passed parsing for 01, 02 and 12-15.
+Synthetic cases need human validation. Experiment 10 needs local models
+and answer labels for scoring.
+
+research/expNN.py | results/expNN/ | results/full/report.md (01-08)

@@ -1,0 +1,86 @@
+{
+  "bm25/topiocqa/1": {
+    "questions": 182,
+    "rankings": 546
+  },
+  "bm25/topiocqa/2": {
+    "questions": 182,
+    "rankings": 728
+  },
+  "bm25/topiocqa/3": {
+    "questions": 129,
+    "rankings": 516
+  },
+  "bm25/topiocqa/4": {
+    "questions": 300,
+    "rankings": 374
+  },
+  "bm25/topiocqa/5": {
+    "questions": 1600,
+    "rankings": 1600
+  },
+  "bm25/topiocqa/7": {
+    "questions": 759,
+    "rankings": 5313
+  },
+  "bm25/topiocqa/8": {
+    "questions": 1600,
+    "rankings": 4800
+  },
+  "bm25/orquac/1": {
+    "questions": 158,
+    "rankings": 473
+  },
+  "bm25/orquac/2": {
+    "questions": 158,
+    "rankings": 632
+  },
+  "bm25/orquac/3": {
+    "questions": 109,
+    "rankings": 436
+  },
+  "bm25/orquac/4": {
+    "questions": 0,
+    "rankings": 0
+  },
+  "bm25/orquac/5": {
+    "questions": 219,
+    "rankings": 219
+  },
+  "bm25/orquac/7": {
+    "questions": 218,
+    "rankings": 1526
+  },
+  "bm25/orquac/8": {
+    "questions": 93,
+    "rankings": 279
+  },
+  "bm25/coral/1": {
+    "questions": 108,
+    "rankings": 323
+  },
+  "bm25/coral/2": {
+    "questions": 108,
+    "rankings": 432
+  },
+  "bm25/coral/3": {
+    "questions": 80,
+    "rankings": 320
+  },
+  "bm25/coral/4": {
+    "questions": 0,
+    "rankings": 0
+  },
+  "bm25/coral/5": {
+    "questions": 262,
+    "rankings": 262
+  },
+  "bm25/coral/7": {
+    "questions": 262,
+    "rankings": 1834
+  },
+  "bm25/coral/8": {
+    "questions": 355,
+    "rankings": 1065
+  }
+}

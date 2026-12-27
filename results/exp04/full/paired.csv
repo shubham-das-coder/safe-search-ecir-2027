@@ -1,0 +1,25 @@
+system,metric,contrast,n,clusters,delta,relative,low,high,p,holm
+bm25,exposure10,explicit minus implicit,37,32,0.010810810810810811,0.1333333333333333,0.002564102564102564,0.022222222222222223,0.1267873212678732,1.0
+bm25,mrr10,explicit minus implicit,37,32,-0.00968468468468468,-0.04052234787291328,-0.04331081081081081,0.013606001611170778,0.7154284571542846,1.0
+bm25,stale_hit10,explicit minus implicit,37,32,0.05405405405405406,0.08333333333333333,0.0,0.1388888888888889,0.5002499750024998,1.0
+bm25,exposure10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+bm25,mrr10,reviewed alignment explicit minus implicit,6,6,-0.009523809523809526,-0.0394088669950739,-0.02857142857142858,0.0,1.0,1.0
+bm25,stale_hit10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+e5,exposure10,explicit minus implicit,37,32,0.0,0.0,0.0,0.0,1.0,1.0
+e5,mrr10,explicit minus implicit,37,32,-0.012237237237237237,-0.05325057170859196,-0.03783783783783783,0.0011261261261261266,1.0,1.0
+e5,stale_hit10,explicit minus implicit,37,32,0.0,0.0,0.0,0.0,1.0,1.0
+e5,exposure10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+e5,mrr10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+e5,stale_hit10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+bge,exposure10,explicit minus implicit,37,32,0.0,0.0,0.0,0.0,1.0,1.0
+bge,mrr10,explicit minus implicit,37,32,-0.0031853281853281845,-0.017801486454087745,-0.017599742599742597,0.009845559845559846,0.6917308269173083,1.0
+bge,stale_hit10,explicit minus implicit,37,32,0.0,0.0,0.0,0.0,1.0,1.0
+bge,exposure10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+bge,mrr10,reviewed alignment explicit minus implicit,6,6,-0.02777777777777778,-0.33333333333333337,-0.08333333333333333,0.0,1.0,1.0
+bge,stale_hit10,reviewed alignment explicit minus implicit,6,6,0.0,0.0,0.0,0.0,1.0,1.0
+hybrid,exposure10,explicit minus implicit,37,32,0.008108108108108109,0.10714285714285712,0.0,0.017647058823529415,0.24547545245475452,1.0
+hybrid,mrr10,explicit minus implicit,37,32,-0.0005148005148005137,-0.001811799343222734,-0.007706766917293232,0.00883981180856179,0.8707129287071292,1.0
+hybrid,stale_hit10,explicit minus implicit,37,32,0.05405405405405406,0.08,0.0,0.1388888888888889,0.49345065493450657,1.0
+hybrid,exposure10,reviewed alignment explicit minus implicit,6,6,0.016666666666666666,0.2,0.0,0.05000000000000001,1.0,1.0
+hybrid,mrr10,reviewed alignment explicit minus implicit,6,6,-0.0029761904761904747,-0.013888888888888883,-0.008928571428571425,0.0,1.0,1.0
+hybrid,stale_hit10,reviewed alignment explicit minus implicit,6,6,0.16666666666666666,0.25,0.0,0.5,1.0,1.0
