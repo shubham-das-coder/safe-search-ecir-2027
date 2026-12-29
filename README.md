@@ -1,5 +1,17 @@
 # When Saying No Makes It Worse
 
+## Experiments 21–25
+
+See [adaptive history, transfer and replication](paper/ADAPTIVE.md) for results, methods and limitations. Start from the completed original, paper and transfer studies, including local rankings, CANARD runs, models and indexes. Use the existing environment and Windows tar with 7z support. No new Python dependency is needed.
+
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+& $py -X utf8 -u -m research.adaptive_study 2>&1 | Tee-Object -FilePath adaptive.log
+& $py -X utf8 -m research.adaptive_verify
+```
+
+The first command runs tests, smoke, development selection, MANtIS download and validation, frozen retrieval, reporting, timings and verification. Repeat to resume. Use `& $py -X utf8 -u -m research.adaptive_study --report` to rebuild from complete local rankings. Keep the manifests, scores and timing checkpoints. The full outputs live in results/exp21 through exp25 under full, with tables and figures in paper/exp21 through exp25. Per-question files reference the original runs by ID. Only the new development top-one and external searches need additional ranking arrays. Keep conversation text local. Experiment 10 remains deferred.
+
 ## Experiments 18–20
 
 See [history selection and transfer](paper/TRANSFER.md), [turn budgets](paper/exp18/README.md), [cross-dataset evaluation](paper/exp19/README.md) and [semantic extraction](paper/exp20/README.md). With the earlier full runs and indexes available, run `.\.venv\Scripts\python -X utf8 -u -m research.transfer_study --download` from the repository root. The extension stores raw runs separately under results/exp18 through results/exp20 and excludes Experiment 10.

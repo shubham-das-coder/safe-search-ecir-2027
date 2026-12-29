@@ -1,0 +1,10 @@
+{
+  "per_question_rows": 15696,
+  "tests": 320,
+  "groups": [
+    "test",
+    "train",
+    "external",
+    "unseen"
+  ]
+}

@@ -1,0 +1,11 @@
+group,choice,actual_turns,n
+development,alone,0,2
+development,top1,1,80
+development,top2,2,168
+test,alone,0,22
+test,top1,1,234
+test,top2,2,192
+unseen,alone,0,2
+unseen,top1,1,35
+unseen,top2,1,28
+unseen,top2,2,2

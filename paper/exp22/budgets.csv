@@ -1,0 +1,5 @@
+group,choice,actual_turns,n
+external,alone,0,4
+external,top1,1,25
+external,top2,1,33
+external,top2,2,4

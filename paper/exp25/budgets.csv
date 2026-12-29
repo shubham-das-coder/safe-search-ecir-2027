@@ -1,0 +1,15 @@
+group,choice,actual_turns,n
+external,alone,0,4
+external,top1,1,25
+external,top2,1,33
+external,top2,2,4
+test,alone,0,22
+test,top1,1,234
+test,top2,2,192
+train,alone,0,3
+train,top1,1,30
+train,top2,2,40
+unseen,alone,0,2
+unseen,top1,1,35
+unseen,top2,1,28
+unseen,top2,2,2

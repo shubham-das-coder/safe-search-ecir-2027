@@ -32,6 +32,7 @@ pyparsing==3.3.4
 python-dateutil==4.0.0
 PyYAML==6.0.2
 regex==2026.12.23
+# MANtIS download (22/24). Extraction uses Windows tar with 7z support.
 requests==2.34.2
 safetensors==0.8.0
 scipy==1.15.3
