@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Correction review</title>
+<style>
+body{font:16px/1.45 system-ui;color:#182b38;background:#f1f5f7;margin:0}
+main{max-width:920px;margin:auto;padding:16px} header{background:#173044;color:white;padding:12px 20px;position:sticky;top:0;z-index:1}
+button,input,select,textarea{font:inherit;padding:7px;border-radius:5px;border:1px solid #9caeb8}
+button{background:#007766;color:white;cursor:pointer}button:disabled{opacity:.4}
+section{margin:12px 0;padding:14px;background:white;border-radius:8px}
+blockquote{border-left:4px solid #007766;padding:12px;background:#e8f7f4;white-space:pre-wrap;margin:12px 0}
+textarea{box-sizing:border-box;width:100%;display:block}label{display:inline-block;margin:5px}
+nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap} #flag{color:#ffe499}
+</style>
+<header><nav><strong>Correction review</strong><input type=file id=file accept=".jsonl"><button id=save disabled>Export progress</button><span id=flag></span></nav></header>
+<main><p>Open your assigned JSONL file. Work locally and export often. To resume, open the latest export. No data leaves this page.</p>
+<div id=panel hidden>
+<nav><button id=prev>Previous</button><span id=status></span><button id=next>Next</button><button id=todo>Next unfinished</button></nav>
+<h3>Final request</h3><blockquote id=q></blockquote>
+<details open><summary>Prior turns</summary><div id=turns></div></details>
+<section>
+<label>Action <select id=action><option value="">Choose…</option><option>suppress</option><option>restore</option><option>maintain</option><option>clarify</option><option>retain</option><option>uncertain</option></select></label>
+<p>Copy exact phrases from the final request, one per line. Leave an absent or implicit span empty. Use the notes for ambiguity.</p>
+<label for=intended>Intended request</label><textarea rows=3 id=intended></textarea>
+<label for=rejected>Rejected topics</label><textarea rows=3 id=rejected></textarea>
+<label for=notes>Notes</label><textarea rows=2 id=notes></textarea>
+<button id=done>Record judgment and continue</button></section></div></main>
+<script>
+const $=id=>document.getElementById(id);
+let data=[],index=0,name='',dirty=false;
+function draw(){
+ const r=data[index];$('panel').hidden=false;$('q').textContent=r.question;
+ $('status').textContent=(index+1)+' / '+data.length+' · '+data.filter(r=>r.action).length+' recorded';
+ $('turns').replaceChildren();r.history.forEach(([u,a],j)=>{
+ const section=document.createElement('section');
+ for(const text of [(j+1)+'. User — '+u,'Assistant — '+a]){
+ const p=document.createElement('p');p.textContent=text;section.append(p)}
+ for(const field of ['useful','obsolete']){
+ const label=document.createElement('label'),box=document.createElement('input');
+ box.type='checkbox';box.name=field;box.value=j+1;box.checked=(r[field]||[]).includes(j+1);
+ label.append(box,' '+field);section.append(label)}
+ $('turns').append(section)});
+ for(const k of ['intended','rejected']) $(k).value=(r[k]||[]).join('\n');
+ $('action').value=r.action||'';$('notes').value=r.notes||'';
+ $('prev').disabled=index===0;$('next').disabled=index===data.length-1;
+ $('save').disabled=false;window.scrollTo(0,0)
+}
+function jump(i){if(i>=0&&i<data.length){index=i;draw()}}
+function todo(){const i=data.findIndex((r,j)=>j>index&&!r.action);
+ jump(i<0?data.findIndex(r=>!r.action):i);if(data.every(r=>r.action))draw()}
+$('file').onchange=async e=>{
+ if(dirty&&!confirm('Discard unsaved edits?'))return;
+ const file=e.target.files[0];if(!file)return;
+ try{const rows=(await file.text()).trim().split(/\r?\n/).map(x=>JSON.parse(x));
+ if(!rows.length||rows.some(r=>!Array.isArray(r.history)||typeof r.question!=='string'))throw Error();
+ data=rows;name=file.name;dirty=false;index=Math.max(0,data.findIndex(r=>!r.action));draw();$('flag').textContent=''
+ }catch{alert('Select a valid review packet.')}};
+let editing=false;
+$('panel').oninput=()=>{editing=true;$('flag').textContent='Unrecorded edits'};
+function navigate(fn){if(!editing||confirm('Discard edits on this case?')){editing=false;fn()}}
+$('prev').onclick=()=>navigate(()=>jump(index-1));$('next').onclick=()=>navigate(()=>jump(index+1));$('todo').onclick=()=>navigate(todo);
+$('done').onclick=()=>{
+ const r=data[index],record={action:$('action').value,notes:$('notes').value};
+ if(!record.action)return alert('Choose an action.');
+ for(const k of ['intended','rejected']){
+ const parts=$(k).value.split('\n').map(x=>x.trim()).filter(Boolean);
+ if(parts.some(x=>!r.question.includes(x)))return alert('Copy each '+k+' span exactly from the final request.');
+ record[k]=parts}
+ for(const k of ['useful','obsolete'])record[k]=Array.from(document.querySelectorAll('input[name='+k+']:checked'),box=>Number(box.value));
+ Object.assign(r,record);dirty=true;editing=false;$('flag').textContent='Export to save';todo()};
+$('save').onclick=()=>{
+ if(editing)return alert('Record the current judgment first.');
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([data.map(x=>JSON.stringify(x)).join('\n')+'\n'],{type:'application/octet-stream'}));
+ link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);dirty=false;$('flag').textContent='Export requested'};
+window.onbeforeunload=e=>{if(dirty||editing){e.preventDefault();e.returnValue=true}};
+</script></html>

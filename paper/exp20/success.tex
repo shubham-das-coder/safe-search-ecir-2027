@@ -1,0 +1,60 @@
+% All ConvRevise test corrections (n=1239)
+\begin{tabular}{lrrrr}
+Method & BM25 & E5 & BGE & Hybrid \\
+\hline
+all & 11.9 & 14.6 & 17.7 & 12.8 \\
+rule & 26.6 & 27.6 & 32.0 & 28.4 \\
+position & 20.8 & 25.3 & 25.6 & 26.3 \\
+semantic & 21.2 & 24.9 & 27.9 & 24.2 \\
+augmented & 28.6 & 30.5 & 34.9 & 31.6 \\
+raw\_top2 & 13.6 & 19.7 & 18.6 & 17.6 \\
+augmented\_raw\_fallback & 29.7 & 34.2 & 35.7 & 34.6 \\
+\hline
+\end{tabular}
+
+% Additional cases accepted by the semantic fallback (n=237)
+\begin{tabular}{lrrrr}
+Method & BM25 & E5 & BGE & Hybrid \\
+\hline
+all & 19.8 & 20.7 & 18.6 & 18.1 \\
+rule & 19.8 & 20.7 & 18.6 & 18.1 \\
+position & 26.6 & 34.2 & 31.6 & 35.0 \\
+semantic & 30.0 & 35.9 & 33.3 & 35.0 \\
+augmented & 30.0 & 35.9 & 33.3 & 35.0 \\
+raw\_top2 & 21.9 & 32.1 & 27.8 & 30.8 \\
+augmented\_raw\_fallback & 30.0 & 35.9 & 33.3 & 35.0 \\
+\hline
+\end{tabular}
+
+% Constructed BANKING77 cases (n=308)
+\begin{tabular}{lrrrr}
+Method & BM25 & E5 & BGE & Hybrid \\
+\hline
+all & 8.4 & 24.4 & 19.5 & 18.2 \\
+rule & 12.0 & 28.9 & 24.0 & 21.8 \\
+position & 40.9 & 54.2 & 49.0 & 54.5 \\
+semantic & 25.3 & 39.6 & 32.5 & 38.3 \\
+augmented & 26.0 & 41.6 & 34.1 & 38.6 \\
+raw\_top2 & 12.0 & 26.0 & 22.1 & 18.5 \\
+augmented\_raw\_fallback & 26.9 & 42.2 & 36.7 & 39.0 \\
+oracle\_top2 & 42.5 & 57.8 & 52.6 & 57.8 \\
+oracle\_alone & 92.5 & 95.5 & 98.4 & 96.8 \\
+\hline
+\end{tabular}
+
+% Incorrect intended span among accepted external cases (n=28)
+\begin{tabular}{lrrrr}
+Method & BM25 & E5 & BGE & Hybrid \\
+\hline
+all & 7.1 & 17.9 & 14.3 & 21.4 \\
+rule & 10.7 & 28.6 & 21.4 & 28.6 \\
+position & 21.4 & 42.9 & 28.6 & 35.7 \\
+semantic & 25.0 & 39.3 & 21.4 & 39.3 \\
+augmented & 25.0 & 42.9 & 21.4 & 39.3 \\
+raw\_top2 & 3.6 & 21.4 & 10.7 & 7.1 \\
+augmented\_raw\_fallback & 25.0 & 42.9 & 21.4 & 39.3 \\
+oracle\_top2 & 35.7 & 57.1 & 42.9 & 50.0 \\
+oracle\_alone & 92.9 & 92.9 & 100.0 & 100.0 \\
+\hline
+\end{tabular}
+

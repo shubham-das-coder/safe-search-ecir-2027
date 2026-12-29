@@ -1,0 +1,13 @@
+exp,system,metric,positive,negative,flat
+3,bm25,exposure10,23,15,280
+3,bm25,success,0,4,314
+3,bm25,mrr10,9,40,269
+3,e5,exposure10,12,11,295
+3,e5,success,2,4,312
+3,e5,mrr10,9,23,286
+3,bge,exposure10,15,14,289
+3,bge,success,5,5,308
+3,bge,mrr10,13,24,281
+3,hybrid,exposure10,19,15,284
+3,hybrid,success,2,10,306
+3,hybrid,mrr10,17,36,265

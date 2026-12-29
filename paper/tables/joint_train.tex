@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrr}
+\hline
+Method & BM25 & E5 & BGE & Hybrid \\
+\hline
+Full history & 5.5 & 2.7 & 5.5 & 2.7 \\
+Correction alone & 9.6 & 28.8 & 32.9 & 17.8 \\
+User turns & 9.6 & 20.5 & 19.2 & 12.3 \\
+Two latest turns & 5.5 & 5.5 & 2.7 & 5.5 \\
+Random deletion & 4.1 & 9.6 & 8.2 & 6.8 \\
+MiniLM top two turns & 20.5 & 27.4 & 26.0 & 28.8 \\
+T5-CANARD & 26.0 & 31.5 & 24.7 & 27.4 \\
+Intended request alone & 20.5 & 32.9 & 27.4 & 28.8 \\
+History + intent & 6.8 & 2.7 & 5.5 & 4.1 \\
+History + intent + penalty & 6.8 & 6.8 & 6.8 & 4.1 \\
+Filtered history & 15.1 & 20.5 & 26.0 & 17.8 \\
+Filtered + intent & 17.8 & 19.2 & 24.7 & 16.4 \\
+Filtered + intent + penalty & 21.9 & 23.3 & 27.4 & 21.9 \\
+\hline
+\end{tabular}

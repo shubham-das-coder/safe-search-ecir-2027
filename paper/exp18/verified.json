@@ -1,0 +1,23 @@
+{
+  "per_question_rows": 14588,
+  "ranking_batches": {
+    "coral": {
+      "cases": 166,
+      "unique_queries": 1103,
+      "rankings": 4412,
+      "condition_rows": 4648
+    },
+    "orquac": {
+      "cases": 158,
+      "unique_queries": 1062,
+      "rankings": 4248,
+      "condition_rows": 4424
+    },
+    "topiocqa": {
+      "cases": 197,
+      "unique_queries": 1351,
+      "rankings": 5404,
+      "condition_rows": 5516
+    }
+  }
+}

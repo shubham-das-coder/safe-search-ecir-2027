@@ -1,0 +1,29 @@
+{
+  "per_question_rows": 45780,
+  "ranking_batches": {
+    "coral": {
+      "cases": 262,
+      "unique_queries": 468,
+      "rankings": 1872,
+      "condition_rows": 3280
+    },
+    "external/banking77": {
+      "cases": 308,
+      "unique_queries": 715,
+      "rankings": 2860,
+      "condition_rows": 6160
+    },
+    "orquac": {
+      "cases": 218,
+      "unique_queries": 440,
+      "rankings": 1760,
+      "condition_rows": 3480
+    },
+    "topiocqa": {
+      "cases": 759,
+      "unique_queries": 1226,
+      "rankings": 4904,
+      "condition_rows": 8996
+    }
+  }
+}

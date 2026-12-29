@@ -1,5 +1,15 @@
 # When Saying No Makes It Worse
 
+## Experiments 18–20
+
+See [history selection and transfer](paper/TRANSFER.md), [turn budgets](paper/exp18/README.md), [cross-dataset evaluation](paper/exp19/README.md) and [semantic extraction](paper/exp20/README.md). With the earlier full runs and indexes available, run `.\.venv\Scripts\python -X utf8 -u -m research.transfer_study --download` from the repository root. The extension stores raw runs separately under results/exp18 through results/exp20 and excludes Experiment 10.
+
+## Paper analysis and Experiment 17
+
+Start with the [study draft](paper/STUDY.md), [retrieval comparisons](paper/RESULTS.md) and [reproduction and annotation instructions](paper/PROTOCOL.md). The paper extension evaluates targeted whole-turn deletion, a learned turn selector, T5-CANARD, and relevance-protected reranking. It reads the original full runs and writes separate reports in `paper/`. Experiment 10 remains deferred. The original study command below does not run the extension.
+
+## Original study
+
 Measuring the retrieval cost of explicit user corrections in conversational search. SAFE-SEARCH at ECIR 2027 research workspace. The title states a hypothesis. Results can go in either direction.
 
 ## Windows 11
