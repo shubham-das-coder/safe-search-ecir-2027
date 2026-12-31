@@ -1,5 +1,9 @@
 # When Saying No Makes It Worse
 
+## Experiment 26
+
+[Full-population comparison](paper/exp26/README.md) evaluates adaptive depth and fixed one-turn retrieval on all 1,239 ConvRevise test corrections. With Experiments 20 and 21 and the original indexes available, run `.\.venv\Scripts\python -X utf8 -u -m research.exp26`. Rankings and per-question measurements are stored in results/exp26/full. The report includes the 448 originally parsed cases and the 791 previously unparsed cases separately.
+
 ## Experiments 21–25
 
 See [adaptive history, transfer and replication](paper/ADAPTIVE.md) for results, methods and limitations. Start from the completed original, paper and transfer studies, including local rankings, CANARD runs, models and indexes. Use the existing environment and Windows tar with 7z support. No new Python dependency is needed.

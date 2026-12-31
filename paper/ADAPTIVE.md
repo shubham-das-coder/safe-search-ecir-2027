@@ -1,5 +1,7 @@
 # How much history does a correction need?
 
+[Experiment 26](exp26/README.md) extends the fixed one-turn comparison to all 1,239 test corrections with identical extraction for both policies. The full-population Joint Success@10 differences ranged from 0.00 to +1.61 percentage points, all Holm-adjusted p ≥ .31. On the 791 cases missed by the original rule, adaptive BM25 gained 2.78 points (adjusted p = .016). Its labelled stale share also rose by 0.56 points on that subset, alongside a 3.41-point increase in Recall@10. These results use previously studied test data.
+
 [Study](STUDY.md) · [Prior transfer results](TRANSFER.md) · [Reproduction](../README.md) · [21](exp21/README.md) · [22](exp22/README.md) · [23](exp23/README.md) · [24](exp24/README.md) · [25](exp25/README.md)
 
 **One selected turn remains a strong default.** On 448 parsed ConvRevise test questions, adaptive depth fell 0.22–1.12 percentage points short of one turn on Joint Success@10. Its differences from two turns ranged from −0.45 to +2.01 points. All eight adjusted p values were 1.0. These data establish neither superiority nor equivalence.
