@@ -1,0 +1,22 @@
+{
+  "research\\sweep.py": "802d561f1cd26c08ed18e7f8bb967ccddb796cfe1a6b2c340d019cabf54db43c",
+  "config.yaml": "413bd094b73fe6d1457d53b56213b61531bc907403eb44dd362470c70aac1644",
+  "data\\benchmark\\dev.jsonl": "e6db578123e4b86b34f50931c46ce46a96100d21099fd3bbf0affecd9b3fed06",
+  "data\\benchmark\\test.jsonl": "ffc12cc249bf895f89f1de6d4ae53e26fd1f975efc6b957a85a0cfaeb7a70b31",
+  "data\\benchmark\\train.jsonl": "44af1abd432c6a4b296145fcdb1b9db6c8dfbc41aea682b13292ca66913db2bd",
+  "research\\common.py": "cd52bed4daa87581f8e385bd239efc8d7fafe558d14f13ee7ff02639df1a5cec",
+  "research\\retrieval.py": "a476feea0a9f1718ec7eed764d2431c7837c3f129d8b2383a18f697d8e90b9e8",
+  "research\\indexing.py": "0237a979dd250fc9c928825b4048fc06de501d98061bf24e6e53aea3b70ef21a",
+  "research\\exp16.py": "d271c2f64b7545738475af10f54f2a1f924052d2779f43ee45a2af4a4e5a4a3b",
+  "research\\exp17.py": "a2f7ad24e372125ba3bb6ab524301c0116f02fe81b214df7cf95a1200053d17e",
+  "research\\evaluation.py": "86e682e0ed72d4ded52fb7f016b3771f944136630a91156b9e8f920f86b71a24",
+  "research\\extraction.py": "d33096013d63099617208b01dd07cde4e8027b486bbd4d244799bf556e33be8f",
+  "research\\preprocessing.py": "fb8eddf84ae0f5f8562fb624e410cf7ad5919f075b626656597231099d735572",
+  "research\\exp28.py": "65f3870e30fa1dae1af0fe310fa6a70f26032e159108ad2e266875b13da85cc3",
+  "results\\exp21\\full\\frozen\\protocol.json": "13511e77eb01a7fbadd18e09cc6c7d2b7563f4118787af6cd38159a1f8d810c7",
+  "research\\exp19.py": "91b2bd5c4122ac984798f23df47ea860bc87b559064d1df9f979965c0ea5de13",
+  "research\\exp21.py": "1fbb353b48ddd2801e90af9ceb1e2d2a099e7a111ab19f0eda998a85dc329cc3",
+  "research\\exp26.py": "6ade2b0165f1a23a94ac617f48fe3e5f94609dd51634951eba7a7764d81d3476",
+  "data\\banking77\\train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+  "data\\banking77\\test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+}
